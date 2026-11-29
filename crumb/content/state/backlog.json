@@ -65,11 +65,6 @@
     "kind": "drinks"
   },
   {
-    "id": "corn",
-    "name": "תירס",
-    "kind": "ingredients"
-  },
-  {
     "id": "stand-mixer",
     "name": "מיקסר עומד",
     "kind": "techniques"
@@ -78,16 +73,6 @@
     "id": "cutting-board",
     "name": "קרש חיתוך",
     "kind": "techniques"
-  },
-  {
-    "id": "clafoutis",
-    "name": "קלפוטי",
-    "kind": "baking"
-  },
-  {
-    "id": "lecso",
-    "name": "לצ׳ו",
-    "kind": "dishes"
   },
   {
     "id": "jujube",
@@ -110,34 +95,9 @@
     "kind": "ingredients"
   },
   {
-    "id": "mac-and-cheese",
-    "name": "מקרוני וגבינה",
-    "kind": "dishes"
-  },
-  {
-    "id": "pasta-alla-norma",
-    "name": "פסטה אלה נורמה",
-    "kind": "dishes"
-  },
-  {
     "id": "tuiles",
     "name": "טואיל",
     "kind": "baking"
-  },
-  {
-    "id": "whole-wheat-bread",
-    "name": "לחם מקמח מלא",
-    "kind": "baking"
-  },
-  {
-    "id": "ladyfingers",
-    "name": "בישקוטים",
-    "kind": "baking"
-  },
-  {
-    "id": "sherry",
-    "name": "שרי",
-    "kind": "drinks"
   },
   {
     "id": "nitro-cold-brew",
@@ -145,38 +105,8 @@
     "kind": "drinks"
   },
   {
-    "id": "wheat-beer",
-    "name": "בירת חיטה",
-    "kind": "drinks"
-  },
-  {
-    "id": "negroni",
-    "name": "נגרוני",
-    "kind": "drinks"
-  },
-  {
-    "id": "freezer-burn",
-    "name": "כוויית הקפאה",
-    "kind": "science"
-  },
-  {
-    "id": "surface-area",
-    "name": "שטח פנים",
-    "kind": "science"
-  },
-  {
-    "id": "tea-steeping",
-    "name": "חליטת תה",
-    "kind": "techniques"
-  },
-  {
     "id": "mandoline",
     "name": "מנדולינה",
-    "kind": "techniques"
-  },
-  {
-    "id": "dutch-oven",
-    "name": "סיר ברזל יצוק",
     "kind": "techniques"
   },
   {
@@ -195,8 +125,303 @@
     "kind": "techniques"
   },
   {
-    "id": "mantecatura",
-    "name": "מנטקטורה",
+    "id": "brussels-sprouts",
+    "name": "כרוב ניצנים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "parsnip",
+    "name": "פסטינקה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "turnips",
+    "name": "לפת",
+    "kind": "ingredients"
+  },
+  {
+    "id": "kiwi",
+    "name": "קיווי",
+    "kind": "ingredients"
+  },
+  {
+    "id": "grapefruit",
+    "name": "אשכולית",
+    "kind": "ingredients"
+  },
+  {
+    "id": "green-onions",
+    "name": "בצל ירוק",
+    "kind": "ingredients"
+  },
+  {
+    "id": "tarragon",
+    "name": "טרגון",
+    "kind": "ingredients"
+  },
+  {
+    "id": "oregano",
+    "name": "אורגנו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "spelt",
+    "name": "כוסמין",
+    "kind": "ingredients"
+  },
+  {
+    "id": "mascarpone",
+    "name": "מסקרפונה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "port-wine",
+    "name": "פורט",
+    "kind": "drinks"
+  },
+  {
+    "id": "prosecco",
+    "name": "פרוסקו",
+    "kind": "drinks"
+  },
+  {
+    "id": "rose-wine",
+    "name": "יין רוזה",
+    "kind": "drinks"
+  },
+  {
+    "id": "ouzo",
+    "name": "אוזו",
+    "kind": "drinks"
+  },
+  {
+    "id": "lungo",
+    "name": "לונגו",
+    "kind": "drinks"
+  },
+  {
+    "id": "cafe-de-olla",
+    "name": "קפה דה אויה",
+    "kind": "drinks"
+  },
+  {
+    "id": "rice-milk",
+    "name": "חלב אורז",
+    "kind": "drinks"
+  },
+  {
+    "id": "stout",
+    "name": "בירה שחורה",
+    "kind": "drinks"
+  },
+  {
+    "id": "lager",
+    "name": "לאגר",
+    "kind": "drinks"
+  },
+  {
+    "id": "sobacha",
+    "name": "תה כוסמת",
+    "kind": "drinks"
+  },
+  {
+    "id": "mpemba-effect",
+    "name": "אפקט מפמבה",
+    "kind": "science"
+  },
+  {
+    "id": "tongue-map",
+    "name": "מפת הלשון",
+    "kind": "science"
+  },
+  {
+    "id": "egg-shell-color",
+    "name": "צבע קליפת הביצה",
+    "kind": "science"
+  },
+  {
+    "id": "ice-cream-overrun",
+    "name": "אוויר בגלידה",
+    "kind": "science"
+  },
+  {
+    "id": "sweet-and-salty",
+    "name": "מתוק ומלוח",
+    "kind": "science"
+  },
+  {
+    "id": "beer-foam",
+    "name": "קצף הבירה",
+    "kind": "science"
+  },
+  {
+    "id": "xanthan-gum",
+    "name": "קסנטן",
+    "kind": "science"
+  },
+  {
+    "id": "cooking-alcohol",
+    "name": "אלכוהול בבישול",
+    "kind": "science"
+  },
+  {
+    "id": "salt-and-yeast",
+    "name": "מלח ושמרים",
+    "kind": "science"
+  },
+  {
+    "id": "spicy-and-dairy",
+    "name": "חלב מול חריפות",
+    "kind": "science"
+  },
+  {
+    "id": "double-frying",
+    "name": "טיגון כפול",
     "kind": "techniques"
+  },
+  {
+    "id": "parchment-paper",
+    "name": "נייר אפייה",
+    "kind": "techniques"
+  },
+  {
+    "id": "immersion-blender",
+    "name": "בלנדר מוט",
+    "kind": "techniques"
+  },
+  {
+    "id": "springform-pan",
+    "name": "תבנית קפיצית",
+    "kind": "techniques"
+  },
+  {
+    "id": "pasta-machine",
+    "name": "מכונת פסטה",
+    "kind": "techniques"
+  },
+  {
+    "id": "spice-grinder",
+    "name": "מטחנת תבלינים",
+    "kind": "techniques"
+  },
+  {
+    "id": "chiffonade",
+    "name": "חיתוך לרצועות דקות",
+    "kind": "techniques"
+  },
+  {
+    "id": "peeling-tomatoes",
+    "name": "קילוף עגבניות",
+    "kind": "techniques"
+  },
+  {
+    "id": "segmenting-citrus",
+    "name": "פילוט הדרים",
+    "kind": "techniques"
+  },
+  {
+    "id": "al-dente",
+    "name": "אל דנטה",
+    "kind": "techniques"
+  },
+  {
+    "id": "bialy",
+    "name": "ביאליס",
+    "kind": "baking"
+  },
+  {
+    "id": "teiglach",
+    "name": "טייגלך",
+    "kind": "baking"
+  },
+  {
+    "id": "lemon-bars",
+    "name": "חיתוכיות לימון",
+    "kind": "baking"
+  },
+  {
+    "id": "sachertorte",
+    "name": "עוגת זאכר",
+    "kind": "baking"
+  },
+  {
+    "id": "black-forest-cake",
+    "name": "עוגת יער שחור",
+    "kind": "baking"
+  },
+  {
+    "id": "streusel",
+    "name": "שטרויזל",
+    "kind": "baking"
+  },
+  {
+    "id": "crostata",
+    "name": "קרוסטטה",
+    "kind": "baking"
+  },
+  {
+    "id": "stollen",
+    "name": "שטולן",
+    "kind": "baking"
+  },
+  {
+    "id": "flourless-chocolate-cake",
+    "name": "עוגת שוקולד בלי קמח",
+    "kind": "baking"
+  },
+  {
+    "id": "crumb-cheesecake",
+    "name": "עוגת גבינה פירורים",
+    "kind": "baking"
+  },
+  {
+    "id": "krupnik",
+    "name": "קרופניק",
+    "kind": "dishes"
+  },
+  {
+    "id": "fasolia",
+    "name": "פסוליה",
+    "kind": "dishes"
+  },
+  {
+    "id": "split-pea-soup",
+    "name": "מרק אפונה",
+    "kind": "dishes"
+  },
+  {
+    "id": "pasta-e-fagioli",
+    "name": "פסטה א פג׳ולי",
+    "kind": "dishes"
+  },
+  {
+    "id": "aglio-e-olio",
+    "name": "אליו א אוליו",
+    "kind": "dishes"
+  },
+  {
+    "id": "eggplant-parmigiana",
+    "name": "חציל פרמיג׳אנה",
+    "kind": "dishes"
+  },
+  {
+    "id": "coleslaw",
+    "name": "קולסלאו",
+    "kind": "dishes"
+  },
+  {
+    "id": "moroccan-carrot-salad",
+    "name": "סלט גזר מרוקאי",
+    "kind": "dishes"
+  },
+  {
+    "id": "fried-cauliflower",
+    "name": "כרובית מטוגנת",
+    "kind": "dishes"
+  },
+  {
+    "id": "mushroom-soup",
+    "name": "מרק פטריות",
+    "kind": "dishes"
   }
 ]

@@ -1367,46 +1367,46 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
-        "kumquat",
-        "creme-caramel",
-        "latent-heat",
-        "clementine",
-        "pomelo",
-        "sufganiyot",
-        "sahlab",
-        "hot-chocolate"
+        "lecso",
+        "surface-area",
+        "whole-wheat-bread",
+        "ladyfingers",
+        "mac-and-cheese",
+        "dutch-oven",
+        "pasta-alla-norma",
+        "americano"
       ],
-      "quiz": "creme-caramel"
+      "quiz": "lecso"
     },
     "afternoon": {
       "title": "צהריים במטבח.",
       "subtitle": "מה קורה בסיר, ולמה זה עובד.",
       "topics": [
-        "cholent",
-        "huevos-haminados",
-        "blondies",
+        "baba-au-rhum",
+        "black-garlic",
+        "tea-steeping",
+        "mantecatura",
+        "cacio-e-pepe",
+        "pepper",
         "pumpkin",
-        "kohlrabi",
-        "quince",
-        "borscht",
-        "roasting-vegetables"
+        "mint-tea"
       ],
-      "quiz": "huevos-haminados"
+      "quiz": "baba-au-rhum"
     },
     "evening": {
       "title": "אור נמוך, סיר חם.",
       "subtitle": "גילויים קטנים לסוף היום.",
       "topics": [
         "chestnuts",
-        "lahoh",
-        "crunch-sound",
-        "arugula",
-        "kale",
+        "creme-caramel",
+        "sherry",
+        "quince",
+        "persimmon",
         "panettone",
         "gingerbread",
         "starch"
       ],
-      "quiz": "lahoh"
+      "quiz": "creme-caramel"
     }
   }
 }
