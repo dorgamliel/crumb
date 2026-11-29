@@ -57,7 +57,7 @@
   },
   "https://en.wikipedia.org/wiki/Risotto": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Espresso": {
     "ok": true,
@@ -125,7 +125,7 @@
   },
   "https://en.wikipedia.org/wiki/Tea": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Caramelized_onions": {
     "ok": true,
@@ -145,7 +145,7 @@
   },
   "https://en.wikipedia.org/wiki/Tahini": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Agaricus_bisporus": {
     "ok": true,
@@ -173,7 +173,7 @@
   },
   "https://en.wikipedia.org/wiki/Food_browning": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Smoke_point": {
     "ok": true,
@@ -467,7 +467,7 @@
   },
   "https://en.wikipedia.org/wiki/Steaming": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity": {
     "ok": true,
@@ -487,7 +487,7 @@
   },
   "https://en.wikipedia.org/wiki/Latent_heat": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-11-29"
   },
   "https://he.wikipedia.org/wiki/ממולאים": {
     "ok": false,
@@ -517,11 +517,11 @@
   },
   "https://en.wikipedia.org/wiki/Retronasal_smell": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Taste": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Menthol": {
     "ok": true,
@@ -627,7 +627,7 @@
   },
   "https://en.wikipedia.org/wiki/Dutch_oven": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Mint_lemonade": {
     "ok": true,
@@ -756,7 +756,7 @@
   },
   "https://en.wikipedia.org/wiki/Sponge_cake": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Anthocyanin": {
     "ok": true,
@@ -966,7 +966,7 @@
   },
   "https://en.wikipedia.org/wiki/Spinach": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Cheesecake": {
     "ok": true,
@@ -1212,7 +1212,7 @@
   },
   "https://en.wikipedia.org/wiki/Actinidain": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Starch_gelatinization": {
     "ok": true,
@@ -1475,7 +1475,7 @@
   },
   "https://en.wikipedia.org/wiki/Spherification": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Zester": {
     "ok": true,
@@ -1487,7 +1487,7 @@
   },
   "https://en.wikipedia.org/wiki/Alginic_acid": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Arak_(drink)": {
     "ok": true,
@@ -1499,11 +1499,11 @@
   },
   "https://en.wikipedia.org/wiki/Soy_sauce": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Sorbet": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Sweet_potato": {
     "ok": true,
@@ -1523,7 +1523,7 @@
   },
   "https://en.wikipedia.org/wiki/Ice_cream_maker": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Iced_tea": {
     "ok": true,
@@ -1560,11 +1560,11 @@
   },
   "https://en.wikipedia.org/wiki/Stir_frying": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Wok": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Folding_(cooking)": {
     "ok": false,
@@ -1633,7 +1633,7 @@
   },
   "https://en.wikipedia.org/wiki/Freezer_burn": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Ghee": {
     "ok": true,
@@ -1736,7 +1736,7 @@
   },
   "https://en.wikipedia.org/wiki/Ladyfinger_(biscuit)": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Mascarpone": {
     "ok": true,
@@ -2569,7 +2569,7 @@
   },
   "https://extension.usu.edu/nutrition/research/tips-on-marinating-meat": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Plant_milk": {
     "ok": true,
@@ -2602,7 +2602,7 @@
   },
   "https://he.wikipedia.org/wiki/תרד": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Volatility_(chemistry)": {
     "ok": true,
@@ -2717,7 +2717,7 @@
   },
   "https://en.wikipedia.org/wiki/Smoothie": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Milkshake": {
     "ok": true,
@@ -3196,7 +3196,7 @@
   },
   "https://en.wikipedia.org/wiki/Gelato": {
     "ok": true,
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Sambusak": {
     "ok": true,
@@ -3270,7 +3270,7 @@
   },
   "https://en.wikipedia.org/wiki/Whole-wheat_flour": {
     "ok": true,
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Linseed_oil": {
     "ok": true,
@@ -4335,7 +4335,7 @@
   },
   "https://en.wiktionary.org/wiki/%D8%B5%D9%8A%D9%86%D9%8A%D8%A9": {
     "ok": true,
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Flavor_release": {
     "ok": false,
@@ -4387,7 +4387,7 @@
   },
   "https://he.wikipedia.org/wiki/%D7%98%D7%97%D7%99%D7%A0%D7%94": {
     "ok": true,
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-11-29"
   },
   "https://he.wikipedia.org/wiki/%D7%A7%D7%91%D7%91": {
     "ok": true,
@@ -4707,7 +4707,7 @@
   },
   "https://www.uoguelph.ca/foodscience/book-page/freezing-ice-cream": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-11-29"
   },
   "https://www.uoguelph.ca/foodscience/book-page/ice-cream-storage-and-shelf-life": {
     "ok": true,
@@ -5927,7 +5927,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   "https://www.kingarthurbaking.com/blog/2026/09/10/is-a-gas-oven-bad-for-bread": {
     "ok": true,
@@ -6005,7 +6005,7 @@
   },
   "https://www.americastestkitchen.com/recipes/15411-risotto-milanese": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-11-29"
   },
   "https://www.bbcgoodfood.com/recipes/fattoush": {
     "ok": true,
@@ -6442,7 +6442,7 @@
   },
   "https://www.ynet.co.il/articles/0,7340,L-4435825,00.html": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-11-29"
   },
   "https://www.ynet.co.il/articles/0,7340,L-5272912,00.html": {
     "ok": true,
@@ -8717,7 +8717,7 @@
   },
   "https://www.americastestkitchen.com/lessons/articles/2352-what-is-wok-hei": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-11-29"
   },
   "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/article/dining-out/what-is-wok-hei": {
     "ok": true,
@@ -13302,7 +13302,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -16277,5 +16277,487 @@
   "https://www.physlink.com/education/askexperts/ae626.cfm": {
     "ok": true,
     "checkedAt": "2026-11-28"
+  },
+  "https://en.wikipedia.org/wiki/Clafoutis": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/cherry-clafoutis-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Lecs%C3%B3": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/lifeandstyle/wordofmouth/2013/jun/19/how-to-make-perfect-clafoutis": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/cherry-clafoutis": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bonappetit.com/recipe/cherry-clafoutis": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Wheat_beer": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/cherry-clafouti-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-cherry-clafoutis": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/cherry-clafoutis-0": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/lifeandstyle/2013/jun/26/how-to-cook-perfect-clafoutis": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.nidcd.nih.gov/health/taste-disorders": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbc.co.uk/food/recipes/cherry_clafoutis_13361": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://extension.umn.edu/vegetables/growing-spinach": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bonappetit.com/recipe/cherry-clafoutis-2": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bjcp.org/style/2021/10/10A/weissbier/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://imbibemagazine.com/hefeweizen-facts-and-fiction/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=cacio+e+pepe+recipe+bbcgoodfood+OR+bonappetit+OR+theguardian": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/food/2021/apr/21/pasta-cacio-e-pepe-recipe-felicity-cloake-masterclass": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.scientificamerican.com/article/experts-why-cut-apples-turn-brown/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Sherry": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7581291/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Whole_wheat_bread": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-100-whole-wheat-bread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://he.wikipedia.org/wiki/לצ׳ו": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=risotto+bianco+parmesan+recipe+bbcgoodfood+OR+theguardian+OR+bonappetit": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=ratatouille+recipe+bbcgoodfood+OR+theguardian+OR+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=potato+gnocchi+recipe+bbcgoodfood+OR+kingarthurbaking+OR+theguardian+OR+bonappetit": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-wine/types-of-sherry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/how-sherry-is-made": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbc.co.uk/food/recipes/risotto_alla_parmigiana_56804": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bonappetit.com/recipe/bas-best-risotto": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-wines": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-wines/types-of-sherry-wines": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-wine": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-education": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/what-is-sherry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bonappetit.com/story/sherry-guide": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.olivemagazine.com/recipes/one-pots/hungarian-lecso/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/food/2019/aug/28/how-to-make-ratatouille-recipe-felicity-cloake-masterclass": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/ratatouille": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sherry.wine/sherry-wine/fino": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/potato-gnocchi-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Negroni": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/negroni": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.177milkstreet.com/recipes/hungarian-pepper-stew-tomatoes-sausage-lecso": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/1392/negroni": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.jstage.jst.go.jp/article/fstr/28/1/28_FSTR-D-21-00130/_html/-char/en": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://he.wikipedia.org/wiki/לצ'ו": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://he.wikipedia.org/wiki/לצו": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://he.wikipedia.org/wiki/לצ%27ו": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/ladyfingers-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/homemade-ladyfingers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/ladyfingers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/sponge-fingers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/crusty-no-knead-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/03/16/baking-bread-in-a-dutch-oven": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/no-knead-dutch-oven-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=dutch+oven+enameled+vs+cast+iron+braising+bread+site%3Aamericastestkitchen.com+OR+site%3Akingarthurbaking.com+OR+site%3Abonappetit.com": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Macaroni_and_cheese": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://lite.duckduckgo.com/lite/?q=bonappetit+enameled+cast+iron+is+not+nonstick": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://lite.duckduckgo.com/lite/?q=americastestkitchen+best+dutch+ovens+equipment+review": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bing.com/search?q=bonappetit+enameled+cast+iron+is+not+nonstick": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/articles/7073-turn-frozen-mango-into-creamy-sorbet": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/recipes/12654-lemon-sorbet": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bing.com/search?q=%22surface+area%22+cooking+science+browning+smaller+pieces+site%3Aamericastestkitchen.com+OR+site%3Aexploratorium.edu+OR+site%3Aextension": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+articles+dutch+oven+enameled+traditional+cast+iron+difference": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/articles/504-why-you-need-a-dutch-oven": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/articles/3664-best-cast-iron-cookware-benefits-traditional-vs-enameled": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://modernistcuisine.com/tag/mac-and-cheese": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/ultimate-macaroni-cheese": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/ISO_3103": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Pasta_alla_Norma": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Surface-area-to-volume_ratio": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=how+to+brew+tea+steeping+time+temperature+black+green+bbcgoodfood+OR+guardian+OR+tea.co.uk": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=Royal+Society+of+Chemistry+how+to+make+a+perfect+cup+of+tea+2003+Stapley": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/uk/2003/jun/25/science.highereducation": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.kingarthurbaking.com/recipes/genoise-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.aip.org/scilights/demystifying-the-creation-of-edible-spheres": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://app.ckbk.com/reference/food00011c15s001e001se003se004/steam-releases-a-lot-of-heat-when-it-condenses-into-water": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://pods.okstate.edu/fact-sheets/FAPC-142pod.pdf": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/2189-the-science-of-stir-frying-in-a-wok": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.ncausa.org/about-coffee/how-to-brew-coffee": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.lacucinaitaliana.com/italian-food/how-to-cook/pasta-alla-norma-history-and-secrets": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Steeping": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Tea_bag": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://html.duckduckgo.com/html/?q=mantecatura+risotto+technique": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bing.com/search?q=mantecatura+risotto": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://it.wikipedia.org/wiki/Mantecatura": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://it.wikipedia.org/wiki/Risotto": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wiktionary.org/wiki/mantecare": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://it.wikipedia.org/wiki/Mantecare": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/lifeandstyle/wordofmouth/2010/oct/21/how-to-cook-perfect-risotto": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.lacucinaitaliana.com/italian-food/how-to-cook/how-to-make-risotto": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bonappetit.com/story/how-to-make-risotto": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wiktionary.org/wiki/manteca": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=mantecatura+risotto+cold+butter+parmesan+off+the+heat": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.greatitalianchefs.com/recipes/pasta-alla-norma-recipe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=mantecatura+site%3Atheguardian.com+OR+site%3Agreatitalianchefs.com+OR+site%3Abbc.co.uk": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.theguardian.com/lifeandstyle/wordofmouth/2010/may/06/how-to-make-perfect-risotto": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.bbc.co.uk/food/articles/perfect_risotto": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.sbs.com.au/food/article/how-to-make-a-pasta-alla-norma-that-nonna-would-love-and-approve/hvizsmxwe": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.ynet.co.il/articles/0,7340,L-4261661,00.html": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://extension.missouri.edu/news/keep-july-4-cookouts-sweet-with-fresh-picked-corn": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://fieldreport.caes.uga.edu/news/the-a-maize-ing-thing-about-sweet-corn/": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://en.wikipedia.org/wiki/Sweet_corn": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://search.brave.com/search?q=extension+cooling+leftovers+shallow+containers+surface+area+cool+quickly": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://happyhealthy.extension.msstate.edu/food-safety/cooling-and-refrigerating-food": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://www.americastestkitchen.com/articles/7140-what-is-freezer-burn-ask-paul": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
+  },
+  "https://sites.udel.edu/weeklycropupdate/?p=142": {
+    "ok": true,
+    "checkedAt": "2026-11-29"
   }
 }

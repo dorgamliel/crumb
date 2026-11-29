@@ -1,0 +1,6 @@
+{
+  "id": "risotto",
+  "verdict": "pass",
+  "notes": "recipeDraft matches BA's Best Risotto (10 cups water, 6 Tbsp oil, 2 cups rice, 1 cup wine, 5 Tbsp butter, 1.75 cups Parmesan, 25-30 min); changed 1 Tbsp coarse salt to 1.75 tsp (BA's Diamond Crystal measure, Israeli coarse salt is denser), small Hebrew fix; also fixed pre-existing validator errors: removed 'בפעם הבאה' takeaway opener and added the BA page as a non-Wikipedia source.",
+  "issues": []
+}
