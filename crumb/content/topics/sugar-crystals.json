@@ -68,10 +68,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Inverted_sugar_syrup",
       "supports": "סוכר אינוורטי, לימון וקרם טרטר, דבש"
+    },
+    {
+      "title": "How to make caramel (without breaking a sweat)",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel",
+      "supports": "גבישים על דופן הסיר שמתחילים התגבשות ומברשת עם מים שממיסה אותם, הפסקת הערבוב אחרי שהסוכר נמס, חומצה שמפרקת סוכר לגלוקוזה ופרוקטוזה, וסירופ תירס ודבש שמעכבים התגבשות"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-11-30",
   "addedAt": "2026-10-09",
   "keywords": [
     "סירופ",
@@ -87,7 +93,7 @@
     "question": "למה מעבירים מברשת רטובה על דופן הסיר כשמבשלים סירופ סוכר?",
     "options": [
       "כדי לקרר את הסיר ולמנוע שריפה",
-      "כדי להמיס גבישים שעלולים להתחיל התגבשות של כל הסירופ",
+      "כדי להמיס גבישים שנדבקו לדופן",
       "כדי להחזיר לסירופ מים שהתאדו",
       "כדי להאט את ההשחמה"
     ],

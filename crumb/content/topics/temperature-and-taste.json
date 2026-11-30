@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Beer",
       "supports": "קירור מתחת ל־15.5 ו־10 מעלות מקהה את הטעם, לאגר בהיר קר ובירות חזקות בטמפרטורת החדר"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2021: Press release",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+      "supports": "מנטול מפעיל את חיישן הקור, וקפסאיצין מהצ׳ילי מפעיל חיישן של חום וכאב בקצות העצבים"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-11-30",
   "addedAt": "2026-11-03",
   "keywords": [
     "טמפרטורת הגשה",
@@ -82,7 +88,7 @@
     "question": "מה קורה ליין כשמגישים אותו קר יותר?",
     "options": [
       "הוא נעשה מתוק וריחני יותר",
-      "החמיצות והטאנינים בולטים יותר, והארומה נחלשת",
+      "החמיצות והטאנינים בולטים יותר",
       "הטאנינים נעלמים ממנו לגמרי",
       "הטעם לא משתנה, רק התחושה בפה"
     ],

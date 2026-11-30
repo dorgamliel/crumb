@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Persimmon",
       "supports": "אפרסמונים עפיצים, הזן שרון והבשלה בפחמן דו־חמצני"
+    },
+    {
+      "title": "Japanese Persimmon (Fruits of Warm Climates, Julia F. Morton)",
+      "publisher": "Purdue University, Center for New Crops and Plant Products",
+      "url": "https://hort.purdue.edu/newcrop/morton/japanese_persimmon.html",
+      "supports": "אפרסמון האצ׳יה עפיץ עד שהוא רך לגמרי, והסרת העפיצות מאפרסמונים בפחמן דו־חמצני"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-11-30",
   "addedAt": "2026-11-02",
   "keywords": [
     "עפיצות",
@@ -81,7 +87,7 @@
     "question": "מה גורם לתחושת היובש בפה אחרי לגימה של תה חזק?",
     "options": [
       "החום של התה מאדה את הרוק",
-      "טאנינים נקשרים לחלבוני הרוק וגורמים להם לשקוע",
+      "טאנינים נקשרים לחלבוני הרוק",
       "קולטני המרירות בלשון נחסמים",
       "הסוכר שבתה סופג את הרוק"
     ],

@@ -55,21 +55,6 @@
     "kind": "techniques"
   },
   {
-    "id": "spritz",
-    "name": "שפריץ",
-    "kind": "drinks"
-  },
-  {
-    "id": "limoncello",
-    "name": "לימונצ׳לו",
-    "kind": "drinks"
-  },
-  {
-    "id": "stand-mixer",
-    "name": "מיקסר עומד",
-    "kind": "techniques"
-  },
-  {
     "id": "cutting-board",
     "name": "קרש חיתוך",
     "kind": "techniques"
@@ -95,11 +80,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "tuiles",
-    "name": "טואיל",
-    "kind": "baking"
-  },
-  {
     "id": "nitro-cold-brew",
     "name": "קולד ברו בחנקן",
     "kind": "drinks"
@@ -107,11 +87,6 @@
   {
     "id": "mandoline",
     "name": "מנדולינה",
-    "kind": "techniques"
-  },
-  {
-    "id": "pizza-stone",
-    "name": "אבן אפייה",
     "kind": "techniques"
   },
   {
@@ -125,16 +100,6 @@
     "kind": "techniques"
   },
   {
-    "id": "brussels-sprouts",
-    "name": "כרוב ניצנים",
-    "kind": "ingredients"
-  },
-  {
-    "id": "parsnip",
-    "name": "פסטינקה",
-    "kind": "ingredients"
-  },
-  {
     "id": "turnips",
     "name": "לפת",
     "kind": "ingredients"
@@ -142,11 +107,6 @@
   {
     "id": "kiwi",
     "name": "קיווי",
-    "kind": "ingredients"
-  },
-  {
-    "id": "grapefruit",
-    "name": "אשכולית",
     "kind": "ingredients"
   },
   {
@@ -223,16 +183,6 @@
     "id": "sobacha",
     "name": "תה כוסמת",
     "kind": "drinks"
-  },
-  {
-    "id": "mpemba-effect",
-    "name": "אפקט מפמבה",
-    "kind": "science"
-  },
-  {
-    "id": "tongue-map",
-    "name": "מפת הלשון",
-    "kind": "science"
   },
   {
     "id": "egg-shell-color",
@@ -325,11 +275,6 @@
     "kind": "techniques"
   },
   {
-    "id": "bialy",
-    "name": "ביאליס",
-    "kind": "baking"
-  },
-  {
     "id": "teiglach",
     "name": "טייגלך",
     "kind": "baking"
@@ -360,11 +305,6 @@
     "kind": "baking"
   },
   {
-    "id": "stollen",
-    "name": "שטולן",
-    "kind": "baking"
-  },
-  {
     "id": "flourless-chocolate-cake",
     "name": "עוגת שוקולד בלי קמח",
     "kind": "baking"
@@ -373,21 +313,6 @@
     "id": "crumb-cheesecake",
     "name": "עוגת גבינה פירורים",
     "kind": "baking"
-  },
-  {
-    "id": "krupnik",
-    "name": "קרופניק",
-    "kind": "dishes"
-  },
-  {
-    "id": "fasolia",
-    "name": "פסוליה",
-    "kind": "dishes"
-  },
-  {
-    "id": "split-pea-soup",
-    "name": "מרק אפונה",
-    "kind": "dishes"
   },
   {
     "id": "pasta-e-fagioli",

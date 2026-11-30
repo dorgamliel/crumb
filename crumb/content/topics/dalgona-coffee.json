@@ -74,7 +74,18 @@
     "correct": 0,
     "explanation": "הייבוש של קפה נמס מסלק כמעט את כל השמנים, והם אלה שמפרקים קצף שבנוי על מים. בנוסף, בקפה הנמס יש רב־סוכרים ארוכים ומסיסים שמייצבים את הבועות, ולכן רק הוא נותן את הקצף הסמיך."
   },
-  "image": null,
+  "image": {
+    "key": "dalgona-coffee",
+    "width": 1280,
+    "height": 1707,
+    "alt": "כוס קפה דלגונה עם קצף קפה חום ומסולסל מעל חלב",
+    "credit": {
+      "author": "Wikieditkid",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=90560871"
+    }
+  },
   "status": "auto-checked",
   "origin": "pipeline",
   "addedAt": "2026-11-25",
