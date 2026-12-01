@@ -100,16 +100,6 @@
     "kind": "techniques"
   },
   {
-    "id": "turnips",
-    "name": "לפת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "kiwi",
-    "name": "קיווי",
-    "kind": "ingredients"
-  },
-  {
     "id": "green-onions",
     "name": "בצל ירוק",
     "kind": "ingredients"
@@ -122,11 +112,6 @@
   {
     "id": "oregano",
     "name": "אורגנו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "spelt",
-    "name": "כוסמין",
     "kind": "ingredients"
   },
   {
@@ -160,18 +145,8 @@
     "kind": "drinks"
   },
   {
-    "id": "cafe-de-olla",
-    "name": "קפה דה אויה",
-    "kind": "drinks"
-  },
-  {
     "id": "rice-milk",
     "name": "חלב אורז",
-    "kind": "drinks"
-  },
-  {
-    "id": "stout",
-    "name": "בירה שחורה",
     "kind": "drinks"
   },
   {
@@ -195,11 +170,6 @@
     "kind": "science"
   },
   {
-    "id": "sweet-and-salty",
-    "name": "מתוק ומלוח",
-    "kind": "science"
-  },
-  {
     "id": "beer-foam",
     "name": "קצף הבירה",
     "kind": "science"
@@ -220,23 +190,8 @@
     "kind": "science"
   },
   {
-    "id": "spicy-and-dairy",
-    "name": "חלב מול חריפות",
-    "kind": "science"
-  },
-  {
-    "id": "double-frying",
-    "name": "טיגון כפול",
-    "kind": "techniques"
-  },
-  {
     "id": "parchment-paper",
     "name": "נייר אפייה",
-    "kind": "techniques"
-  },
-  {
-    "id": "immersion-blender",
-    "name": "בלנדר מוט",
     "kind": "techniques"
   },
   {
@@ -270,11 +225,6 @@
     "kind": "techniques"
   },
   {
-    "id": "al-dente",
-    "name": "אל דנטה",
-    "kind": "techniques"
-  },
-  {
     "id": "teiglach",
     "name": "טייגלך",
     "kind": "baking"
@@ -285,18 +235,8 @@
     "kind": "baking"
   },
   {
-    "id": "sachertorte",
-    "name": "עוגת זאכר",
-    "kind": "baking"
-  },
-  {
     "id": "black-forest-cake",
     "name": "עוגת יער שחור",
-    "kind": "baking"
-  },
-  {
-    "id": "streusel",
-    "name": "שטרויזל",
     "kind": "baking"
   },
   {
@@ -313,11 +253,6 @@
     "id": "crumb-cheesecake",
     "name": "עוגת גבינה פירורים",
     "kind": "baking"
-  },
-  {
-    "id": "pasta-e-fagioli",
-    "name": "פסטה א פג׳ולי",
-    "kind": "dishes"
   },
   {
     "id": "aglio-e-olio",
@@ -337,16 +272,6 @@
   {
     "id": "moroccan-carrot-salad",
     "name": "סלט גזר מרוקאי",
-    "kind": "dishes"
-  },
-  {
-    "id": "fried-cauliflower",
-    "name": "כרובית מטוגנת",
-    "kind": "dishes"
-  },
-  {
-    "id": "mushroom-soup",
-    "name": "מרק פטריות",
     "kind": "dishes"
   }
 ]

@@ -6,7 +6,18 @@
   "kind": "ingredients",
   "column": "מיתוס או אמת",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "jerusalem-artichoke",
+    "width": 1280,
+    "height": 960,
+    "alt": "פקעות ארטישוק ירושלמי בגוונים בהירים ואדמדמים, עם שאריות אדמה",
+    "credit": {
+      "author": "Christian Guthier",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=16329938"
+    }
+  },
   "season": [
     12,
     1,
