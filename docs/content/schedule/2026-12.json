@@ -98,46 +98,46 @@
       "title": "בוקר טוב, מטבח.",
       "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
       "topics": [
-        "apple-strudel",
-        "sachertorte",
-        "sweet-and-salty",
+        "black-forest-cake",
+        "lungo",
+        "spelt",
+        "mocha",
+        "segmenting-citrus",
+        "tarragon",
         "grapefruit",
-        "clementine",
-        "kumquat",
-        "candied-peel",
-        "stollen"
+        "candied-peel"
       ],
-      "quiz": "sachertorte"
+      "quiz": "black-forest-cake"
     },
     "afternoon": {
       "title": "כמה דקות של אוכל.",
       "subtitle": "בלי מתכון חובה. רק סקרנות.",
       "topics": [
+        "harissa",
+        "moroccan-carrot-salad",
+        "mascarpone",
+        "irish-coffee",
+        "hot-toddy",
+        "mulled-wine-spices",
         "kohlrabi",
-        "tuiles",
-        "spicy-and-dairy",
-        "guava",
-        "quince",
-        "pectin",
-        "spherification",
-        "french-onion-soup"
+        "tiramisu"
       ],
-      "quiz": "tuiles"
+      "quiz": "harissa"
     },
     "evening": {
       "title": "הערב במטבח.",
       "subtitle": "מה למדנו היום, ומה אפשר לנסות מחר.",
       "topics": [
-        "onion",
-        "bialy",
-        "stand-mixer",
         "sufganiyot",
+        "flourless-chocolate-cake",
+        "springform-pan",
         "latkes",
-        "lentil-soup",
-        "split-pea-soup",
-        "cumin"
+        "cocoa",
+        "hot-chocolate",
+        "sahlab",
+        "baking-powder"
       ],
-      "quiz": "bialy"
+      "quiz": "flourless-chocolate-cake"
     }
   },
   "2026-12-04": {
@@ -145,46 +145,46 @@
       "title": "לאט ובטעם.",
       "subtitle": "בלי לחץ. רק אוכל, ומה שמסתתר מאחוריו.",
       "topics": [
-        "latkes",
-        "double-frying",
-        "crispiness",
-        "sufganiyot",
-        "biscotti",
-        "gingerbread",
-        "chamomile-tea",
-        "brown-sugar"
+        "guava",
+        "aglio-e-olio",
+        "chiffonade",
+        "quince",
+        "persimmon",
+        "lentil-soup",
+        "split-pea-soup",
+        "pectin"
       ],
-      "quiz": "latkes"
+      "quiz": "aglio-e-olio"
     },
     "afternoon": {
       "title": "הפסקת צהריים מתוקה.",
       "subtitle": "גילוי קטן בין משימה למשימה.",
       "topics": [
-        "minestrone",
-        "spelt",
-        "immersion-blender",
-        "chestnuts",
-        "emulsions",
-        "ghee",
-        "viscosity",
-        "curry"
+        "apple-strudel",
+        "sachertorte",
+        "egg-shell-color",
+        "sponge-cake",
+        "french-onion-soup",
+        "onion",
+        "garlic",
+        "cheese"
       ],
-      "quiz": "spelt"
+      "quiz": "sachertorte"
     },
     "evening": {
       "title": "אחרי ארוחת הערב.",
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
-        "brussels-sprouts",
-        "al-dente",
-        "salting-boiling-water",
-        "kale",
-        "arugula",
-        "pizza",
-        "focaccia",
-        "hydration"
+        "dill",
+        "tuiles",
+        "xanthan-gum",
+        "gingerbread",
+        "brown-sugar",
+        "cookies-spread",
+        "chamomile-tea",
+        "brussels-sprouts"
       ],
-      "quiz": "al-dente"
+      "quiz": "tuiles"
     }
   },
   "2026-12-05": {
@@ -192,31 +192,31 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
-        "cocoa",
-        "kokosh-cake",
-        "stout",
-        "hot-chocolate",
-        "sahlab",
-        "baking-powder",
-        "sponge-cake",
-        "scones"
+        "kumquat",
+        "bialy",
+        "stand-mixer",
+        "clementine",
+        "pomelo",
+        "candied-peel",
+        "stollen",
+        "panettone"
       ],
-      "quiz": "cocoa"
+      "quiz": "bialy"
     },
     "afternoon": {
       "title": "באמצע היום.",
       "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
       "topics": [
-        "maamoul",
-        "ghraybeh",
-        "pizza-stone",
-        "semolina",
-        "lasagna",
-        "moussaka",
-        "pasta",
-        "capers"
+        "borscht",
+        "green-onions",
+        "port-wine",
+        "beets",
+        "carrots",
+        "roasting-vegetables",
+        "steaming",
+        "dumplings"
       ],
-      "quiz": "maamoul"
+      "quiz": "green-onions"
     },
     "evening": {
       "title": "ערב רגוע.",
@@ -225,11 +225,11 @@
         "kugelhopf",
         "marble-cake",
         "creaming",
-        "dill",
         "cardoon",
         "couscous",
-        "steaming",
-        "boiling-point"
+        "semolina",
+        "lasagna",
+        "moussaka"
       ],
       "quiz": "kugelhopf"
     }
@@ -241,12 +241,12 @@
       "topics": [
         "chickpeas",
         "fatteh",
-        "wok-hei",
+        "immersion-blender",
         "cholent",
         "hummus",
         "pita",
-        "lentils",
-        "olive-oil"
+        "cumin",
+        "coriander"
       ],
       "quiz": "fatteh"
     },
@@ -254,31 +254,31 @@
       "title": "באמצע היום.",
       "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
       "topics": [
-        "sugar-crystals",
-        "blondies",
-        "carbon-steel-pan",
-        "maple-syrup",
+        "maamoul",
+        "ghraybeh",
+        "spicy-and-dairy",
+        "ghee",
+        "curry",
+        "chestnuts",
         "smoke-point",
-        "pumpkin",
-        "roasting-vegetables",
-        "brussels-sprouts"
+        "boiling-point"
       ],
-      "quiz": "blondies"
+      "quiz": "maamoul"
     },
     "evening": {
       "title": "עוד דבר אחד לפני השינה.",
       "subtitle": "קצר, טעים, ונגמר בזמן.",
       "topics": [
-        "cast-iron",
-        "sourdough-discard",
-        "reactive-pans",
-        "mulled-wine-spices",
-        "hot-toddy",
-        "persimmon",
-        "quince",
-        "guava"
+        "risotto",
+        "blondies",
+        "al-dente",
+        "sugar-crystals",
+        "maple-syrup",
+        "tempering-chocolate",
+        "pumpkin",
+        "brownies"
       ],
-      "quiz": "cast-iron"
+      "quiz": "blondies"
     }
   },
   "2026-12-07": {
@@ -290,10 +290,10 @@
         "lahoh",
         "flambe",
         "olives",
-        "crepes",
-        "pomelo",
-        "clementine",
-        "candied-peel"
+        "capers",
+        "salt",
+        "focaccia",
+        "crepes"
       ],
       "quiz": "ratatouille"
     },
@@ -308,7 +308,7 @@
         "cloves",
         "mulled-wine-spices",
         "hot-toddy",
-        "pomegranate-juice"
+        "irish-coffee"
       ],
       "quiz": "kreplach"
     },
@@ -320,10 +320,10 @@
         "chraime",
         "volatile-aromas",
         "quince",
-        "kumquat",
+        "persimmon",
         "chamomile-tea",
-        "borscht",
-        "capsaicin"
+        "pomegranate-juice",
+        "sufganiyot"
       ],
       "quiz": "chraime"
     }
@@ -333,46 +333,46 @@
       "title": "בוקר טוב, מטבח.",
       "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
       "topics": [
-        "coriander",
+        "moka-pot",
         "mandelbrot",
         "smell-and-taste",
         "rye-bread",
-        "moka-pot",
-        "cookies-spread",
         "rugelach",
-        "croissant"
+        "croissant",
+        "orange-blossom-water",
+        "espresso"
       ],
-      "quiz": "coriander"
+      "quiz": "moka-pot"
     },
     "afternoon": {
       "title": "באמצע היום.",
       "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
       "topics": [
-        "gelatin",
-        "pan-sauce",
-        "reduction",
-        "kiwi",
-        "grapefruit",
         "candied-peel",
-        "panettone",
-        "stollen"
+        "sourdough-discard",
+        "osmosis",
+        "grapefruit",
+        "pomelo",
+        "clementine",
+        "stollen",
+        "panettone"
       ],
-      "quiz": "gelatin"
+      "quiz": "candied-peel"
     },
     "evening": {
       "title": "ערב רגוע.",
       "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
       "topics": [
-        "kubbeh",
-        "kubbeh-selek",
-        "gelatin-bloom",
-        "dumplings",
-        "jerusalem-artichoke",
-        "beets",
-        "carrots",
-        "nuts"
+        "viscosity",
+        "pan-sauce",
+        "reduction",
+        "spherification",
+        "emulsions",
+        "gelatin",
+        "kiwi",
+        "pasta-water"
       ],
-      "quiz": "kubbeh-selek"
+      "quiz": "pan-sauce"
     }
   },
   "2026-12-09": {
@@ -380,29 +380,29 @@
       "title": "בוקר של סקרנות.",
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
-        "harissa",
+        "jachnun",
         "golden-milk",
         "carotenoids",
-        "jachnun",
         "macarons",
         "labneh",
         "tamarind",
+        "kale",
         "lamination"
       ],
-      "quiz": "harissa"
+      "quiz": "jachnun"
     },
     "afternoon": {
       "title": "פינה שקטה בצהריים.",
       "subtitle": "משהו לקרוא, ואולי משהו לנסות הערב.",
       "topics": [
-        "garlic",
+        "minestrone",
         "tadka",
         "aquafaba",
         "meringue",
         "shortcrust",
+        "scones",
         "butter",
-        "madeleines",
-        "orange-blossom-water"
+        "caramel"
       ],
       "quiz": "tadka"
     },
@@ -410,16 +410,16 @@
       "title": "אחרי ארוחת הערב.",
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
-        "cholent",
-        "huevos-haminados",
-        "hard-boiled-eggs",
-        "apple-strudel",
-        "phyllo",
-        "puff-pastry",
-        "tarte-tatin",
-        "pistachios"
+        "kubbeh",
+        "kubbeh-selek",
+        "salting-boiling-water",
+        "pasta",
+        "pine-nuts",
+        "biscotti",
+        "basil",
+        "olive-oil"
       ],
-      "quiz": "huevos-haminados"
+      "quiz": "kubbeh-selek"
     }
   },
   "2026-12-10": {
@@ -427,31 +427,31 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
-        "salt",
-        "enzymatic-browning",
-        "parboiling",
-        "lentil-soup",
-        "split-pea-soup",
-        "cardoon",
-        "fish-sauce",
-        "omelette"
+        "pizza",
+        "kokosh-cake",
+        "pizza-stone",
+        "arugula",
+        "kale",
+        "brussels-sprouts",
+        "hydration",
+        "choux-pastry"
       ],
-      "quiz": "enzymatic-browning"
+      "quiz": "kokosh-cake"
     },
     "afternoon": {
       "title": "פינה שקטה בצהריים.",
       "subtitle": "משהו לקרוא, ואולי משהו לנסות הערב.",
       "topics": [
-        "french-onion-soup",
-        "tenderizing-enzymes",
-        "denaturation",
-        "kiwi",
-        "cheese",
-        "pasta-water",
-        "risotto",
-        "saffron"
+        "cholent",
+        "huevos-haminados",
+        "hard-boiled-eggs",
+        "braising",
+        "hot-chocolate",
+        "sahlab",
+        "malabi",
+        "almond-milk"
       ],
-      "quiz": "tenderizing-enzymes"
+      "quiz": "huevos-haminados"
     },
     "evening": {
       "title": "אחרי ארוחת הערב.",
@@ -460,11 +460,11 @@
         "goulash",
         "cilantro-soap",
         "collagen",
+        "split-pea-soup",
+        "lentil-soup",
+        "lentils",
         "paprika",
-        "shakshuka",
-        "malawach",
-        "sufganiyot",
-        "gluten"
+        "saffron"
       ],
       "quiz": "goulash"
     }
@@ -474,16 +474,16 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
-        "minestrone",
+        "madeleines",
         "fat-crystals",
         "espresso-crema",
+        "latkes",
+        "sufganiyot",
         "coffee-roasting",
         "coffee",
-        "tempering-chocolate",
-        "milk-foam",
-        "hot-chocolate"
+        "irish-coffee"
       ],
-      "quiz": "fat-crystals"
+      "quiz": "madeleines"
     },
     "afternoon": {
       "title": "באמצע היום.",
@@ -492,11 +492,11 @@
         "gingerbread",
         "tasting-and-seasoning",
         "tongue-map",
+        "jerusalem-artichoke",
         "kohlrabi",
         "ginger",
-        "turmeric",
-        "chai",
-        "browning"
+        "capsaicin",
+        "kimchi"
       ],
       "quiz": "tasting-and-seasoning"
     },
@@ -504,16 +504,16 @@
       "title": "עוד דבר אחד לפני השינה.",
       "subtitle": "קצר, טעים, ונגמר בזמן.",
       "topics": [
-        "split-pea-soup",
-        "hard-water",
-        "soaking-beans",
-        "lentil-soup",
-        "arugula",
-        "kale",
-        "brussels-sprouts",
-        "falafel"
+        "apple-strudel",
+        "gelatin-bloom",
+        "double-frying",
+        "phyllo",
+        "pistachios",
+        "nuts",
+        "chestnuts",
+        "sesame"
       ],
-      "quiz": "split-pea-soup"
+      "quiz": "gelatin-bloom"
     }
   },
   "2026-12-12": {
@@ -521,14 +521,14 @@
       "title": "בוקר של סקרנות.",
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
-        "tangzhong",
+        "omelette",
         "syneresis",
         "oven-spring",
-        "choux-pastry",
-        "tiramisu",
-        "cheesecake",
-        "espresso",
-        "hot-chocolate"
+        "fish-sauce",
+        "tangzhong",
+        "turmeric",
+        "bread-crust",
+        "kaak"
       ],
       "quiz": "syneresis"
     },
@@ -540,7 +540,7 @@
         "negroni",
         "vermouth",
         "star-anise",
-        "chestnuts",
+        "borscht",
         "kugelhopf",
         "stollen",
         "candied-peel"
@@ -556,11 +556,11 @@
         "blending-hot-soup",
         "pumpkin",
         "lentil-soup",
-        "latkes",
-        "sufganiyot",
-        "brioche"
+        "french-onion-soup",
+        "kumquat",
+        "clementine"
       ],
-      "quiz": "soy-milk"
+      "quiz": "split-pea-soup"
     }
   },
   "2026-12-13": {
@@ -568,14 +568,14 @@
       "title": "בוקר טוב, מטבח.",
       "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
       "topics": [
-        "kimchi",
+        "mushrooms",
         "reverse-creaming",
         "water-bath-steam-oven",
-        "mushrooms",
         "muffins",
         "banana-bread",
         "extraction",
-        "mulled-wine-spices"
+        "mulled-wine-spices",
+        "hot-toddy"
       ],
       "quiz": "reverse-creaming"
     },
@@ -583,14 +583,14 @@
       "title": "צהריים במטבח.",
       "subtitle": "מה קורה בסיר, ולמה זה עובד.",
       "topics": [
-        "borscht",
+        "minestrone",
         "heat-transfer",
         "mpemba-effect",
+        "cast-iron",
         "creme-brulee",
-        "caramel",
-        "french-onion-soup",
-        "caramelizing-onions",
-        "honey"
+        "dill",
+        "eggs",
+        "cholent"
       ],
       "quiz": "heat-transfer"
     },
@@ -598,14 +598,14 @@
       "title": "הערב במטבח.",
       "subtitle": "מה למדנו היום, ומה אפשר לנסות מחר.",
       "topics": [
-        "apple-strudel",
+        "borscht",
         "sauteing",
         "washing-mushrooms",
-        "baklava",
-        "walnuts",
-        "persimmon",
-        "quince",
-        "brownies"
+        "browning",
+        "gingerbread",
+        "cauliflower",
+        "ptitim",
+        "caramelizing-onions"
       ],
       "quiz": "sauteing"
     }
@@ -617,12 +617,12 @@
       "topics": [
         "majadra",
         "piperine",
-        "menthol-cooling",
+        "carbon-steel-pan",
         "pound-cake",
         "hibiscus-tea",
         "surface-tension",
-        "mint",
-        "basil"
+        "yogurt",
+        "zaatar"
       ],
       "quiz": "piperine"
     },
@@ -630,31 +630,31 @@
       "title": "כמה דקות של אוכל.",
       "subtitle": "בלי מתכון חובה. רק סקרנות.",
       "topics": [
-        "candied-peel",
-        "plant-cell-walls",
-        "osmosis",
-        "pomelo",
-        "panettone",
-        "grapefruit",
-        "clementine",
-        "kugelhopf"
+        "schnitzel",
+        "crispiness",
+        "crunch-sound",
+        "falafel",
+        "cardoon",
+        "flour",
+        "gnocchi",
+        "gluten"
       ],
-      "quiz": "candied-peel"
+      "quiz": "schnitzel"
     },
     "evening": {
       "title": "לסיים בטעם טוב.",
       "subtitle": "קריאה איטית ורעיון אחד ששווה לשמור.",
       "topics": [
-        "chiffon-cake",
+        "brussels-sprouts",
         "wheat-beer",
-        "foams",
-        "olive-oil-cake",
-        "milkshakes",
-        "dill",
+        "stout",
+        "kale",
+        "arugula",
         "fermentation",
-        "sourdough"
+        "sourdough",
+        "panettone"
       ],
-      "quiz": "chiffon-cake"
+      "quiz": "wheat-beer"
     }
   },
   "2026-12-15": {
@@ -662,16 +662,16 @@
       "title": "בוקר של סקרנות.",
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
-        "ptitim",
+        "maqluba",
         "betalains",
         "chlorophyll",
-        "pine-nuts",
-        "maqluba",
-        "cauliflower",
+        "mint",
+        "walnuts",
+        "persimmon",
         "borscht",
-        "matcha"
+        "tea"
       ],
-      "quiz": "betalains"
+      "quiz": "maqluba"
     },
     "afternoon": {
       "title": "כמה דקות של אוכל.",
@@ -680,11 +680,11 @@
         "quiche",
         "shrinking-crust",
         "blind-baking",
-        "eggs",
-        "cholent",
-        "schnitzel",
-        "challah",
-        "vanilla"
+        "quince",
+        "guava",
+        "chamomile-tea",
+        "lemon-tart",
+        "panna-cotta"
       ],
       "quiz": "shrinking-crust"
     },
@@ -692,14 +692,14 @@
       "title": "משהו טוב לסוף היום.",
       "subtitle": "לקרוא בנחת. אולי גם לקבל רעיון למחר.",
       "topics": [
-        "latkes",
+        "fried-rice",
         "retrogradation",
-        "waxy-vs-floury-potatoes",
-        "jerusalem-artichoke",
-        "sufganiyot",
-        "potato-gratin",
-        "sahlab",
-        "hot-chocolate"
+        "parboiling",
+        "soy-sauce",
+        "miso",
+        "ramen",
+        "rice",
+        "stuffed-vegetables"
       ],
       "quiz": "retrogradation"
     }
@@ -709,31 +709,31 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
-        "malabi",
+        "shakshuka",
         "white-cheese",
         "latent-heat",
-        "almond-milk",
-        "bread-crust",
-        "kaak",
-        "zaatar",
-        "sesame"
+        "puff-pastry",
+        "tarte-tatin",
+        "chiffon-cake",
+        "milk-foam",
+        "silan"
       ],
-      "quiz": "malabi"
+      "quiz": "white-cheese"
     },
     "afternoon": {
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
-        "stuffed-vegetables",
+        "chocolate-chip-cookies",
         "chewy-vs-crispy-cookies",
         "tonic-water",
-        "silan",
-        "rice",
-        "bibimbap",
-        "bulgur",
-        "lentil-soup"
+        "chocolate",
+        "hot-chocolate",
+        "sahlab",
+        "babka",
+        "kugelhopf"
       ],
-      "quiz": "stuffed-vegetables"
+      "quiz": "chocolate-chip-cookies"
     },
     "evening": {
       "title": "עוד דבר אחד לפני השינה.",
@@ -744,9 +744,9 @@
         "lecithin",
         "kale",
         "arugula",
-        "hot-chocolate",
-        "sahlab",
-        "pomegranate-juice"
+        "pomegranate-juice",
+        "egg-yolks",
+        "irish-coffee"
       ],
       "quiz": "cruciferous-aroma"
     }
@@ -756,46 +756,46 @@
       "title": "עוד לפני הקפה השני.",
       "subtitle": "שאלה, הסבר, ואולי רעיון לארוחת הערב.",
       "topics": [
+        "potato-gratin",
+        "tenderizing-enzymes",
+        "denaturation",
         "tortillas",
-        "nixtamalization",
-        "glazing",
         "polenta",
         "cornbread",
         "piping",
-        "coconut",
-        "hollandaise"
+        "coconut"
       ],
-      "quiz": "tortillas"
+      "quiz": "potato-gratin"
     },
     "afternoon": {
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
-        "hard-candy-glass",
+        "challah",
         "diffusion",
         "gluten-free-baking",
-        "split-pea-soup",
-        "lentil-soup",
-        "leeks",
-        "guava",
-        "quince"
+        "brioche",
+        "matcha",
+        "hollandaise",
+        "hard-candy-glass",
+        "milkshakes"
       ],
-      "quiz": "hard-candy-glass"
+      "quiz": "diffusion"
     },
     "evening": {
       "title": "לסיים בטעם טוב.",
       "subtitle": "קריאה איטית ורעיון אחד ששווה לשמור.",
       "topics": [
-        "gingerbread",
+        "malawach",
         "microwave-cooking",
         "heat-capacity",
-        "hot-toddy",
-        "mulled-wine-spices",
-        "cinnamon",
-        "hot-chocolate",
-        "cinnamon-rolls"
+        "chai",
+        "turkish-tea",
+        "turkish-coffee",
+        "cardamom",
+        "stollen"
       ],
-      "quiz": "microwave-cooking"
+      "quiz": "malawach"
     }
   },
   "2026-12-18": {
@@ -803,16 +803,16 @@
       "title": "פותחים את המזווה.",
       "subtitle": "חומרי גלם, טכניקות, וקצת מדע לבוקר.",
       "topics": [
-        "gnocchi",
+        "cinnamon-rolls",
         "steam-leavening",
         "altitude-cooking",
-        "flour",
         "pancakes",
         "shawarma",
         "kneading",
-        "cardamom"
+        "cappuccino",
+        "sweet-potato"
       ],
-      "quiz": "gnocchi"
+      "quiz": "cinnamon-rolls"
     },
     "afternoon": {
       "title": "כמה דקות של אוכל.",
@@ -821,11 +821,11 @@
         "bagel",
         "milk-skin",
         "sifting",
-        "cappuccino",
-        "braising",
         "fesenjan",
-        "tea",
-        "oolong"
+        "olive-oil-cake",
+        "oolong",
+        "paella",
+        "pumpkin"
       ],
       "quiz": "bagel"
     },
@@ -833,16 +833,16 @@
       "title": "הערב במטבח.",
       "subtitle": "מה למדנו היום, ומה אפשר לנסות מחר.",
       "topics": [
-        "paella",
+        "latkes",
         "tzfatit",
-        "kitchen-scale",
-        "sweet-potato",
-        "turkish-coffee",
-        "pumpkin",
-        "minestrone",
-        "mise-en-place"
+        "hard-water",
+        "sufganiyot",
+        "grapefruit",
+        "pomelo",
+        "candied-peel",
+        "panettone"
       ],
-      "quiz": "paella"
+      "quiz": "latkes"
     }
   },
   "2026-12-19": {
@@ -850,16 +850,16 @@
       "title": "עוד לפני הקפה השני.",
       "subtitle": "שאלה, הסבר, ואולי רעיון לארוחת הערב.",
       "topics": [
+        "whipping-cream",
+        "foams",
+        "sweet-and-salty",
+        "cheesecake",
+        "whisking",
         "basbousa",
-        "jasmine-tea",
-        "chrysanthemum-tea",
-        "pour-over",
-        "miso",
-        "ramen",
-        "yogurt",
-        "whipping-cream"
+        "baklava",
+        "pour-over"
       ],
-      "quiz": "basbousa"
+      "quiz": "whipping-cream"
     },
     "afternoon": {
       "title": "הפסקת צהריים מתוקה.",
@@ -867,12 +867,12 @@
       "topics": [
         "tagine",
         "kokumi",
-        "macerating",
-        "whisking",
+        "jasmine-tea",
+        "bulgur",
         "french-press",
         "earl-grey",
-        "stollen",
-        "kugelhopf"
+        "honey",
+        "vanilla"
       ],
       "quiz": "kokumi"
     },
@@ -880,16 +880,16 @@
       "title": "עוד דבר אחד לפני השינה.",
       "subtitle": "קצר, טעים, ונגמר בזמן.",
       "topics": [
-        "hot-chocolate",
-        "breadcrumbs",
-        "mocha",
-        "sahlab",
-        "churros",
-        "chocolate",
-        "kumquat",
-        "clementine"
+        "split-pea-soup",
+        "kitchen-scale",
+        "nixtamalization",
+        "lentil-soup",
+        "leeks",
+        "measuring-flour",
+        "mise-en-place",
+        "pad-thai"
       ],
-      "quiz": "hot-chocolate"
+      "quiz": "kitchen-scale"
     }
   },
   "2026-12-20": {
@@ -899,12 +899,12 @@
       "topics": [
         "bread-pudding",
         "carrot-juice",
-        "crunch-sound",
-        "pad-thai",
+        "soaking-beans",
         "horchata",
+        "cinnamon",
         "umami",
-        "soy-sauce",
-        "stir-frying"
+        "white-tea",
+        "bibimbap"
       ],
       "quiz": "bread-pudding"
     },
@@ -912,31 +912,31 @@
       "title": "פינה שקטה בצהריים.",
       "subtitle": "משהו לקרוא, ואולי משהו לנסות הערב.",
       "topics": [
-        "chocolate-chip-cookies",
-        "ristretto",
-        "piccolo",
+        "stir-frying",
+        "waxy-vs-floury-potatoes",
+        "wok-hei",
         "affogato",
         "apples",
-        "babka",
+        "aeropress",
         "celery",
-        "white-tea"
+        "apple-strudel"
       ],
-      "quiz": "chocolate-chip-cookies"
+      "quiz": "stir-frying"
     },
     "evening": {
       "title": "לסיים בטעם טוב.",
       "subtitle": "קריאה איטית ורעיון אחד ששווה לשמור.",
       "topics": [
-        "aeropress",
-        "darjeeling",
-        "caraway",
-        "dill",
-        "french-onion-soup",
         "chamomile-tea",
-        "panna-cotta",
-        "agar"
+        "darjeeling",
+        "chrysanthemum-tea",
+        "french-onion-soup",
+        "jerusalem-artichoke",
+        "potatoes",
+        "chestnuts",
+        "latkes"
       ],
-      "quiz": "aeropress"
+      "quiz": "chamomile-tea"
     }
   },
   "2026-12-21": {
@@ -945,8 +945,8 @@
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
         "ful-medames",
+        "reactive-pans",
         "acids-in-baking",
-        "chicory-coffee",
         "oats",
         "straining",
         "pierogi",
@@ -976,12 +976,12 @@
       "topics": [
         "empanadas",
         "knife-sharpening",
-        "ice-crystals",
+        "menthol-cooling",
         "yerba-mate",
         "pavlova",
-        "lemon-tart",
         "flat-white",
-        "eclairs"
+        "eclairs",
+        "kiwi"
       ],
       "quiz": "empanadas"
     }
@@ -993,7 +993,7 @@
       "topics": [
         "shortbread",
         "toasting-flour",
-        "freezer-burn",
+        "macerating",
         "linzer-cookies",
         "almonds",
         "rolling-dough",
@@ -1007,13 +1007,13 @@
       "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
       "topics": [
         "tabbouleh",
-        "plating",
+        "breadcrumbs",
+        "chicory-coffee",
         "cortado",
         "spinach",
         "rooibos",
         "salt-in-baking",
-        "souffle",
-        "cannoli"
+        "souffle"
       ],
       "quiz": "tabbouleh"
     },
@@ -1022,15 +1022,62 @@
       "subtitle": "מה למדנו היום, ומה אפשר לנסות מחר.",
       "topics": [
         "musakhan",
+        "glazing",
+        "freezer-burn",
         "genmaicha",
+        "cannoli",
         "fennel",
         "ciabatta",
-        "arabic-coffee",
-        "ethylene-ripening",
-        "turkish-tea",
-        "invert-sugar"
+        "arabic-coffee"
       ],
       "quiz": "musakhan"
+    }
+  },
+  "2026-12-23": {
+    "morning": {
+      "title": "בוקר טוב, מטבח.",
+      "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
+      "topics": [
+        "lahmajun",
+        "enzymatic-browning",
+        "ristretto",
+        "barley",
+        "freekeh",
+        "grating",
+        "broccoli",
+        "invert-sugar"
+      ],
+      "quiz": "lahmajun"
+    },
+    "afternoon": {
+      "title": "צהריים במטבח.",
+      "subtitle": "מה קורה בסיר, ולמה זה עובד.",
+      "topics": [
+        "acid-and-vegetables",
+        "plant-cell-walls",
+        "caraway",
+        "ethylene-ripening",
+        "carrot-cake",
+        "chickpea-flour",
+        "pastry-cream",
+        "danish-pastry"
+      ],
+      "quiz": "acid-and-vegetables"
+    },
+    "evening": {
+      "title": "משהו טוב לסוף היום.",
+      "subtitle": "לקרוא בנחת. אולי גם לקבל רעיון למחר.",
+      "topics": [
+        "quinoa",
+        "ice-crystals",
+        "plating",
+        "chocolate-bloom",
+        "agar",
+        "chocolate-milk",
+        "crackers",
+        "lemon-verbena"
+      ],
+      "quiz": "quinoa"
     }
   }
 }

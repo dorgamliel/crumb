@@ -27,7 +27,7 @@
     "בשר חציל חתוך משחים מהר במגע עם אוויר",
     "את הקליפה והזרעים אוכלים, את הכותרת הירוקה מסירים"
   ],
-  "takeaway": "בפעם הבאה שאתם מכינים סלט חצילים, צלו חציל שלם ישר על להבת הכיריים. הפכו אותו מדי פעם עד שהוא רך לגמרי והקליפה שחורה, והניחו לו לנוח במסננת כדי שהנוזלים יטפטפו. רק אז קלפו, וערבבו עם לימון ושמן זית.",
+  "takeaway": "לסלט חצילים, צלו חציל שלם ישר על להבת הכיריים. הפכו אותו מדי פעם עד שהוא רך לגמרי והקליפה שחורה, והניחו לו לנוח במסננת כדי שהנוזלים יטפטפו. רק אז קלפו, וערבבו עם לימון ושמן זית.",
   "related": [
     {
       "target": "olive-oil",
@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Baba_ghanoush",
       "supports": "צלייה על להבה, באבא גנוש, מותבל וסלטי חצילים באזורים אחרים"
+    },
+    {
+      "title": "How Eggplants became Asian - genomes and elephants tell the story",
+      "publisher": "Finnish Museum of Natural History, University of Helsinki",
+      "url": "https://www.helsinki.fi/en/luomus/news/how-eggplants-became-asian-genomes-and-elephants-tell-story",
+      "supports": "החציל שייך למשפחת הסולניים, כמו העגבנייה ותפוח האדמה שהגיעו מאמריקה, ואילו החציל בוית לראשונה באסיה, באזור שבין סין להודו"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "addedAt": "2026-10-09",
   "keywords": [
     "חצילים",

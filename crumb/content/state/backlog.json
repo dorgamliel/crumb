@@ -100,29 +100,9 @@
     "kind": "techniques"
   },
   {
-    "id": "green-onions",
-    "name": "בצל ירוק",
-    "kind": "ingredients"
-  },
-  {
-    "id": "tarragon",
-    "name": "טרגון",
-    "kind": "ingredients"
-  },
-  {
     "id": "oregano",
     "name": "אורגנו",
     "kind": "ingredients"
-  },
-  {
-    "id": "mascarpone",
-    "name": "מסקרפונה",
-    "kind": "ingredients"
-  },
-  {
-    "id": "port-wine",
-    "name": "פורט",
-    "kind": "drinks"
   },
   {
     "id": "prosecco",
@@ -137,11 +117,6 @@
   {
     "id": "ouzo",
     "name": "אוזו",
-    "kind": "drinks"
-  },
-  {
-    "id": "lungo",
-    "name": "לונגו",
     "kind": "drinks"
   },
   {
@@ -160,23 +135,8 @@
     "kind": "drinks"
   },
   {
-    "id": "egg-shell-color",
-    "name": "צבע קליפת הביצה",
-    "kind": "science"
-  },
-  {
-    "id": "ice-cream-overrun",
-    "name": "אוויר בגלידה",
-    "kind": "science"
-  },
-  {
     "id": "beer-foam",
     "name": "קצף הבירה",
-    "kind": "science"
-  },
-  {
-    "id": "xanthan-gum",
-    "name": "קסנטן",
     "kind": "science"
   },
   {
@@ -195,11 +155,6 @@
     "kind": "techniques"
   },
   {
-    "id": "springform-pan",
-    "name": "תבנית קפיצית",
-    "kind": "techniques"
-  },
-  {
     "id": "pasta-machine",
     "name": "מכונת פסטה",
     "kind": "techniques"
@@ -210,18 +165,8 @@
     "kind": "techniques"
   },
   {
-    "id": "chiffonade",
-    "name": "חיתוך לרצועות דקות",
-    "kind": "techniques"
-  },
-  {
     "id": "peeling-tomatoes",
     "name": "קילוף עגבניות",
-    "kind": "techniques"
-  },
-  {
-    "id": "segmenting-citrus",
-    "name": "פילוט הדרים",
     "kind": "techniques"
   },
   {
@@ -235,29 +180,14 @@
     "kind": "baking"
   },
   {
-    "id": "black-forest-cake",
-    "name": "עוגת יער שחור",
-    "kind": "baking"
-  },
-  {
     "id": "crostata",
     "name": "קרוסטטה",
-    "kind": "baking"
-  },
-  {
-    "id": "flourless-chocolate-cake",
-    "name": "עוגת שוקולד בלי קמח",
     "kind": "baking"
   },
   {
     "id": "crumb-cheesecake",
     "name": "עוגת גבינה פירורים",
     "kind": "baking"
-  },
-  {
-    "id": "aglio-e-olio",
-    "name": "אליו א אוליו",
-    "kind": "dishes"
   },
   {
     "id": "eggplant-parmigiana",
@@ -267,11 +197,6 @@
   {
     "id": "coleslaw",
     "name": "קולסלאו",
-    "kind": "dishes"
-  },
-  {
-    "id": "moroccan-carrot-salad",
-    "name": "סלט גזר מרוקאי",
     "kind": "dishes"
   }
 ]

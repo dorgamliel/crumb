@@ -27,7 +27,7 @@
     "הריח נמצא בשמנים שבשכבה הצהובה של הקליפה",
     "השכבה הלבנה שמתחת לקליפה עלולה להיות מרה"
   ],
-  "takeaway": "בפעם הבאה שאתם אופים עוגת לימון, גררו את הקליפה ישר לתוך הסוכר ושפשפו באצבעות דקה או שתיים, עד שהסוכר לח וריחני. רק אחר כך המשיכו במתכון.",
+  "takeaway": "אופים עוגת לימון? גררו את הקליפה ישר לתוך הסוכר ושפשפו באצבעות דקה או שתיים, עד שהסוכר לח וריחני. רק אחר כך המשיכו במתכון.",
   "related": [
     {
       "target": "acidity",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Zest_(ingredient)",
       "supports": "הגרידה, השכבה הלבנה המרה, שפשוף גרידה עם סוכר"
+    },
+    {
+      "title": "Beyond juice: all the ways you can bake with lemon",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/blog/2023/03/13/beyond-juice-all-the-ways-you-can-bake-with-lemon",
+      "supports": "השמנים הארומטיים נמצאים בשכבה החיצונית של הקליפה, השכבה הלבנה שמתחתיה מרה, ועיסוי הגרידה לתוך הסוכר בקצות האצבעות לפני שמוסיפים אותו למתכון"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-02",
   "addedAt": "2026-10-09",
   "keywords": [
     "גרידת לימון",
