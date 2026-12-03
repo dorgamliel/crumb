@@ -6,7 +6,18 @@
   "kind": "dishes",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "tzimmes",
+    "width": 1280,
+    "height": 853,
+    "alt": "צימס של בטטה, אגסים ושזיפים מיובשים בצלחת לבנה",
+    "credit": {
+      "author": "J Doll",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Pear_Tzimmes_(140491615).jpeg"
+    }
+  },
   "season": [
     9,
     10

@@ -29,7 +29,7 @@
   },
   "https://en.wikipedia.org/wiki/Meringue": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Choux_pastry": {
     "ok": true,
@@ -49,7 +49,7 @@
   },
   "https://en.wikipedia.org/wiki/Maillard_reaction": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Salt": {
     "ok": true,
@@ -137,7 +137,7 @@
   },
   "https://en.wikipedia.org/wiki/Edible_mushroom": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Caramelization": {
     "ok": true,
@@ -149,11 +149,11 @@
   },
   "https://en.wikipedia.org/wiki/Agaricus_bisporus": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Shiitake": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Green_tea": {
     "ok": true,
@@ -193,7 +193,7 @@
   },
   "https://en.wikipedia.org/wiki/Blanching_(cooking)": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Milk_froth": {
     "ok": false,
@@ -362,7 +362,7 @@
   },
   "https://en.wikipedia.org/wiki/Turkish_coffee": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Cold_brew_coffee": {
     "ok": true,
@@ -582,11 +582,11 @@
   },
   "https://en.wikipedia.org/wiki/Foam": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Whipped_cream": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Baking": {
     "ok": true,
@@ -719,7 +719,7 @@
   },
   "https://en.wikipedia.org/wiki/Tempura": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Potato_chip": {
     "ok": true,
@@ -1108,7 +1108,7 @@
   },
   "https://en.wikipedia.org/wiki/Nixtamalization": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Avocado": {
     "ok": true,
@@ -1435,7 +1435,7 @@
   },
   "https://en.wikipedia.org/wiki/Anethole": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Caper": {
     "ok": true,
@@ -1556,7 +1556,7 @@
   },
   "https://en.wikipedia.org/wiki/Carbonated_water": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Stir_frying": {
     "ok": true,
@@ -1653,7 +1653,7 @@
   },
   "https://en.wikipedia.org/wiki/Parmigiano_Reggiano": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Tyrosine": {
     "ok": true,
@@ -1708,7 +1708,7 @@
   },
   "https://en.wikipedia.org/wiki/Orange_flower_water": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Spanish_omelette": {
     "ok": true,
@@ -1720,7 +1720,7 @@
   },
   "https://en.wikipedia.org/wiki/Neroli": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Tiramisu": {
     "ok": true,
@@ -1899,7 +1899,7 @@
   },
   "https://en.wikipedia.org/wiki/Coleslaw": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Massaged_kale_salad": {
     "ok": false,
@@ -1937,7 +1937,7 @@
   },
   "https://en.wikipedia.org/wiki/Cabbage": {
     "ok": true,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-03"
   },
   "https://www.scienceofcooking.com/eggs/souffle.htm": {
     "ok": false,
@@ -2280,7 +2280,7 @@
   },
   "https://en.wikipedia.org/wiki/Dried_lime": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Borscht": {
     "ok": true,
@@ -2425,7 +2425,7 @@
   },
   "https://he.wikipedia.org/wiki/לימון_פרסי": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-03"
   },
   "https://he.wikipedia.org/wiki/בורשט": {
     "ok": true,
@@ -2646,7 +2646,7 @@
   },
   "https://en.wikipedia.org/wiki/Buckwheat": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Minestrone": {
     "ok": true,
@@ -3011,7 +3011,7 @@
   },
   "https://en.wikipedia.org/wiki/Apricot": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Honey_cake": {
     "ok": true,
@@ -3019,7 +3019,7 @@
   },
   "https://en.wikipedia.org/wiki/Dried_apricot": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Qamar_al-Din": {
     "ok": true,
@@ -3461,7 +3461,7 @@
   },
   "https://en.wikipedia.org/wiki/Quinoa": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Apple_pie": {
     "ok": true,
@@ -3506,7 +3506,7 @@
   "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2019-03-04-quinoa": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Pectin_methylesterase": {
     "ok": true,
@@ -3546,7 +3546,7 @@
   },
   "https://en.wikipedia.org/wiki/Climacteric_(botany)": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Taboon_bread": {
     "ok": true,
@@ -3621,7 +3621,7 @@
   },
   "https://en.wikipedia.org/wiki/Anthoxanthin": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Nabulsi_cheese": {
     "ok": true,
@@ -4030,7 +4030,7 @@
   },
   "https://en.wikipedia.org/wiki/Lactose": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Bronte_pistachio": {
     "ok": false,
@@ -4060,7 +4060,7 @@
   },
   "https://en.wikipedia.org/wiki/Reducing_sugar": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Bronte,_Sicily": {
     "ok": true,
@@ -4184,7 +4184,7 @@
   },
   "https://en.wikipedia.org/wiki/Parmigiana": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikibooks.org/wiki/Cookbook:Eggplant": {
     "ok": true,
@@ -7787,7 +7787,7 @@
   },
   "https://en.wikipedia.org/wiki/Ouzo_effect": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-03"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16042427&rettype=abstract&retmode=text": {
     "ok": true,
@@ -8434,7 +8434,7 @@
   },
   "https://en.wikipedia.org/wiki/Parchment_paper": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-03"
   },
   "https://en.wikipedia.org/wiki/Pyrex": {
     "ok": true,
@@ -8513,7 +8513,7 @@
   },
   "https://www.isu.edu/healthsciences/news/2019/alcohol-cooks-out-or-does-it": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-03"
   },
   "https://www.myjewishlearning.com/the-nosher/israeli-couscous-pilaf/": {
     "ok": true,
@@ -13823,7 +13823,7 @@
   },
   "https://www.parmigianoreggiano.com/faq": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-03"
   },
   "https://www.americastestkitchen.com/how_tos/5917-easy-egg-separation": {
     "ok": true,
@@ -15539,7 +15539,7 @@
   },
   "https://extension.illinois.edu/gardening/preparing-cabbage": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-03"
   },
   "https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-think-spring-with-more-green-vegetables": {
     "ok": true,
@@ -16624,7 +16624,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/genoise-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-03"
   },
   "https://www.aip.org/scilights/demystifying-the-creation-of-edible-spheres": {
     "ok": true,
@@ -17541,7 +17541,7 @@
   "https://www.kingarthurbaking.com/recipes/classic-pound-cake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-03"
   },
   "https://www.bonappetit.com/recipe/pink-pickled-turnips": {
     "ok": true,
@@ -18324,7 +18324,7 @@
   },
   "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645": {
     "ok": true,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-03"
   },
   "https://www.sbs.com.au/food/recipe/basic-tempura/rfkm6x0ln": {
     "ok": true,
@@ -18391,5 +18391,554 @@
   "https://www.americastestkitchen.com/lessons/articles/36-understanding-cutting-terms": {
     "ok": true,
     "checkedAt": "2026-12-02"
+  },
+  "https://en.wikipedia.org/wiki/Oregano": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Ouzo": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Wax_paper": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bonappetit.com/story/parchment-paper-vs-wax-paper": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/parchment-paper-vs-wax-paper": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/05/22/parchment-paper-vs-wax-paper": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/15751338/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.utwente.nl/en/news/2016/2/94736/the-ouzo-effect": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Strawberry": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=parchment+paper+vs+wax+paper+vs+foil+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/golden-vanilla-pound-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/vanilla-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/how_tos/11235-parchment-paper-versus-waxed-paper": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/equipment_reviews/the-best-parchment-paper": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+best+parchment+paper+equipment+review+temperature": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=ouzo+anethole+crystals+freezer+water+ice+louche": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/how_tos/5858-can-you-heat-parchment-paper-higher-than-manufacturers-recommend": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/6732-parchment-paper-vs-wax-paper": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/3887-yes-you-can-reuse-parchment-paper": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bonappetit.com/recipe/classic-pound-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/pound-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map:_General_Chemistry_(Petrucci_et_al.)/13:_Solutions_and_their_Physical_Properties/13.05:_Solubilities_of_Gases": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.loveandlemons.com/pound-cake/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/recipes/9010-classic-pound-cake": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=chemistry+world+ouzo+effect+anethole": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=how+to+peel+tomatoes+score+blanch+ice+bath+extension+OR+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.acs.org/molecule-of-the-week/archive/a/anethole.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/how-to-peel-tomatoes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.chm.bris.ac.uk/motm/anethole/anetholeh.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://nchfp.uga.edu/how/can/tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://nchfp.uga.edu/how/can/how-do-i-can-tomatoes/tomatoes-whole-or-halved-packed-in-water": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/sour-cream-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://extension.purdue.edu/extmedia/HHS/HHS-803-W.pdf": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/cream-cheese-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/whipped-cream-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/brown-butter-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=peeling+tomatoes+boiling+water+30+to+60+seconds+cold+water+slip+off+skins+nchfp": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+how+to+peel+tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/almond-biscotti-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/basic-muffins-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/how_tos/5952-peeling-tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/694-how-to-preserve-summer-tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-almond-biscotti-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.recipetineats.com/biscotti/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.recipetineats.com/almond-biscotti/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.loveandlemons.com/biscotti-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/biscotti": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Jaffa_orange": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Crostata": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/basic-muffin-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/blueberry-muffins-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.recipetineats.com/blueberry-muffins/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/basic-muffins": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/blueberry-muffins": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.loveandlemons.com/blueberry-muffins/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-muffins": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Lemon_bar": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bonappetit.com/recipe/jam-crostata": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-bars-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://citrusvariety.ucr.edu/citrus/shamouti.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/how_tos/14182-the-bitter-appeal-of-orange-blossom-water": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.joyofbaking.com/PoundCake.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/original-pound-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.epicurious.com/recipes/food/views/classic-pound-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://he.wikipedia.org/wiki/תות_השדה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://annex.exploratorium.edu/cooking/eggs/pavlova-pop.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Tomato": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=tomato+peeling+mechanism+thermal+skin+review&retmax=10": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tomato+peeling%5Btitle%5D&retmax=15": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=39983479,38144816,36358094,36303323,35154177,34026075,29705321,15270484": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/38144816/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10740078/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+spice+grinder+blade+burr+whole+spices+ground": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/7714-how-to-toast-and-grind-spices-chiles": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/1156-essential-equipment-for-spices": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/2709-our-guide-to-storing-and-organizing-spices": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Prosecco": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://whc.unesco.org/en/list/1571/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=charmat+tank+method+prosecco+fresh+fruity+aromas+decanter+OR+winefolly": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-squares-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/jam-crostata-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.giallozafferano.com/recipes/Jam-tart.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/recipes/italian-jam-crostata-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.theguardian.com/food/2019/jul/21/ignore-the-champagne-snobs-charmat-method-fizz-is-charming": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Burr_mill": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/how_tos/11834-how-to-use-a-spice-mill": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Beer_head": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=ETH+Zurich+beer+foam+stability+study+tripel+Marangoni": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://ethz.ch/en/news-and-events/eth-news/news/2025/08/why-the-foam-on-belgian-beers-lasts-so-long.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%AA_%D7%A9%D7%93%D7%94": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%95%D7%98%D7%99": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=parmigiana+di+melanzane+recipe+lacucinaitaliana+OR+greatitalianchefs+OR+theguardian": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=does+alcohol+cook+off+azeotrope+evaporate+with+water+america%27s+test+kitchen+OR+seriouseats+OR+%22food+science%22": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.americastestkitchen.com/articles/7681-can-you-cook-off-the-alcohol-from-food-ask-paul": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.lacucinaitaliana.com/italian-food/italian-dishes/eggplant-parmesan-the-traditional-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.greatitalianchefs.com/recipes/aubergine-parmigiana-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.giallozafferano.com/recipes/Eggplant-parmigiana.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.theguardian.com/food/2019/aug/07/how-to-make-the-perfect-melanzane-alla-parmigiana-recipe-felicity-cloake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=does+salt+kill+yeast+touching+myth+king+arthur+OR+seriouseats+OR+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/07/05/does-salt-kill-yeast": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://plants.ces.ncsu.edu/plants/origanum-vulgare/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://en.wikipedia.org/wiki/Lippia_graveolens": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/07/29/why-is-salt-important-in-yeast-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+coleslaw+salt+cabbage+watery+mayonnaise": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://hodmedods.co.uk/blogs/recipes/traditional-british-mushy-peas": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.myjewishlearning.com/?p=196824": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.myjewishlearning.com/the-nosher/this-fragrant-persian-stew-tastes-like-home/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://hgic.clemson.edu/factsheet/strawberries/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/coleslaw": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-coleslaw": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bonappetit.com/recipe/classic-coleslaw": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bonappetit.com/recipe/creamy-coleslaw": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.epicurious.com/recipes/food/views/classic-coleslaw": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bing.com/search?q=site%3Aamericastestkitchen.com+coleslaw+salting+cabbage": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.bing.com/search?q=%D7%9B%D7%A8%D7%95%D7%91+%D7%A2%D7%95%D7%A0%D7%94+%D7%97%D7%95%D7%A8%D7%A3+%D7%99%D7%A8%D7%A7%D7%95%D7%AA+%D7%A2%D7%95%D7%A0%D7%AA%D7%99%D7%99%D7%9D": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://extension.umn.edu/fruit/growing-strawberries-home-garden": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://extension.illinois.edu/strawberries": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-apricot/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://extension.usu.edu/yardandgarden/research/apricots-in-the-home-garden.php": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7179108/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.splendidtable.org/recipes/shiitake-dashi": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://www.justonecookbook.com/vegan-shiitake-kombu-dashi/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://webarchive.library.unt.edu/eot2008/20090115223609/http://www.foodsci.uoguelph.ca/dairyedu/chem.html": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9141425/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8472807/": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
+  },
+  "https://chem.libretexts.org/Courses/Whitworth_University/Science_of_Food_(Russel)/07%3A_Carbohydrates/7.02%3A_Disaccharides": {
+    "ok": true,
+    "checkedAt": "2026-12-03"
   }
 }

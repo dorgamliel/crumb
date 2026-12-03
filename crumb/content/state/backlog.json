@@ -100,23 +100,8 @@
     "kind": "techniques"
   },
   {
-    "id": "oregano",
-    "name": "אורגנו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "prosecco",
-    "name": "פרוסקו",
-    "kind": "drinks"
-  },
-  {
     "id": "rose-wine",
     "name": "יין רוזה",
-    "kind": "drinks"
-  },
-  {
-    "id": "ouzo",
-    "name": "אוזו",
     "kind": "drinks"
   },
   {
@@ -135,38 +120,8 @@
     "kind": "drinks"
   },
   {
-    "id": "beer-foam",
-    "name": "קצף הבירה",
-    "kind": "science"
-  },
-  {
-    "id": "cooking-alcohol",
-    "name": "אלכוהול בבישול",
-    "kind": "science"
-  },
-  {
-    "id": "salt-and-yeast",
-    "name": "מלח ושמרים",
-    "kind": "science"
-  },
-  {
-    "id": "parchment-paper",
-    "name": "נייר אפייה",
-    "kind": "techniques"
-  },
-  {
     "id": "pasta-machine",
     "name": "מכונת פסטה",
-    "kind": "techniques"
-  },
-  {
-    "id": "spice-grinder",
-    "name": "מטחנת תבלינים",
-    "kind": "techniques"
-  },
-  {
-    "id": "peeling-tomatoes",
-    "name": "קילוף עגבניות",
     "kind": "techniques"
   },
   {
@@ -175,28 +130,313 @@
     "kind": "baking"
   },
   {
-    "id": "lemon-bars",
-    "name": "חיתוכיות לימון",
-    "kind": "baking"
-  },
-  {
-    "id": "crostata",
-    "name": "קרוסטטה",
-    "kind": "baking"
-  },
-  {
     "id": "crumb-cheesecake",
     "name": "עוגת גבינה פירורים",
     "kind": "baking"
   },
   {
-    "id": "eggplant-parmigiana",
-    "name": "חציל פרמיג׳אנה",
+    "id": "pecans",
+    "name": "פקאנים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "macadamia",
+    "name": "מקדמיה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "radicchio",
+    "name": "רדיקיו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "cranberries",
+    "name": "חמוציות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "raisins",
+    "name": "צימוקים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "pumpkin-seeds",
+    "name": "גרעיני דלעת",
+    "kind": "ingredients"
+  },
+  {
+    "id": "anise-seed",
+    "name": "אניס",
+    "kind": "ingredients"
+  },
+  {
+    "id": "ras-el-hanout",
+    "name": "ראס אל חנות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "baharat",
+    "name": "בהרט",
+    "kind": "ingredients"
+  },
+  {
+    "id": "flaky-salt",
+    "name": "מלח פתיתים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "dukkah",
+    "name": "דוקה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "garlic-turning-green",
+    "name": "שום שהכחיל",
+    "kind": "science"
+  },
+  {
+    "id": "oil-in-pasta-water",
+    "name": "שמן במי הפסטה",
+    "kind": "science"
+  },
+  {
+    "id": "chili-seeds-myth",
+    "name": "האם החריפות בזרעים",
+    "kind": "science"
+  },
+  {
+    "id": "copper-bowl-egg-whites",
+    "name": "קערת נחושת והקצפת חלבונים",
+    "kind": "science"
+  },
+  {
+    "id": "ice-dilution",
+    "name": "קרח שמדלל משקה",
+    "kind": "science"
+  },
+  {
+    "id": "freezing-bread",
+    "name": "הקפאת לחם",
+    "kind": "science"
+  },
+  {
+    "id": "sunken-cake",
+    "name": "עוגה ששוקעת באמצע",
+    "kind": "science"
+  },
+  {
+    "id": "clear-ice",
+    "name": "קרח שקוף",
+    "kind": "science"
+  },
+  {
+    "id": "slicing-hot-bread",
+    "name": "למה לא פורסים לחם חם",
+    "kind": "science"
+  },
+  {
+    "id": "glass-baking-dish",
+    "name": "תבנית זכוכית",
+    "kind": "science"
+  },
+  {
+    "id": "mufleta",
+    "name": "מופלטה",
+    "kind": "baking"
+  },
+  {
+    "id": "orange-cake",
+    "name": "עוגת תפוזים",
+    "kind": "baking"
+  },
+  {
+    "id": "sticky-toffee-pudding",
+    "name": "פודינג תמרים",
+    "kind": "baking"
+  },
+  {
+    "id": "grissini",
+    "name": "גריסיני",
+    "kind": "baking"
+  },
+  {
+    "id": "pastel-de-nata",
+    "name": "פסטל דה נאטה",
+    "kind": "baking"
+  },
+  {
+    "id": "egg-substitutes",
+    "name": "תחליפי ביצה באפייה",
+    "kind": "baking"
+  },
+  {
+    "id": "kipferl",
+    "name": "קיפפרל",
+    "kind": "baking"
+  },
+  {
+    "id": "saluf",
+    "name": "סלוף",
+    "kind": "baking"
+  },
+  {
+    "id": "egg-size-in-baking",
+    "name": "גודל הביצה באפייה",
+    "kind": "baking"
+  },
+  {
+    "id": "reducing-sugar",
+    "name": "הפחתת סוכר במתכון",
+    "kind": "baking"
+  },
+  {
+    "id": "puttanesca",
+    "name": "פוטנסקה",
     "kind": "dishes"
   },
   {
-    "id": "coleslaw",
-    "name": "קולסלאו",
+    "id": "kubbeh-hamusta",
+    "name": "קובה חמוסטה",
     "kind": "dishes"
+  },
+  {
+    "id": "frittata",
+    "name": "פריטטה",
+    "kind": "dishes"
+  },
+  {
+    "id": "pasta-al-limone",
+    "name": "פסטה לימון",
+    "kind": "dishes"
+  },
+  {
+    "id": "tomato-soup",
+    "name": "מרק עגבניות",
+    "kind": "dishes"
+  },
+  {
+    "id": "pumpkin-soup",
+    "name": "מרק דלעת",
+    "kind": "dishes"
+  },
+  {
+    "id": "potato-salad",
+    "name": "סלט תפוחי אדמה",
+    "kind": "dishes"
+  },
+  {
+    "id": "ejeh",
+    "name": "עג׳ה",
+    "kind": "dishes"
+  },
+  {
+    "id": "yemenite-soup",
+    "name": "מרק תימני",
+    "kind": "dishes"
+  },
+  {
+    "id": "orzo",
+    "name": "אורזו",
+    "kind": "dishes"
+  },
+  {
+    "id": "gin",
+    "name": "ג׳ין",
+    "kind": "drinks"
+  },
+  {
+    "id": "champagne",
+    "name": "שמפניה",
+    "kind": "drinks"
+  },
+  {
+    "id": "mojito",
+    "name": "מוחיטו",
+    "kind": "drinks"
+  },
+  {
+    "id": "espresso-martini",
+    "name": "אספרסו מרטיני",
+    "kind": "drinks"
+  },
+  {
+    "id": "cafe-bombon",
+    "name": "קפה בומבון",
+    "kind": "drinks"
+  },
+  {
+    "id": "einspanner",
+    "name": "איינשפנר",
+    "kind": "drinks"
+  },
+  {
+    "id": "kefir",
+    "name": "קפיר",
+    "kind": "drinks"
+  },
+  {
+    "id": "boza",
+    "name": "בוזה",
+    "kind": "drinks"
+  },
+  {
+    "id": "whisky",
+    "name": "ויסקי",
+    "kind": "drinks"
+  },
+  {
+    "id": "cold-foam",
+    "name": "קולד פום",
+    "kind": "drinks"
+  },
+  {
+    "id": "julienne",
+    "name": "ג׳וליאן",
+    "kind": "techniques"
+  },
+  {
+    "id": "bench-scraper",
+    "name": "קלף בצק",
+    "kind": "techniques"
+  },
+  {
+    "id": "rolling-pin",
+    "name": "מערוך",
+    "kind": "techniques"
+  },
+  {
+    "id": "silicone-molds",
+    "name": "תבניות סיליקון",
+    "kind": "techniques"
+  },
+  {
+    "id": "garlic-press",
+    "name": "מגרסת שום",
+    "kind": "techniques"
+  },
+  {
+    "id": "slow-cooker",
+    "name": "סיר בישול איטי",
+    "kind": "techniques"
+  },
+  {
+    "id": "oven-thermometer",
+    "name": "מדחום תנור",
+    "kind": "techniques"
+  },
+  {
+    "id": "rice-cooker",
+    "name": "סיר אורז",
+    "kind": "techniques"
+  },
+  {
+    "id": "proofing-basket",
+    "name": "סלסלת התפחה",
+    "kind": "techniques"
+  },
+  {
+    "id": "sheet-pan",
+    "name": "תבנית תנור שטוחה",
+    "kind": "techniques"
   }
 ]

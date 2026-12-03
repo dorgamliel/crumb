@@ -6,7 +6,18 @@
   "kind": "dishes",
   "column": "המטבח הישראלי",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "harira",
+    "width": 1280,
+    "height": 960,
+    "alt": "קערת חרירה עם גרגרי חומוס, אטריות דקות, עגבניות ועלי כוסברה",
+    "credit": {
+      "author": "Miansari66",
+      "source": "Wikimedia Commons",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=24469491"
+    }
+  },
   "season": [
     9,
     10,
