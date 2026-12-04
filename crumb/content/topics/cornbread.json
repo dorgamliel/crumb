@@ -67,6 +67,12 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Cornmeal",
       "supports": "קמח תירס כקמח גס מתירס מיובש, דרגות טחינה, הקשר לפולנטה"
+    },
+    {
+      "title": "Cornbread",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/cornbread-recipe",
+      "supports": "לחם תירס דרומי וצפוני נבדלים בכמות הסוכר, ושיטת מחבת ברזל יצוק מחוממת מראש לקרום פריך"
     }
   ],
   "status": "auto-checked",
@@ -111,5 +117,84 @@
   "review": {
     "checkedAt": "2026-11-01",
     "notes": "Cornbread and Cornmeal Wikipedia verified (quick bread, Native origins, Mexico ~6000 years, Cherokee additions, egg protein matrix, partial gelatinization and sandiness, south vs north, steel roller mills, hot cast-iron skillet); hedged baking-powder leavening with 'usually'. Takeaway hot-fat step includes caution."
+  },
+  "recipe": {
+    "serves": 12,
+    "minutes": 35,
+    "ingredients": [
+      {
+        "amount": 210,
+        "unit": "גרם",
+        "item": "קמח לבן",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 156,
+        "unit": "גרם",
+        "item": "קמח תירס צהוב גרגירי, כמו לפולנטה, לא קורנפלור",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 50,
+        "unit": "גרם",
+        "item": "סוכר",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 2,
+        "unit": "כפיות",
+        "item": "אבקת אפייה",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 0.25,
+        "unit": "כפית",
+        "item": "סודה לשתייה",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 0.75,
+        "unit": "כפית",
+        "item": "מלח",
+        "group": "לתערובת היבשה"
+      },
+      {
+        "amount": 283,
+        "unit": "גרם",
+        "item": "חלב, פושר",
+        "group": "לתערובת הרטובה"
+      },
+      {
+        "amount": 57,
+        "unit": "גרם",
+        "item": "חמאה לא מלוחה, מומסת ומצוננת",
+        "group": "לתערובת הרטובה"
+      },
+      {
+        "amount": 50,
+        "unit": "גרם",
+        "item": "שמן צמחי",
+        "group": "לתערובת הרטובה"
+      },
+      {
+        "amount": 1,
+        "item": "ביצה גדולה",
+        "group": "לתערובת הרטובה"
+      }
+    ],
+    "steps": [
+      "חממו תנור ל־190 מעלות. משחו קלות בשמן תבנית מרובעת או עגולה בקוטר 23 סנטימטרים, מחבת ברזל יצוק או תבנית ל־12 מאפינס.",
+      "שקלו את הקמח ואת קמח התירס. בקערה בינונית טרפו את שני הקמחים עם הסוכר, אבקת האפייה, הסודה לשתייה והמלח, עד שהתערובת אחידה בצבעה.",
+      "בקערה אחרת טרפו את החלב, החמאה המומסת, השמן והביצה, עד שהנוזל אחיד ואין בו פסים של חלמון.",
+      "שפכו את הנוזלים בבת אחת לתערובת הקמח וערבבו מהר ובעדינות, רק עד שכל הקמח נרטב ואין כיסים יבשים. אל תערבבו יותר מזה, אחרת לחם התירס ייצא קשה.",
+      "העבירו את הבלילה לתבנית ואפו 20 עד 25 דקות, עד שהשוליים מתחילים להתרחק מהדופן וקיסם שנועצים במרכז יוצא נקי. מאפינס אופים 14 עד 16 דקות.",
+      "צננו על רשת 5 דקות, חתכו והגישו חם."
+    ],
+    "note": "לקרום פריך יותר: משחו מחבת ברזל יצוק והכניסו אותה לתנור המתחמם ל־10 דקות. יצקו את הבלילה למחבת החמה עם כפפות תנור, ובדקו את לחם התירס כבר אחרי 15 דקות. אפשר גם לערבב פנימה ממש לפני האפייה חצי כוס גרעיני תירס וחצי כוס בצל ירוק קצוץ, ולהאריך את האפייה ב־3 עד 5 דקות.",
+    "source": {
+      "title": "Cornbread",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/cornbread-recipe"
+    }
   }
 }

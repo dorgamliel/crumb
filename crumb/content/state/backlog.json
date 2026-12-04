@@ -85,11 +85,6 @@
     "kind": "drinks"
   },
   {
-    "id": "mandoline",
-    "name": "מנדולינה",
-    "kind": "techniques"
-  },
-  {
     "id": "food-processor",
     "name": "מעבד מזון",
     "kind": "techniques"
@@ -135,11 +130,6 @@
     "kind": "baking"
   },
   {
-    "id": "pecans",
-    "name": "פקאנים",
-    "kind": "ingredients"
-  },
-  {
     "id": "macadamia",
     "name": "מקדמיה",
     "kind": "ingredients"
@@ -170,18 +160,8 @@
     "kind": "ingredients"
   },
   {
-    "id": "ras-el-hanout",
-    "name": "ראס אל חנות",
-    "kind": "ingredients"
-  },
-  {
     "id": "baharat",
     "name": "בהרט",
-    "kind": "ingredients"
-  },
-  {
-    "id": "flaky-salt",
-    "name": "מלח פתיתים",
     "kind": "ingredients"
   },
   {
@@ -192,16 +172,6 @@
   {
     "id": "garlic-turning-green",
     "name": "שום שהכחיל",
-    "kind": "science"
-  },
-  {
-    "id": "oil-in-pasta-water",
-    "name": "שמן במי הפסטה",
-    "kind": "science"
-  },
-  {
-    "id": "chili-seeds-myth",
-    "name": "האם החריפות בזרעים",
     "kind": "science"
   },
   {
@@ -217,11 +187,6 @@
   {
     "id": "freezing-bread",
     "name": "הקפאת לחם",
-    "kind": "science"
-  },
-  {
-    "id": "sunken-cake",
-    "name": "עוגה ששוקעת באמצע",
     "kind": "science"
   },
   {
@@ -242,16 +207,6 @@
   {
     "id": "mufleta",
     "name": "מופלטה",
-    "kind": "baking"
-  },
-  {
-    "id": "orange-cake",
-    "name": "עוגת תפוזים",
-    "kind": "baking"
-  },
-  {
-    "id": "sticky-toffee-pudding",
-    "name": "פודינג תמרים",
     "kind": "baking"
   },
   {
@@ -290,18 +245,8 @@
     "kind": "baking"
   },
   {
-    "id": "puttanesca",
-    "name": "פוטנסקה",
-    "kind": "dishes"
-  },
-  {
     "id": "kubbeh-hamusta",
     "name": "קובה חמוסטה",
-    "kind": "dishes"
-  },
-  {
-    "id": "frittata",
-    "name": "פריטטה",
     "kind": "dishes"
   },
   {
@@ -312,11 +257,6 @@
   {
     "id": "tomato-soup",
     "name": "מרק עגבניות",
-    "kind": "dishes"
-  },
-  {
-    "id": "pumpkin-soup",
-    "name": "מרק דלעת",
     "kind": "dishes"
   },
   {
@@ -340,11 +280,6 @@
     "kind": "dishes"
   },
   {
-    "id": "gin",
-    "name": "ג׳ין",
-    "kind": "drinks"
-  },
-  {
     "id": "champagne",
     "name": "שמפניה",
     "kind": "drinks"
@@ -362,11 +297,6 @@
   {
     "id": "cafe-bombon",
     "name": "קפה בומבון",
-    "kind": "drinks"
-  },
-  {
-    "id": "einspanner",
-    "name": "איינשפנר",
     "kind": "drinks"
   },
   {
@@ -392,11 +322,6 @@
   {
     "id": "julienne",
     "name": "ג׳וליאן",
-    "kind": "techniques"
-  },
-  {
-    "id": "bench-scraper",
-    "name": "קלף בצק",
     "kind": "techniques"
   },
   {

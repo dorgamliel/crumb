@@ -6,7 +6,18 @@
   "kind": "baking",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "flodni",
+    "width": 1280,
+    "height": 1707,
+    "alt": "פרוסת פלודני עם שכבות של פרג, אגוזים ותפוחים בין שכבות בצק זהוב",
+    "credit": {
+      "author": "Illustratedjc",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Fl%C3%B3dni.JPG"
+    }
+  },
   "season": [
     11,
     12,
