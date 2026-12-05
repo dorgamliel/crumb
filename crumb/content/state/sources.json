@@ -1,7 +1,7 @@
 {
   "https://en.wikipedia.org/wiki/Garlic": {
     "ok": true,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Brioche": {
     "ok": true,
@@ -161,7 +161,7 @@
   },
   "https://en.wikipedia.org/wiki/Polyphenol_oxidase": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Gelatin_dessert": {
     "ok": true,
@@ -177,7 +177,7 @@
   },
   "https://en.wikipedia.org/wiki/Smoke_point": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Carryover_cooking": {
     "ok": true,
@@ -193,7 +193,7 @@
   },
   "https://en.wikipedia.org/wiki/Blanching_(cooking)": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Milk_froth": {
     "ok": false,
@@ -215,7 +215,7 @@
   },
   "https://nchfp.uga.edu/how/freeze/blanching.html": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Baba_ghanoush": {
     "ok": true,
@@ -235,7 +235,7 @@
   },
   "https://nchfp.uga.edu/how/freeze/blanching": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Deglazing_(cooking)": {
     "ok": true,
@@ -287,7 +287,7 @@
   },
   "https://en.wikipedia.org/wiki/Almond": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Flour": {
     "ok": true,
@@ -382,7 +382,7 @@
   },
   "https://en.wikipedia.org/wiki/Sautéing": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Paprika": {
     "ok": true,
@@ -438,7 +438,7 @@
   },
   "https://en.wikipedia.org/wiki/Kibbeh": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Convection_oven": {
     "ok": true,
@@ -578,7 +578,7 @@
   },
   "https://en.wikipedia.org/wiki/Schnitzel": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Foam": {
     "ok": true,
@@ -594,7 +594,7 @@
   },
   "https://en.wikipedia.org/wiki/Staling": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Aquafaba": {
     "ok": true,
@@ -1260,7 +1260,7 @@
   },
   "https://en.wikipedia.org/wiki/Pyrazine": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Bourekas": {
     "ok": true,
@@ -1423,7 +1423,7 @@
   },
   "https://en.wikipedia.org/wiki/Illicium_verum": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Hamantash": {
     "ok": true,
@@ -1435,7 +1435,7 @@
   },
   "https://en.wikipedia.org/wiki/Anethole": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Caper": {
     "ok": true,
@@ -2363,7 +2363,7 @@
   },
   "https://en.wikipedia.org/wiki/Peanut": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Wine_and_food_matching": {
     "ok": true,
@@ -2465,7 +2465,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2017/02/28/baking-bread-with-steam": {
     "ok": true,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Aroma_compound": {
     "ok": true,
@@ -2832,7 +2832,7 @@
   },
   "https://en.wikipedia.org/wiki/Mirepoix": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Potato_starch": {
     "ok": true,
@@ -2888,7 +2888,7 @@
   },
   "https://en.wikipedia.org/wiki/Steam": {
     "ok": true,
-    "checkedAt": "2026-11-02"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Cappuccino": {
     "ok": true,
@@ -3294,7 +3294,7 @@
   },
   "https://en.wikipedia.org/wiki/Chocolate_bloom": {
     "ok": true,
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Bay_leaf": {
     "ok": true,
@@ -4501,7 +4501,7 @@
   },
   "https://en.wikipedia.org/wiki/Sweating_(cooking)": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikibooks.org/wiki/Cookbook:Sweat": {
     "ok": true,
@@ -4935,7 +4935,7 @@
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-05"
   },
   "https://www.kingarthurbaking.com/recipes/naturally-leavened-brioche-style-kugelhopf-recipe": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -5112,7 +5112,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/yemenite-chicken-soup-recipe-with-all-the-fixins/": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/An_Old_Woman_Cooking_Eggs": {
     "ok": false,
@@ -5781,7 +5781,7 @@
   },
   "https://en.wikipedia.org/wiki/Wiener_schnitzel": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-05"
   },
   "https://altonbrown.com/recipes/good-eats-roast-turkey/": {
     "ok": true,
@@ -6802,7 +6802,7 @@
   },
   "https://en.wikipedia.org/wiki/Hawaij": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-05"
   },
   "https://www.bonappetit.com/story/how-to-cook-dried-beans": {
     "ok": true,
@@ -7763,7 +7763,7 @@
   },
   "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=kubbeh&per_page=20": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-05"
   },
   "https://www.myjewishlearning.com/the-nosher/kubbeh-selek-beet-soup-with-meat-filled-dumplings/": {
     "ok": true,
@@ -7779,7 +7779,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/the-iraqi-jewish-dumpling-youve-never-heard-of/": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-05"
   },
   "https://he.wikipedia.org/wiki/%D7%A7%D7%95%D7%91%D7%94": {
     "ok": true,
@@ -8509,7 +8509,7 @@
   },
   "https://www.americastestkitchen.com/recipes/12371-chicken-schnitzel": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-05"
   },
   "https://www.isu.edu/healthsciences/news/2019/alcohol-cooks-out-or-does-it": {
     "ok": true,
@@ -12143,7 +12143,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/linzer-cookies-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-05"
   },
   "https://www.kingarthurbaking.com/recipes/madeleines-recipe": {
     "ok": false,
@@ -13550,7 +13550,7 @@
   },
   "https://en.wikipedia.org/wiki/Loquat": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-05"
   },
   "https://www.bbcgoodfood.com/recipes/basic-omelette": {
     "ok": true,
@@ -16371,7 +16371,7 @@
   },
   "https://www.scientificamerican.com/article/experts-why-cut-apples-turn-brown/": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Sherry": {
     "ok": true,
@@ -17154,7 +17154,7 @@
   },
   "https://www.asif.org/": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-05"
   },
   "https://www.bonappetit.com/story/how-to-make-caramel": {
     "ok": false,
@@ -18094,7 +18094,7 @@
   },
   "https://www.americastestkitchen.com/how_tos/5441-searing-vs-sauteing": {
     "ok": true,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-05"
   },
   "https://www.recipetineats.com/creamy-polenta/": {
     "ok": false,
@@ -18520,7 +18520,7 @@
   },
   "https://www.chm.bris.ac.uk/motm/anethole/anetholeh.htm": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-05"
   },
   "https://nchfp.uga.edu/how/can/tomatoes": {
     "ok": true,
@@ -19635,5 +19635,791 @@
   "https://commons.wikimedia.org/w/index.php?curid=83080766": {
     "ok": true,
     "checkedAt": "2026-12-04"
+  },
+  "https://en.wikipedia.org/wiki/Dukkah": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Radicchio": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/recipe/dukkah": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/dukkah-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theguardian.com/food/2019/jan/26/dukkah-recipes-yotam-ottolenghi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/dukkah": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.giallozafferano.com/recipes/panna-cotta.html": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/story/radicchio": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/story/how-to-cook-radicchio": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/radicchio": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/lemon-tart": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.saveur.com/article/Recipes/Dukkah/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.epicurious.com/recipes/food/views/dukkah-356623": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theguardian.com/lifeandstyle/2012/may/24/how-to-make-perfect-dukkah": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-lemon-tart": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/tarte-au-citron": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Ejjeh": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/ultimate-lemon-tart": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/עג'ה": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/search?q=lemon+tart": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-tart-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/french-lemon-tart-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.giallozafferano.com/recipes/lemon-tart.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Yemenite_soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://html.duckduckgo.com/html/?q=tarte+au+citron+recipe+guardian+OR+bbcgoodfood+OR+olivemagazine": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Marak_Teimani": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bing.com/search?q=tarte+au+citron+recipe+site%3Aolivemagazine.com": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=lemon+tart+recipe+site%3Aolivemagazine.com+OR+site%3Atheguardian.com+OR+site%3Abbcgoodfood.com": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=lemon+tart+recipe+olivemagazine": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Yemenite_Jewish_cuisine": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/מרק_תימני": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.olivemagazine.com/recipes/baking-and-desserts/lemon-tart/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-chicken-soup/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/recipe/yemenite-beef-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://toriavey.com/yemenite-chicken-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/recipe/yemenite-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=ajo+blanco+recipe+almonds+bread+garlic+olivemagazine+OR+bbcgoodfood+OR+guardian": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.epicurious.com/ingredients/radicchio-chicory-endive-guide-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theguardian.com/food/2021/jul/21/how-to-make-ajo-blanco-recipe-felicity-cloake": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/חוויג'": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/מטבח_יהודי_תימני": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.adeenasussman.com/recipes/yemenite-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.americastestkitchen.com/articles/3247-how-to-achieve-the-crispiest-puffiest-schnitzel-crust": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.americastestkitchen.com/how_tos/6354-taking-the-bite-out-of-radicchio": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.cooksillustrated.com/how_tos/6354-taking-the-bite-out-of-radicchio": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/רדיקיו": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/עולש_מצוי": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://html.duckduckgo.com/html/?q=ijjeh+recipe+parsley+omelette": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bing.com/search?q=ijjeh+recipe+parsley": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Cranberry": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://maureenabood.com/ijjeh-lebanese-parsley-omelet/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://cooking.nytimes.com/recipes/1017819-yemenite-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%A7_%D7%AA%D7%99%D7%9E%D7%A0%D7%99": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=pierogi+ruskie+recipe+potato+cheese+olivemagazine+OR+bbcgoodfood+OR+guardian+OR+nytimes": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbcgoodfood.com/recipes/pierogi": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bbc.co.uk/food/recipes/rafaels_pierogi_93244": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.themediterraneandish.com/?s=ijeh": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%98%D7%91%D7%97_%D7%94%D7%AA%D7%99%D7%9E%D7%A0%D7%99": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%9E%D7%98%D7%91%D7%97_%D7%99%D7%94%D7%95%D7%93%D7%99_%D7%AA%D7%99%D7%9E%D7%9F": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Eggah&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%95%D7%99%D7%92'": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/yemenite-beef-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/yemenite-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/yemenite-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/marak-teimani": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/yemenite-meat-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/kubbeh-hamusta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/kubbeh-hamusta-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/kubbeh-hamusta-sour-soup-with-dumplings/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/recipe/kubbeh-hamusta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.196flavors.com/kubbeh-hamusta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-beef-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.177milkstreet.com/recipes/yemeni-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.177milkstreet.com/recipes/yemeni-chicken-soup-with-hawaij": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/?s=hamusta": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://toriavey.com/marak-temani-yemenite-beef-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/recipe/yemeni-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-chicken-soup-2/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://html.duckduckgo.com/html/?q=kubbeh+hamusta+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jessicagavin.com/sauteing/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://asif.org/en/recipes/ejjeh-syrian-vegetable-fritters/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://ottolenghi.co.uk/recipes/kubbeh-hamusta": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=pierogi+ruskie+recipe+theguardian.com": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Vanillekipferl": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theguardian.com/food/2024/feb/07/how-to-make-perfect-pierogi-recipe-felicity-cloake": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Kipferl": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Vanillekipferl&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/vanillekipferl-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.saveur.com/article/recipes/kubbeh-hamusta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.austria.info/en/things-to-do/food-and-drink/recipes/vanillekipferl": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.saveur.com/kubbeh-hamusta-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://cooking.nytimes.com/recipes/1020943-kubbeh-hamusta": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/recipe/kubbeh-hamusta": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A1%D7%9C%D7%95%D7%A3": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%9C%D7%97%D7%95%D7%97": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A7%D7%95%D7%91%D7%A0%D7%94": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=hamusta&per_page=20": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Saluf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/saluf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/yemenite-saluf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/saluf/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-saluf-bread/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-to-make-saluf-yemenite-flatbread/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=kubbeh+hamusta+recipe+semolina+chard": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.ciafoodies.com/?p=153521": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://asif.org/recipes/kubbeh-hamusta/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Buckwheat_tea": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Buckwheat_tea&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.pastemagazine.com/food/10-strange-and-wonderful-korean-teas": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://html.duckduckgo.com/html/?q=saluf+yemenite+bread+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=foodish+anumuseum+kubbeh+hamusta": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/קובה_(מאכל)": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.mcgill.ca/oss/node/7106": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-saluf-with-nigella-seeds-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/5-yemenite-jewish-breads-to-eat-asap/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.diffordsguide.com/encyclopedia/128/bws/arak-araq-raki": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Pastel_de_nata": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://myjewishlearning.com/the-nosher/yemenite-saluf-with-nigella-seeds-recipe/print/205193": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=pastel+de+nata+recipe+guardian+OR+bbcgoodfood+OR+kingarthurbaking+OR+leitesculinaria": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theguardian.com/food/2023/mar/11/how-to-make-the-perfect-pastel-de-nata-recipe-felicity-cloake": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://jewishfoodsociety.org/recipes/yemenite-soup-with-chicken-and-hawaij": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=king+arthur+baking+how+to+freeze+bread+slice+before+freezing+thaw": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=freezing+bread+staling+refrigerator+retrogradation+extension+university": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/12/20/freeze-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/2025/07/24/how-to-defrost-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Laba_garlic": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://nchfp.uga.edu/how/can/selecting-preparing-canning/troubleshooting-pickled-vegetables/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=why+do+cranberries+float+four+air+pockets+bounce+university+extension": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://stories.tamu.edu/news/2023/11/09/cranberries-can-bounce-float-and-pollinate-themselves/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Cranberry_sauce": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Julienning": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.justonecookbook.com/buckwheat-tea/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/vanilla-crescents-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/recipes/viennese-crescents-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.justonecookbook.com/sobacha/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Banneton": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.scientificamerican.com/blog/cocktail-party-physics/pop-goes-the-new-year-popover-science/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theregister.com/2008/11/13/perfect_yorkshire_pud/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180919": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4745522": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252238": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://extension.psu.edu/garlic-a-powerful-vegetable": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://hgic.clemson.edu/factsheet/common-pickle-problems/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16131117/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.americastestkitchen.com/articles/julienne": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.epicurious.com/expert-advice/how-to-julienne-vegetables-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bonappetit.com/story/how-to-julienne": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/03/22/how-to-use-a-banneton": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://ipm.missouri.edu/meg/2009/11/A-Fresh-Approach-to-Non-browning-Apples/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.theperfectloaf.com/guides/how-to-use-a-banneton/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/16448193/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.canr.msu.edu/news/blooming_chocolate": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/specific-products-and-risks/commonly-occurring-issues-food/chocolate-bloom": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Champagne": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://nchfp.uga.edu/how/make-jam-jelly/jams-jellies-general-information/jellied-product-ingredients/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.smithsonianmag.com/innovation/the-science-behind-champagne-bubbles-180979272/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://physicsworld.com/a/six-secrets-of-champagne/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.decanter.com/wine-news/champagne-best-served-like-beer-say-french-52647": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=banneton+proofing+basket+king+arthur+baking": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/01/25/bannetons-brotforms-proofing-baskets": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=how+to+julienne+carrots+americastestkitchen+OR+seriouseats+OR+bonappetit+OR+finecooking": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.americastestkitchen.com/articles/6754-how-to-julienne-carrots-like-a-pro": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12692607/": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=%D7%A2%D7%92%27%D7%94+%D7%A4%D7%98%D7%A8%D7%95%D7%96%D7%99%D7%9C%D7%99%D7%94+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=ijeh+syrian+jewish+herb+fritters+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jewishfoodsociety.org/recipes/ejjeh-syrian-vegetable-fritters": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=myjewishlearning+syrian+frittata+you+will+make+again+and+again": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.jta.org/2020/05/27/food/the-syrian-frittata-you-will-make-again-and-again": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=vanillekipferl+recipe+kingarthurbaking+OR+theguardian+OR+bbcgoodfood+OR+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=vanillekipferl+king+arthur+baking": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=vanillekipferl+guardian+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.kingarthurbaking.com/blog/2011/11/28/vanilla-sugar-cookies-it-takes-a-community-to-build-a-cookie": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Kifli&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://search.brave.com/search?q=traditionelle+lebensmittel+kipferl+bml.gv.at": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/kipfel.html": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
+  },
+  "https://www.myjewishlearning.com/the-nosher/yemenite-chicken-soup-recipe-with-all-the-fixin-s/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-05"
+  },
+  "https://he.wikipedia.org/wiki/המטבח_התימני": {
+    "ok": true,
+    "checkedAt": "2026-12-05"
   }
 }

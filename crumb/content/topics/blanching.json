@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Almond",
       "supports": "שקדים חלוטים והסרת הקליפה"
+    },
+    {
+      "title": "Blanching Vegetables",
+      "publisher": "National Center for Home Food Preservation (University of Georgia)",
+      "url": "https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables",
+      "supports": "חליטה עוצרת אנזימים שפוגעים בטעם, בצבע ובמרקם, חליטה חסרה מעוררת את האנזימים, חליטה מוגזמת פוגעת בטעם ובצבע, זמנים לפי סוג וגודל, וקירור מהיר במים קרים או במי קרח"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-05",
   "addedAt": "2026-10-09",
   "keywords": [
     "הלבנה",

@@ -110,11 +110,6 @@
     "kind": "drinks"
   },
   {
-    "id": "sobacha",
-    "name": "תה כוסמת",
-    "kind": "drinks"
-  },
-  {
     "id": "pasta-machine",
     "name": "מכונת פסטה",
     "kind": "techniques"
@@ -132,16 +127,6 @@
   {
     "id": "macadamia",
     "name": "מקדמיה",
-    "kind": "ingredients"
-  },
-  {
-    "id": "radicchio",
-    "name": "רדיקיו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "cranberries",
-    "name": "חמוציות",
     "kind": "ingredients"
   },
   {
@@ -165,16 +150,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "dukkah",
-    "name": "דוקה",
-    "kind": "ingredients"
-  },
-  {
-    "id": "garlic-turning-green",
-    "name": "שום שהכחיל",
-    "kind": "science"
-  },
-  {
     "id": "copper-bowl-egg-whites",
     "name": "קערת נחושת והקצפת חלבונים",
     "kind": "science"
@@ -182,11 +157,6 @@
   {
     "id": "ice-dilution",
     "name": "קרח שמדלל משקה",
-    "kind": "science"
-  },
-  {
-    "id": "freezing-bread",
-    "name": "הקפאת לחם",
     "kind": "science"
   },
   {
@@ -215,23 +185,8 @@
     "kind": "baking"
   },
   {
-    "id": "pastel-de-nata",
-    "name": "פסטל דה נאטה",
-    "kind": "baking"
-  },
-  {
     "id": "egg-substitutes",
     "name": "תחליפי ביצה באפייה",
-    "kind": "baking"
-  },
-  {
-    "id": "kipferl",
-    "name": "קיפפרל",
-    "kind": "baking"
-  },
-  {
-    "id": "saluf",
-    "name": "סלוף",
     "kind": "baking"
   },
   {
@@ -243,11 +198,6 @@
     "id": "reducing-sugar",
     "name": "הפחתת סוכר במתכון",
     "kind": "baking"
-  },
-  {
-    "id": "kubbeh-hamusta",
-    "name": "קובה חמוסטה",
-    "kind": "dishes"
   },
   {
     "id": "pasta-al-limone",
@@ -265,24 +215,9 @@
     "kind": "dishes"
   },
   {
-    "id": "ejeh",
-    "name": "עג׳ה",
-    "kind": "dishes"
-  },
-  {
-    "id": "yemenite-soup",
-    "name": "מרק תימני",
-    "kind": "dishes"
-  },
-  {
     "id": "orzo",
     "name": "אורזו",
     "kind": "dishes"
-  },
-  {
-    "id": "champagne",
-    "name": "שמפניה",
-    "kind": "drinks"
   },
   {
     "id": "mojito",
@@ -320,11 +255,6 @@
     "kind": "drinks"
   },
   {
-    "id": "julienne",
-    "name": "ג׳וליאן",
-    "kind": "techniques"
-  },
-  {
     "id": "rolling-pin",
     "name": "מערוך",
     "kind": "techniques"
@@ -352,11 +282,6 @@
   {
     "id": "rice-cooker",
     "name": "סיר אורז",
-    "kind": "techniques"
-  },
-  {
-    "id": "proofing-basket",
-    "name": "סלסלת התפחה",
     "kind": "techniques"
   },
   {

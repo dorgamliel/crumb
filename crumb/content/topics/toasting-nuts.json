@@ -16,7 +16,7 @@
     "בבוטנים שנקלו יבש טעם הקלייה דועך מהר יותר",
     "חתיכות קטנות ודקות נקלות מהר יותר משלמות"
   ],
-  "takeaway": "בפעם הבאה שאתם מגישים אורז או חומוס, חממו כף שמן במחבת קטנה על אש בינונית והוסיפו חופן צנוברים. ערבבו בלי הפסקה, וכשהם זהובים בהירים שפכו אותם יחד עם השמן על המנה.",
+  "takeaway": "לפני שמגישים אורז או חומוס, חממו כף שמן במחבת קטנה על אש בינונית והוסיפו חופן צנוברים. ערבבו בלי הפסקה, וכשהם זהובים בהירים שפכו אותם יחד עם השמן על המנה.",
   "related": [
     {
       "target": "nuts",
@@ -58,14 +58,14 @@
       "supports": "קלייה יבשה נפוצה, אבל טעם הקלייה אובד מהר יותר מאשר בקלייה בשמן"
     },
     {
-      "title": "Maillard reaction",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Maillard_reaction",
-      "supports": "תגובת מייאר אחראית לצבע ולטעם של בוטנים קלויים ומזונות קלויים אחרים"
+      "title": "Assessing the Impact of Roasting Temperatures on Biochemical and Sensory Quality of Macadamia Nuts (Macadamia integrifolia)",
+      "publisher": "Foods (MDPI), דרך PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252238",
+      "supports": "בקליית אגוזים תגובת מייאר בין סוכרים לחומצות אמינו משנה את הצבע, הטעם והריח, ונוצרים בה פירזינים בעלי ריח אגוזי וקלוי"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-05",
   "addedAt": "2026-10-30",
   "keywords": [
     "קלייה",
