@@ -45,11 +45,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Reduction_(cooking)",
       "supports": "הגדרה, בישול בלי מכסה, ריכוז טעם, צמצום מוגזם, בעבוע מול רתיחה, סוכר וקולגן"
+    },
+    {
+      "title": "For a Clearer Stock, Simmer; Don't Boil",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/how-tos/9260-for-a-clearer-stock-simmer-dont-boil",
+      "supports": "רתיחה חזקה מערבבת שומן וחלבונים לתוך הציר והופכת אותו לעכור, ובעבוע עדין שומר אותו צלול"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-06",
   "keywords": [
     "רוטב",
     "ציר",
@@ -62,7 +68,7 @@
   "quiz": {
     "question": "למה כדאי לחכות עם המלח עד סוף הצמצום?",
     "options": [
-      "כי המלח מאט את האידוי",
+      "כי המלח מונע מהרוטב להסמיך",
       "כי המים מתאדים והמלח נשאר ומתרכז",
       "כי מלח שמתבשל הופך מר",
       "כי המלח מתאדה יחד עם המים"

@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Cold_brew_coffee",
       "supports": "שיטת ההכנה, זמני ההשריה, השפעת הטמפרטורה על המיצוי, חומציות, טפטוף איטי וחנקן"
+    },
+    {
+      "title": "Hot Brew Coffee Has Higher Antioxidant Levels Than Cold Brew",
+      "publisher": "Thomas Jefferson University",
+      "url": "https://www.jefferson.edu/news/2019/04/hot-brew-coffee-has-higher-antioxidant-levels-than-cold-brew.html",
+      "supports": "רמת החומציות של קפה קר בחליטה דומה לזו של קפה חם, אבל כמות החומצות הכוללת בו נמוכה יותר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-17",
+  "updatedAt": "2026-12-06",
   "addedAt": "2026-10-17",
   "keywords": [
     "קולד ברו",

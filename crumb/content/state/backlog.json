@@ -85,16 +85,6 @@
     "kind": "drinks"
   },
   {
-    "id": "food-processor",
-    "name": "מעבד מזון",
-    "kind": "techniques"
-  },
-  {
-    "id": "salad-spinner",
-    "name": "מייבש חסה",
-    "kind": "techniques"
-  },
-  {
     "id": "rose-wine",
     "name": "יין רוזה",
     "kind": "drinks"
@@ -130,11 +120,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "raisins",
-    "name": "צימוקים",
-    "kind": "ingredients"
-  },
-  {
     "id": "pumpkin-seeds",
     "name": "גרעיני דלעת",
     "kind": "ingredients"
@@ -143,16 +128,6 @@
     "id": "anise-seed",
     "name": "אניס",
     "kind": "ingredients"
-  },
-  {
-    "id": "baharat",
-    "name": "בהרט",
-    "kind": "ingredients"
-  },
-  {
-    "id": "copper-bowl-egg-whites",
-    "name": "קערת נחושת והקצפת חלבונים",
-    "kind": "science"
   },
   {
     "id": "ice-dilution",
@@ -165,23 +140,8 @@
     "kind": "science"
   },
   {
-    "id": "slicing-hot-bread",
-    "name": "למה לא פורסים לחם חם",
-    "kind": "science"
-  },
-  {
-    "id": "glass-baking-dish",
-    "name": "תבנית זכוכית",
-    "kind": "science"
-  },
-  {
     "id": "mufleta",
     "name": "מופלטה",
-    "kind": "baking"
-  },
-  {
-    "id": "grissini",
-    "name": "גריסיני",
     "kind": "baking"
   },
   {
@@ -190,33 +150,8 @@
     "kind": "baking"
   },
   {
-    "id": "egg-size-in-baking",
-    "name": "גודל הביצה באפייה",
-    "kind": "baking"
-  },
-  {
-    "id": "reducing-sugar",
-    "name": "הפחתת סוכר במתכון",
-    "kind": "baking"
-  },
-  {
-    "id": "pasta-al-limone",
-    "name": "פסטה לימון",
-    "kind": "dishes"
-  },
-  {
-    "id": "tomato-soup",
-    "name": "מרק עגבניות",
-    "kind": "dishes"
-  },
-  {
     "id": "potato-salad",
     "name": "סלט תפוחי אדמה",
-    "kind": "dishes"
-  },
-  {
-    "id": "orzo",
-    "name": "אורזו",
     "kind": "dishes"
   },
   {
@@ -230,11 +165,6 @@
     "kind": "drinks"
   },
   {
-    "id": "cafe-bombon",
-    "name": "קפה בומבון",
-    "kind": "drinks"
-  },
-  {
     "id": "kefir",
     "name": "קפיר",
     "kind": "drinks"
@@ -242,11 +172,6 @@
   {
     "id": "boza",
     "name": "בוזה",
-    "kind": "drinks"
-  },
-  {
-    "id": "whisky",
-    "name": "ויסקי",
     "kind": "drinks"
   },
   {

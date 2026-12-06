@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Feta",
       "supports": "סוגי החלב, ההבשלה במי מלח, מקור השם, כינוי המקור והערעור עליו, ושמירה במי מלח"
+    },
+    {
+      "title": "Feta PDO",
+      "publisher": "European Commission",
+      "url": "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/feta-pdo_en",
+      "supports": "פטה מוגנת מחלב כבשים ועזים, מבשילה במי מלח בשלב ראשון ואחר כך בקירור, לפחות חודשיים בסך הכול"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-12-06",
   "addedAt": "2026-10-22",
   "keywords": [
     "גבינה לבנה",

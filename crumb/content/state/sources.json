@@ -29,7 +29,7 @@
   },
   "https://en.wikipedia.org/wiki/Meringue": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Choux_pastry": {
     "ok": true,
@@ -97,7 +97,7 @@
   },
   "https://en.wikipedia.org/wiki/Umami": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Syn-Propanethial-S-oxide": {
     "ok": true,
@@ -117,7 +117,7 @@
   },
   "https://en.wikipedia.org/wiki/Pectin": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Honey": {
     "ok": true,
@@ -295,7 +295,7 @@
   },
   "https://en.wikipedia.org/wiki/Vanilla": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-06"
   },
   "https://www.cdc.gov/food-safety/foods/flour.html": {
     "ok": false,
@@ -366,7 +366,7 @@
   },
   "https://en.wikipedia.org/wiki/Cold_brew_coffee": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Focaccia": {
     "ok": true,
@@ -635,7 +635,7 @@
   },
   "https://en.wikipedia.org/wiki/Reduction_(cooking)": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Filo": {
     "ok": true,
@@ -805,7 +805,7 @@
   },
   "https://en.wikipedia.org/wiki/Agar": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Lentil": {
     "ok": true,
@@ -825,7 +825,7 @@
   },
   "https://en.wikipedia.org/wiki/Potato": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Ratatouille": {
     "ok": true,
@@ -1045,7 +1045,7 @@
   },
   "https://en.wikipedia.org/wiki/Ptitim": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Halloumi": {
     "ok": true,
@@ -1120,7 +1120,7 @@
   },
   "https://en.wikipedia.org/wiki/Feta": {
     "ok": true,
-    "checkedAt": "2026-10-22"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Pistachio": {
     "ok": true,
@@ -1136,7 +1136,7 @@
   },
   "https://en.wikipedia.org/wiki/Roux": {
     "ok": true,
-    "checkedAt": "2026-10-22"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Mise_en_place": {
     "ok": true,
@@ -3457,7 +3457,7 @@
   },
   "https://en.wikipedia.org/wiki/Kohlrabi": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Quinoa": {
     "ok": true,
@@ -4103,7 +4103,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/english-muffins-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-06"
   },
   "https://en.wikipedia.org/wiki/Crumpet": {
     "ok": true,
@@ -6802,7 +6802,7 @@
   },
   "https://en.wikipedia.org/wiki/Hawaij": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-06"
   },
   "https://www.bonappetit.com/story/how-to-cook-dried-beans": {
     "ok": true,
@@ -8438,7 +8438,7 @@
   },
   "https://en.wikipedia.org/wiki/Pyrex": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-06"
   },
   "https://www.americastestkitchen.com/search?q=broiler%20heat%20map": {
     "ok": true,
@@ -18073,7 +18073,7 @@
   },
   "https://annex.exploratorium.edu/cooking/eggs/eggscience.html": {
     "ok": true,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-06"
   },
   "https://www.kingarthurbaking.com/recipes/baklava-recipe": {
     "ok": false,
@@ -20421,5 +20421,456 @@
   "https://he.wikipedia.org/wiki/המטבח_התימני": {
     "ok": true,
     "checkedAt": "2026-12-05"
+  },
+  "https://en.wikipedia.org/wiki/Grissini": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Copper_bowl": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/recipes/grissini-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.bbcgoodfood.com/recipes/grissini": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.nature.com/articles/308667a0": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Ovotransferrin": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Tomato_soup": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/recipes/grissini-italian-breadsticks-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Orzo": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Cream_of_tartar": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Baharat": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.bbc.co.uk/food/recipes/grissini_83826": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Caf%C3%A9_bomb%C3%B3n": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/5786-do-you-really-need-a-copper-bowl-to-whip-egg-whites": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://es.wikipedia.org/wiki/Caf%C3%A9_bomb%C3%B3n": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://he.wikipedia.org/wiki/%D7%91%D7%94%D7%A8%D7%98": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-to-make-krembos-the-most-addictive-israeli-sweet/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://hort.extension.wisc.edu/articles/kohlrabi/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurflour.com/recipes/thin-n-crunchy-italian-breadsticks-grissini-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://cmsprod.kingarthurbaking.com/recipes/grissini-crunchy-italian-breadsticks-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.smithsonianmag.com/history/meet-the-forgotten-woman-who-revolutionized-microbiology-with-a-simple-kitchen-staple-180984572/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/recipes/grissini-crunchy-italian-breadsticks-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://leitesculinaria.com/88402/recipes-italian-breadsticks.html": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/recipes/4412-creamless-creamy-tomato-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/6122-how-to-turn-canned-tomatoes-into-the-tomato-iest-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://fieldreport.caes.uga.edu/publications/C1373/pectin-for-home-food-preservation/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/6333-spaghetti-with-lemon-and-olive-oil-al-limone": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://it.wikipedia.org/wiki/Grissino": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/7898-why-egg-size-matters": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Chicken_egg_sizes": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://kosher.com/recipe/crembo-recipe-3332": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Pasta_al_limone": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.bonappetit.com/recipe/pasta-al-limone": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.ynet.co.il/articles/0,7340,L-3682888,00.html": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.gov.il/BlobFolder/policy/ria_eggs/he/regulation_ria_eggs.pdf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.mako.co.il/news-money/consumer/Article-3b75bab5f65db11004.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/how-tos/6404-sugar-a-multitasker-in-baking-and-cooking": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/68-toasted-orzo-with-peas-and-parmesan": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://opentextbc.ca/ingredients/chapter/the-application-of-sugar/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/recipes/simple-tortillas-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2017/04/26/reduce-sugar-in-cake": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2017/03/15/reduce-sugar-in-cookies-and-bars": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/recipes/528-classic-creme-brulee": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Raisin": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=why+whip+egg+whites+in+copper+bowl+conalbumin+science": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/the-starchy-secrets-to-cooking-potatoes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://ui.adsabs.harvard.edu/abs/1984Natur.308..667M/abstract": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.abc.net.au/science/articles/2001/09/06/355781.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/4277-the-starchy-secrets-to-cooking-potatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://opentextbc.ca/ingredients/chapter/partially-dried-fruits": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://food.unl.edu/recipe/baharat-middle-eastern-spice-blend/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://ottolenghi.co.uk/baharat": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.sbs.com.au/food/article/spice-merchant-diary-baharat/t6qshsine": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.epicurious.com/ingredients/baharat-spice-blend-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.foodrepublic.com/1736275/spain-coffee-bombon-sweetened-condensed-milk": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.directoalpaladar.com/recetas-de-cocteles-y-bebidas/cafe-bombon-autentica-receta-cafe-leche-condensada-para-golosos": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://tastingtable.com/1179147/the-luxuriously-layered-spanish-coffee-you-need-to-know": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://ucanr.edu/node/100482": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.ams.usda.gov/sites/default/files/media/Exhibit%208%20CRMB-RAC_Industry_Brochureweb2016LR.pdf": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+copper+bowl+egg+whites": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+copper+bowl+egg+whites+cream+of+tartar": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561096": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/02/27/what-is-cream-of-tartar": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/how-tos/6468-egg-whites-101": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.nature.com/articles/s41598-017-06423-5": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+best+mixing+bowls": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=harold+mcgee+copper+bowl+egg+whites+1984+nature+silver+bowl+conalbumin+yellow": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://avocado.ucr.edu/short-history-hass-avocado": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=haroldmcgee.substack.com+eggs+again+old+and+new+whipping+whites": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://haroldmcgee.substack.com/p/eggs-again-old-and-new-whipping-whites": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+why+wait+to+slice+bread+hot+out+of+oven+cool": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+cool+bread+before+slicing+steam+gummy": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.nature.com/articles/s41598-018-34392-w": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/8064-why-you-should-cool-baked-goods": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/05/31/how-to-tell-if-bread-is-done": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.sciencehistory.org/education/scientific-biographies/fanny-angelina-hesse/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2015/09/15/keep-baking-crispy": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/07/08/the-best-way-to-store-yeast-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+glass+vs+metal+baking+pan+lower+temperature+25": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4515277": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/03/29/glass-or-metal-or-stoneware": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/19640953/": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-4": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=pyrex+glass+bakeware+safety+and+usage+instructions+sudden+temperature+changes": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.pyrexhome.com/pages/product-warranties-safety-and-usage": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Food_processor": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/how-tos/8230-why-color-matters-for-roux": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://sweetgum.nybg.org/science/the-hand-lens/explore/narratives-details/?irn=7440": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://linnean.org/news/2019/10/16/edmond-albius": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.177milkstreet.com/stories/how-to-cook-lentils": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+food+processor+tips+pulse+tricks": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/642-how-to-make-vegetable-prep-easier-with-your-food-processor": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/how_tos/5840-taking-the-pulse-of-your-food-processor": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/595-5-ingenious-ways-to-use-a-food-processor": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.rhs.org.uk/herbs/saffron": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://phys.org/news/2017-08-whisky.html": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.npr.org/sections/thetwo-way/2017/08/17/543902701/chemists-say-you-should-add-a-little-water-to-your-whisky-here-s-why": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Whisky": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Salad_spinner": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+salad+spinner+dry+greens+dressing": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.jefferson.edu/news/2019/04/hot-brew-coffee-has-higher-antioxidant-levels-than-cold-brew.html": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/feta-pdo_en": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/articles/3653-have-you-been-using-your-salad-spinner-wrong-i-have": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.fda.gov/food/buy-store-serve-safe-food/7-tips-cleaning-fruits-vegetables": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-06"
+  },
+  "https://search.brave.com/search?q=FDA+selecting+and+serving+produce+safely+pre-washed+bagged+running+water+leafy+greens": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Milk_coffee": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://www.americastestkitchen.com/how-tos/9260-for-a-clearer-stock-simmer-dont-boil": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://he.wikipedia.org/wiki/בהרט": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
+  },
+  "https://he.wikipedia.org/wiki/חוויאג'": {
+    "ok": true,
+    "checkedAt": "2026-12-06"
   }
 }

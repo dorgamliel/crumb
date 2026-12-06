@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Umami",
       "supports": "גילוי האומאמי, מקורות גלוטמט, הסינרגיה עם אינוזינאט וגואנילאט, דאשי"
+    },
+    {
+      "title": "Seaweeds for umami flavour in the New Nordic Cuisine",
+      "publisher": "Flavour (Springer Nature)",
+      "url": "https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-4",
+      "supports": "איקדה זיהה ב־1908 את הגלוטמט בקומבו, והסינרגיה בין גלוטמט לאינוזינאט מבוניטו מיובש או לגואנילאט משיטאקה מיובשות שעליה בנוי הדאשי"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-06",
   "addedAt": "2026-10-09",
   "keywords": [
     "טעם חמישי",
