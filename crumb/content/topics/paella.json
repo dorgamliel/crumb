@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Bomba_rice",
       "supports": "אורז בומבה, הספיגה שלו ולמה הוא לא נעשה דביק"
+    },
+    {
+      "title": "The Best Paella Pans",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/equipment-reviews/1693-paella-pans",
+      "supports": "מחבת רחבה ורדודה שפורשת את האורז על שטח גדול, ושכבת הסוקרט שצריך להיזהר שלא תישרף"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-07",
   "addedAt": "2026-10-20",
   "keywords": [
     "אורז",

@@ -9,7 +9,7 @@
     "key": "eclairs",
     "width": 1280,
     "height": 853,
-    "alt": "אקלרים עם ציפוי שוקולד, אחד חצוי ומראה קרם בפנים",
+    "alt": "אקלרים עם ציפוי שוקולד, וקרם בהיר שמציץ מהקצוות",
     "credit": {
       "author": "georgie_grd",
       "source": "Wikimedia Commons",
@@ -24,7 +24,7 @@
   ],
   "facts": [
     "השם בצרפתית פירושו ״ברק״",
-    "עד 1850 בערך נקרא ״לחם הדוכסית״",
+    "עד 1850 נקרא ״לחם הדוכסית״",
     "אותו בצק כמו פרופיטרולים, רק בצורה מוארכת"
   ],
   "takeaway": "אם אתם ממלאים אקלרים בבית, חכו שהקליפות יתקררו לגמרי, ומלאו אותן קרוב ככל האפשר להגשה. כך הקליפה נשארת פריכה והמילוי לא מספיק לרכך אותה.",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Fondant_icing",
       "supports": "פונדן יצוק כנוזל סמיך ופירוש השם בצרפתית"
+    },
+    {
+      "title": "Cream Puffs and Éclairs",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe",
+      "supports": "אותו בצק לפחזניות ולאקלרים, זילוף לצורה מוארכת, מילוי בקרם פטיסייר, שחרור האדים, קירור הקליפות ומילוי ממש לפני ההגשה"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-07",
   "addedAt": "2026-11-05",
   "keywords": [
     "אקלר",

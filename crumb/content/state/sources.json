@@ -33,7 +33,7 @@
   },
   "https://en.wikipedia.org/wiki/Choux_pastry": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Shortcrust_pastry": {
     "ok": true,
@@ -366,7 +366,7 @@
   },
   "https://en.wikipedia.org/wiki/Cold_brew_coffee": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Focaccia": {
     "ok": true,
@@ -719,7 +719,7 @@
   },
   "https://en.wikipedia.org/wiki/Tempura": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Potato_chip": {
     "ok": true,
@@ -764,7 +764,7 @@
   },
   "https://en.wikipedia.org/wiki/Paella": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Babka_(cake)": {
     "ok": true,
@@ -785,7 +785,7 @@
   },
   "https://en.wikipedia.org/wiki/Bomba_rice": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Gnocchi": {
     "ok": true,
@@ -1578,7 +1578,7 @@
   },
   "https://en.wikipedia.org/wiki/Souffl%C3%A9": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Chocolate_mousse": {
     "ok": true,
@@ -1591,7 +1591,7 @@
   },
   "https://en.wikipedia.org/wiki/Angel_food_cake": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Genoise": {
     "ok": true,
@@ -1851,7 +1851,7 @@
   },
   "https://en.wikipedia.org/wiki/Fresh_pasta": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Bench_rest": {
     "ok": true,
@@ -1942,7 +1942,7 @@
   "https://www.scienceofcooking.com/eggs/souffle.htm": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-07"
   },
   "https://www.compoundchem.com/2016/04/08/eggs/": {
     "ok": false,
@@ -1952,7 +1952,7 @@
   "https://www.scientificamerican.com/article/the-science-of-souffles/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Muffin_method": {
     "ok": true,
@@ -2276,7 +2276,7 @@
   },
   "https://en.wikipedia.org/wiki/Ciabatta": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Dried_lime": {
     "ok": true,
@@ -2408,7 +2408,7 @@
   },
   "https://it.wikipedia.org/wiki/Ciabatta_(pane)": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/blog/2017/08/15/how-to-toast-nuts": {
     "ok": false,
@@ -2742,7 +2742,7 @@
   },
   "https://en.wikipedia.org/wiki/Fondant_icing": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Glazing_(cooking)": {
     "ok": false,
@@ -2876,7 +2876,7 @@
   },
   "https://en.wikipedia.org/wiki/Pavlova_(cake)": {
     "ok": true,
-    "checkedAt": "2026-11-02"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Popover": {
     "ok": true,
@@ -3282,11 +3282,11 @@
   },
   "https://en.wikipedia.org/wiki/Lemon_tart": {
     "ok": true,
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/%C3%89clair": {
     "ok": true,
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Panettone": {
     "ok": true,
@@ -3302,7 +3302,7 @@
   },
   "https://en.wikipedia.org/wiki/Fruit_curd": {
     "ok": true,
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Turkish_tea": {
     "ok": true,
@@ -3514,11 +3514,11 @@
   },
   "https://en.wikipedia.org/wiki/Cannoli": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-07"
   },
   "https://it.wikipedia.org/wiki/Cannolo_siciliano": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Linzer_torte": {
     "ok": true,
@@ -3617,7 +3617,7 @@
   },
   "https://en.wikipedia.org/wiki/Knafeh": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Anthoxanthin": {
     "ok": true,
@@ -3625,7 +3625,7 @@
   },
   "https://en.wikipedia.org/wiki/Nabulsi_cheese": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Kadayıf": {
     "ok": true,
@@ -3742,7 +3742,7 @@
   },
   "https://en.wikipedia.org/wiki/Israeli_cuisine": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Moroccan_Jewish_cuisine": {
     "ok": true,
@@ -3924,7 +3924,7 @@
   },
   "https://en.wikipedia.org/wiki/Potato_salad": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Pinto_bean": {
     "ok": true,
@@ -4275,7 +4275,7 @@
   },
   "https://en.wikipedia.org/wiki/Financier_(cake)": {
     "ok": true,
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-12-07"
   },
   "https://fr.wikipedia.org/wiki/Financier_(pâtisserie)": {
     "ok": true,
@@ -4439,7 +4439,7 @@
   },
   "https://fr.wikipedia.org/wiki/Financier_(p%C3%A2tisserie)": {
     "ok": true,
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Pomegranate_juice": {
     "ok": true,
@@ -5092,7 +5092,7 @@
   },
   "https://www.americastestkitchen.com/articles/6932-7-things-to-know-about-your-oven-that-will-make-you-a-better-cook": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/articles/5541-why-your-oven-rack-location-matters": {
     "ok": true,
@@ -5494,11 +5494,11 @@
   },
   "https://www.kingarthurbaking.com/blog/2018/10/15/making-pretzels-at-home": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-07"
   },
   "https://learn.genetics.utah.edu/content/basics/ptc/": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Anchovy": {
     "ok": true,
@@ -5864,7 +5864,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/brioche-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/recipes/sour-cherry-pie-recipe": {
     "ok": true,
@@ -7286,15 +7286,15 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=1": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=2": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Grape_juice": {
     "ok": true,
@@ -7302,11 +7302,11 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=3": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=4": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/blog/2023/02/08/how-to-melt-chocolate": {
     "ok": true,
@@ -8050,15 +8050,15 @@
   },
   "https://www.americastestkitchen.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/sitemap/articles.xml": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/sitemap/how_tos.xml": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/sitemap/reviews.xml": {
     "ok": true,
@@ -8294,7 +8294,7 @@
   },
   "https://www.americastestkitchen.com/equipment-reviews/1693-paella-pans": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-07"
   },
   "https://www.bbcgoodfood.com/recipes/apple-crumble": {
     "ok": false,
@@ -10405,7 +10405,7 @@
   },
   "https://www.americastestkitchen.com/sitemap/recipes.xml": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/how-tos/13319-what-are-dried-barberries": {
     "ok": true,
@@ -10936,11 +10936,11 @@
   "https://www.177milkstreet.com/sitemap.xml": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://www.bonappetit.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Darjeeling_tea": {
     "ok": true,
@@ -10982,7 +10982,7 @@
   },
   "https://www.saveur.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=leafhopper+tea+aroma&retmax=15": {
     "ok": true,
@@ -11077,7 +11077,7 @@
   "https://cooking.nytimes.com/sitemap.xml": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-07"
   },
   "https://cooking.nytimes.com/robots.txt": {
     "ok": true,
@@ -12569,7 +12569,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2023/08/03/how-to-store-meringues": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-07"
   },
   "https://research.ucc.ie/en/publications/the-influence-of-temperature-on-the-foaming-of-milk/": {
     "ok": true,
@@ -13302,7 +13302,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -17441,7 +17441,7 @@
   },
   "https://en.wikipedia.org/wiki/Widget_(beer)": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-07"
   },
   "https://www.bing.com/search?q=americastestkitchen+double+fried+french+fries+why+fry+twice": {
     "ok": true,
@@ -17507,7 +17507,7 @@
   },
   "https://en.wikipedia.org/wiki/Guinness": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Caf%C3%A9_de_olla": {
     "ok": true,
@@ -18207,7 +18207,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2023/03/13/beyond-juice-all-the-ways-you-can-bake-with-lemon": {
     "ok": true,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-07"
   },
   "https://extension.illinois.edu/herbs/tarragon-french": {
     "ok": true,
@@ -19074,7 +19074,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2025/05/22/why-did-my-cake-fall-flat": {
     "ok": true,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-07"
   },
   "https://www.bbcgoodfood.com/recipes/gazpacho": {
     "ok": true,
@@ -19731,12 +19731,12 @@
   "https://www.kingarthurbaking.com/recipes/lemon-tart-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-07"
   },
   "https://www.kingarthurbaking.com/recipes/french-lemon-tart-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-07"
   },
   "https://www.giallozafferano.com/recipes/lemon-tart.html": {
     "ok": false,
@@ -20872,5 +20872,1393 @@
   "https://he.wikipedia.org/wiki/חוויאג'": {
     "ok": true,
     "checkedAt": "2026-12-06"
+  },
+  "https://en.wikipedia.org/wiki/Macadamia": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/סלט_תפוחי_אדמה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Olivier_salad": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Supertaster": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/hot-buttered-pretzels-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/classic-potato-salad-51150050": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/classic-potato-salad": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/3373-all-american-potato-salad": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/7166-greek-chicken-and-rice-soup-with-egg-and-lemon-avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/avgolemono": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-pretzels-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=avgolemono+recipe+site%3Aamericastestkitchen.com": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=avgolemono+soup+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni-a-hungarian-jewish-pastry-thats-perfect-for-purim/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bbcgoodfood.com/recipes/mango-sorbet": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=avgolemono+site%3Athekitchn.com": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=avgolemono+site%3Afood52.com+OR+site%3Aepicurious.com+OR+site%3Aamericastestkitchen.com": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://html.duckduckgo.com/html/?q=avgolemono+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=americas+test+kitchen+avgolemono+greek+chicken+rice+soup": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=the+nosher+greek+chicken+soup+sephardic+history+agristada": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=the+kitchn+avgolemono+greek+lemon+chicken+soup": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/the-nosher/this-greek-chicken-soup-has-a-surprising-sephardic-history/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/meringue-cookies-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/meringues-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/knafeh": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/search?q=potato%20salad": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-ciabatta-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/ciabatta-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/financiers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/pate-a-choux-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/angel-food-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/eclairs-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/pavlova-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/chocolate-eclairs-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/ciabatta-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/italian-ciabatta-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-angel-food-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/financier-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/brown-butter-financiers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/almond-financiers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/search?q=avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://html.duckduckgo.com/html/?q=king+arthur+baking+ciabatta+recipe+biga": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=king+arthur+baking+ciabatta+recipe+biga": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=%22Avgolemono+(Greek+Chicken+and+Rice+Soup+with+Egg+and+Lemon)%22": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/pro/formulas/ciabatta": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/rustic-italian-ciabatta-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bbcgoodfood.com/search?q=avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://cooking.nytimes.com/search?q=avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.themediterraneandish.com/avgolemono-soup/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.smithsonianmag.com/arts-culture/the-tiktok-famous-dubai-chocolate-traces-its-origins-to-the-13th-century-middle-east-180986368/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://html.duckduckgo.com/html/?q=knafeh+recipe+king+arthur+OR+food52+OR+epicurious": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=knafeh+recipe+food52": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=kanafeh+recipe+bonappetit.com": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/sitemap/recipes.xml?page=2": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=knafeh+recipe+epicurious": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/sitemap/recipes.xml?page=10": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=kunafa+recipe+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/sitemap/recipes.xml": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/cookscountry/sitemap/recipes.xml": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=site%3Abonappetit.com+knafeh": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=site%3Aepicurious.com+kanafeh": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=site%3Afoodandwine.com+knafeh": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=site%3Aseriouseats.com+knafeh": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/4894-all-american-potato-salad-with-eggs-and-sweet-pickles": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/12378-congee-chinese-rice-porridge": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/4734-shrimp-tempura": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/סלט_אוליבייה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/1450-all-american-russet-potato-salad": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=biga+vs+poolish+stiff+preferment+flavor+keeping+king+arthur+OR+serious+eats+OR+america%27s+test+kitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=knafeh+recipe+site%3Abonappetit.com+OR+site%3Aepicurious.com+OR+site%3Afood52.com+OR+site%3Akingarthurbaking.com+OR+site%3Abbcgoodfood.com": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/02/05/baking-with-preferments": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/search?q=avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/search?q=avgolemono": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=knafeh+recipe+bonappetit": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Congee": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/mini-knafeh-with-rose-and-pistachio": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/pro/reference/preferment": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Ice_cube": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=angel+food+cake+recipe+cool+upside+down+ungreased+tube+pan+king+arthur": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=financiers+recipe+brown+butter+almond+flour+egg+whites+king+arthur": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/blog/2026/02/25/cool-angel-food-cake-upside-down": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/2105-how-to-make-financiers": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=cannoli+shells+fill+just+before+serving+soggy+chocolate+coat+inside+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=paella+valencian+word+means+pan+socarrat+bomba+rice": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=empanada+repulgue+fold+argentina+filling+cool+before+assembling": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/13711-homemade-chocolate-cannoli": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=empanadas+recipe+filling+chill+completely+americastestkitchen+OR+bonappetit+OR+epicurious+OR+food52": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Clear_ice": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/argentinean-empanadas-377852": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/empanadas-385614": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+empanadas": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/2090-what-is-clear-ice-and-how-can-i-make-it-at-home": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/7752-how-to-fry-lightly-battered-food": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/5951-beef-empanadas": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/7155-never-serve-bland-potato-salad-again-triple-season-your-spuds": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/avgolemono-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/avgolemono-51141930": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/avgolemono-soup-109097": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/טף_(צמח)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://hort.purdue.edu/newcrop/afcm/teff.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/teff-may-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://link.springer.com/article/10.1007/s11483-024-09886-y": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/אגריסטדה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Teff": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=Sami+Tamimi+Tara+Wigley+knafeh+nabulseyeh+guardian": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=israel21c+In+Israel+its+knafeh+that+takes+the+cake": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=cooking.nytimes.com+avgolemono+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=bbc+food+avgolemono+soup+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bing.com/search?q=epicurious+avgolemono+soup": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.theguardian.com/food/2021/mar/29/20-best-cheese-recipes-sami-tamimi-and-tara-wigley-knafeh-nabulseyeh": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Injera": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://wholegrainscouncil.org/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/טף": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=opening+oven+door+temperature+drop+how+much+test": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=does+opening+oven+door+make+souffle+fall+myth": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=opening+oven+door+cake+sink+king+arthur+OR+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/אינג'רה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/1706-12-common-cooking-myths-debunked": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/teff-december-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/story/what-is-teff": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/chicken-avgolemono": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/avgolemono-chicken-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/avgolemono-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/recipe/avgolemono-seafood-stew": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=%D7%90%D7%92%D7%A8%D7%99%D7%A1%D7%98%D7%93%D7%94&format=json&ellimit=50": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.dianekochilas.com/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.dianekochilas.com/post-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.dianekochilas.com/post-sitemap2.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://akispetretzikis.com/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=americastestkitchen+opening+oven+door+temperature+drops+degrees": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=oven+door+opened+air+temperature+recovers+walls+store+heat+science": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=cooksillustrated+how+much+heat+lost+opening+oven+door": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://spectrum.ieee.org/nathan-myhrvolds-recipe-for-a-better-oven": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/recipes/17125-misir-wot": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/8301-gluten-free-flours-and-starches": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/wp-json/wp/v2/posts?search=avgolemono&_fields=link": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://akispetretzikis.com/wp-json/wp/v2/posts?search=avgolemono&_fields=link": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2026-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2025-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2024-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2023-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bonappetit.com/sitemap-2022-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Cherry_tomato": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2026-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2025-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=did+israel+invent+the+cherry+tomato+myth+Rabinowitch": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=%D7%A2%D7%92%D7%91%D7%A0%D7%99%D7%95%D7%AA+%D7%A9%D7%A8%D7%99+%D7%94%D7%9E%D7%A6%D7%90%D7%94+%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA+%D7%9E%D7%99%D7%AA%D7%95%D7%A1": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2024-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2023-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-09.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-08.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-07.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-06.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-05.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-04.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-03.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-02.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/sitemap-2022-01.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/the-nosher/cherry-tomatoes-have-surprising-israeli-roots/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://repository.upenn.edu/server/api/core/bitstreams/fe09c75d-c7ed-4ecc-ac20-77d4bf8e794c/content": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/עוגת_גבינה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/posts?search=cheesecake&_fields=link&per_page=50": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=cheesecake%20crumb&per_page=30": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/menus/israeli-cheesecake-recipes-for-shavuot/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=perurim&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=crumble%20cheesecake&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=streusel%20cheesecake&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=gvina&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=crumb%20cake%20cheese&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://jamiegeller.com/recipes/israeli-style-nobake-cheese-cake/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://archive.israel21c.org/6-top-tomato-innovations-from-israeli-experts/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://eureka.org.il/item/40356/%D7%9E%D7%99-%D7%94%D7%9E%D7%A6%D7%99%D7%90-%D7%90%D7%AA-%D7%A2%D7%92%D7%91%D7%A0%D7%99%D7%95%D7%AA-%D7%94%D7%A9%D7%A8%D7%99": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Butterfly_pea_flower_tea": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Clitoria_ternatea": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=bon+appetit+science+behind+this+mesmerizing+color-changing+tea": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=butterfly+pea+anthocyanin+color+pH+stability+ncbi+pmc": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.mcgill.ca/oss/article/student-contributors-environment/magic-butterfly-pea-tea": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.mcgill.ca/oss/article/did-you-know-general-science/when-tea-changes-hues-out-blue": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Empanada": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=how+to+roll+fresh+pasta+with+pasta+machine+settings+fold+laminate+americastestkitchen+OR+kingarthurbaking+OR+bonappetit": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://search.brave.com/search?q=fresh+egg+pasta+dough+recipe+pasta+machine+thinnest+setting+fold+in+thirds": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.kingarthurbaking.com/recipes/fresh-pasta-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.americastestkitchen.com/articles/fresh-pasta-with-or-without-machine": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=crumb%20cheesecake&per_page=20": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://adeenasussman.com/wp-json/wp/v2/search?search=cheesecake&per_page=20": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.jewishfoodsociety.org/search?q=cheesecake": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/the-nosher/this-is-the-difference-between-israeli-and-american-cheesecake/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.myjewishlearning.com/the-nosher/this-israeli-cheesecake-is-delightfully-easy-to-make/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.epicurious.com/recipes/food/views/fresh-pasta-dough-393888": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.bbcgoodfood.com/recipes/homemade-pasta": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-07"
+  },
+  "https://udel.edu/~mcdonald/mythptc.html": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.frontiersin.org/articles/10.3389/fnint.2014.00033/full": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/wiki/מקדמיה": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://he.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=%D7%9E%D7%A7%D7%93%D7%9E%D7%99%D7%94&format=json&ellimit=50": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Macadamia&format=json&ellimit=100": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.atlasobscura.com/articles/macadamias-came-from-one-tree": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.snunit.k12.il/heb_journals/mada/296287.html": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://agrinews.co.il/wp-json/wp/v2/search?search=%D7%9E%D7%A7%D7%93%D7%9E%D7%99%D7%94&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Cold_brew_coffee&format=json&ellimit=100": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Nitrogenated_beer&format=json&ellimit=100": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://cen.acs.org/articles/93/i33/Nitro-Cold-Brew.html": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.businessinsider.com/starbucks-nitro-coffee-science-2016-6": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.goodbeerhunting.com/blog/2019/7/2/rising-to-the-tophow-nitro-transformed-beer-and-coffee": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap2.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap3.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap4.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap5.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap6.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap7.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap8.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap9.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap10.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap11.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap12.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap13.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap14.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap15.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap16.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap17.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap18.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap19.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap20.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap21.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/post-sitemap22.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/page-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/category-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/author_tag-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/author_tag-sitemap2.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/author_tag-sitemap3.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/author-sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/sitemap-news.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
+  },
+  "https://www.saveur.com/article/recipes/avgolemono/": {
+    "ok": true,
+    "checkedAt": "2026-12-07"
   }
 }

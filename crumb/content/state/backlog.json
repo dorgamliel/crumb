@@ -80,11 +80,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "nitro-cold-brew",
-    "name": "קולד ברו בחנקן",
-    "kind": "drinks"
-  },
-  {
     "id": "rose-wine",
     "name": "יין רוזה",
     "kind": "drinks"
@@ -100,24 +95,9 @@
     "kind": "drinks"
   },
   {
-    "id": "pasta-machine",
-    "name": "מכונת פסטה",
-    "kind": "techniques"
-  },
-  {
     "id": "teiglach",
     "name": "טייגלך",
     "kind": "baking"
-  },
-  {
-    "id": "crumb-cheesecake",
-    "name": "עוגת גבינה פירורים",
-    "kind": "baking"
-  },
-  {
-    "id": "macadamia",
-    "name": "מקדמיה",
-    "kind": "ingredients"
   },
   {
     "id": "pumpkin-seeds",
@@ -135,11 +115,6 @@
     "kind": "science"
   },
   {
-    "id": "clear-ice",
-    "name": "קרח שקוף",
-    "kind": "science"
-  },
-  {
     "id": "mufleta",
     "name": "מופלטה",
     "kind": "baking"
@@ -148,11 +123,6 @@
     "id": "egg-substitutes",
     "name": "תחליפי ביצה באפייה",
     "kind": "baking"
-  },
-  {
-    "id": "potato-salad",
-    "name": "סלט תפוחי אדמה",
-    "kind": "dishes"
   },
   {
     "id": "mojito",
@@ -212,6 +182,341 @@
   {
     "id": "sheet-pan",
     "name": "תבנית תנור שטוחה",
+    "kind": "techniques"
+  },
+  {
+    "id": "ajvar",
+    "name": "איוואר",
+    "kind": "dishes"
+  },
+  {
+    "id": "tzatziki",
+    "name": "צזיקי",
+    "kind": "dishes"
+  },
+  {
+    "id": "rosti",
+    "name": "רסטי",
+    "kind": "dishes"
+  },
+  {
+    "id": "salat-turki",
+    "name": "סלט טורקי",
+    "kind": "dishes"
+  },
+  {
+    "id": "pan-con-tomate",
+    "name": "פן קון טומטה",
+    "kind": "dishes"
+  },
+  {
+    "id": "bruschetta",
+    "name": "ברוסקטה",
+    "kind": "dishes"
+  },
+  {
+    "id": "spaetzle",
+    "name": "שפצלה",
+    "kind": "dishes"
+  },
+  {
+    "id": "okonomiyaki",
+    "name": "אוקונומיאקי",
+    "kind": "dishes"
+  },
+  {
+    "id": "chana-masala",
+    "name": "צ׳אנה מסאלה",
+    "kind": "dishes"
+  },
+  {
+    "id": "guacamole",
+    "name": "גואקמולה",
+    "kind": "dishes"
+  },
+  {
+    "id": "chimichurri",
+    "name": "צ׳ימיצ׳ורי",
+    "kind": "dishes"
+  },
+  {
+    "id": "romesco",
+    "name": "רומסקו",
+    "kind": "dishes"
+  },
+  {
+    "id": "injera",
+    "name": "אינג׳רה",
+    "kind": "dishes"
+  },
+  {
+    "id": "baked-potato",
+    "name": "תפוח אדמה אפוי",
+    "kind": "dishes"
+  },
+  {
+    "id": "pao-de-queijo",
+    "name": "לחמניות גבינה ברזילאיות",
+    "kind": "baking"
+  },
+  {
+    "id": "canele",
+    "name": "קנלה",
+    "kind": "baking"
+  },
+  {
+    "id": "paris-brest",
+    "name": "פריז ברסט",
+    "kind": "baking"
+  },
+  {
+    "id": "lamingtons",
+    "name": "למינגטון",
+    "kind": "baking"
+  },
+  {
+    "id": "kouign-amann",
+    "name": "קווין אמאן",
+    "kind": "baking"
+  },
+  {
+    "id": "mochi",
+    "name": "מוצ׳י",
+    "kind": "baking"
+  },
+  {
+    "id": "crumpets",
+    "name": "קראמפטס",
+    "kind": "baking"
+  },
+  {
+    "id": "snickerdoodles",
+    "name": "סניקרדודל",
+    "kind": "baking"
+  },
+  {
+    "id": "thumbprint-cookies",
+    "name": "עוגיות טביעת אגודל",
+    "kind": "baking"
+  },
+  {
+    "id": "galette-des-rois",
+    "name": "גלט דה רואה",
+    "kind": "baking"
+  },
+  {
+    "id": "monkey-bread",
+    "name": "לחם קופים",
+    "kind": "baking"
+  },
+  {
+    "id": "rogaliki",
+    "name": "רוגליקי",
+    "kind": "baking"
+  },
+  {
+    "id": "pain-de-mie",
+    "name": "לחם אנגלי",
+    "kind": "baking"
+  },
+  {
+    "id": "yorkshire-pudding",
+    "name": "יורקשייר פודינג",
+    "kind": "baking"
+  },
+  {
+    "id": "room-temperature-ingredients",
+    "name": "מצרכים בטמפרטורת החדר",
+    "kind": "science"
+  },
+  {
+    "id": "preheating-oven",
+    "name": "חימום מוקדם של התנור",
+    "kind": "science"
+  },
+  {
+    "id": "plate-color",
+    "name": "צבע הצלחת והטעם",
+    "kind": "science"
+  },
+  {
+    "id": "sonic-seasoning",
+    "name": "צליל וטעם",
+    "kind": "science"
+  },
+  {
+    "id": "miracle-berry",
+    "name": "פרי הנס",
+    "kind": "science"
+  },
+  {
+    "id": "brain-freeze",
+    "name": "כאב ראש מגלידה",
+    "kind": "science"
+  },
+  {
+    "id": "lid-on-or-off",
+    "name": "מכסה או בלי",
+    "kind": "science"
+  },
+  {
+    "id": "avocado-pit-myth",
+    "name": "גלעין האבוקדו בגואקמולה",
+    "kind": "science"
+  },
+  {
+    "id": "aluminum-foil-sides",
+    "name": "הצד המבריק של נייר הכסף",
+    "kind": "science"
+  },
+  {
+    "id": "cold-water-start",
+    "name": "התחלה במים קרים",
+    "kind": "science"
+  },
+  {
+    "id": "carignan",
+    "name": "קריניאן",
+    "kind": "drinks"
+  },
+  {
+    "id": "hops",
+    "name": "כשות",
+    "kind": "drinks"
+  },
+  {
+    "id": "tequila",
+    "name": "טקילה",
+    "kind": "drinks"
+  },
+  {
+    "id": "rum",
+    "name": "רום",
+    "kind": "drinks"
+  },
+  {
+    "id": "umeshu",
+    "name": "יין שזיפים יפני",
+    "kind": "drinks"
+  },
+  {
+    "id": "sichuan-pepper",
+    "name": "פלפל סצ׳ואני",
+    "kind": "ingredients"
+  },
+  {
+    "id": "tomato-paste",
+    "name": "רסק עגבניות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "bananas",
+    "name": "בננות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "lettuce",
+    "name": "חסה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "green-beans",
+    "name": "שעועית ירוקה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "peas",
+    "name": "אפונה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "romanesco",
+    "name": "רומנסקו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "kombu",
+    "name": "קומבו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "pink-peppercorns",
+    "name": "פלפל ורוד",
+    "kind": "ingredients"
+  },
+  {
+    "id": "white-chocolate",
+    "name": "שוקולד לבן",
+    "kind": "ingredients"
+  },
+  {
+    "id": "cacao-nibs",
+    "name": "ניבס קקאו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "sun-dried-tomatoes",
+    "name": "עגבניות מיובשות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "canned-tomatoes",
+    "name": "עגבניות משומרות",
+    "kind": "ingredients"
+  },
+  {
+    "id": "grapes",
+    "name": "ענבים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "butternut-squash",
+    "name": "דלעת ערמונים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "millet",
+    "name": "דוחן",
+    "kind": "ingredients"
+  },
+  {
+    "id": "stainless-steel-pan",
+    "name": "מחבת נירוסטה",
+    "kind": "techniques"
+  },
+  {
+    "id": "bread-knife",
+    "name": "סכין לחם",
+    "kind": "techniques"
+  },
+  {
+    "id": "toaster-sandwich",
+    "name": "טוסט במכשיר",
+    "kind": "techniques"
+  },
+  {
+    "id": "microplane",
+    "name": "פומפייה דקה",
+    "kind": "techniques"
+  },
+  {
+    "id": "smashing-cucumbers",
+    "name": "מלפפונים מרוסקים",
+    "kind": "techniques"
+  },
+  {
+    "id": "massaging-kale",
+    "name": "עיסוי קייל",
+    "kind": "techniques"
+  },
+  {
+    "id": "roasting-garlic",
+    "name": "צליית שום שלם",
+    "kind": "techniques"
+  },
+  {
+    "id": "bundt-pan",
+    "name": "תבנית בונט",
     "kind": "techniques"
   }
 ]

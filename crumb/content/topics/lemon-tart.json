@@ -9,7 +9,7 @@
     "key": "lemon-tart",
     "width": 1280,
     "height": 852,
-    "alt": "פרוסת טארט לימון עם מילוי צהוב, קליפות הדרים מסוכרות ופטל",
+    "alt": "פרוסת טארט לימון עם מילוי צהוב, קליפות הדרים מסוכרות וכדור סורבה אדום",
     "credit": {
       "author": "John",
       "source": "Wikimedia Commons",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Fruit_curd",
       "supports": "קרם לימון כרפרפת עם מיץ פרי, חימום עדין, והחמאה כמקור למרקם חלק"
+    },
+    {
+      "title": "Beyond juice: all the ways you can bake with lemon",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/blog/2023/03/13/beyond-juice-all-the-ways-you-can-bake-with-lemon",
+      "supports": "הריח בגרידה והחמיצות במיץ, וגרידה של השכבה החיצונית בלבד, בלי הלבן המר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-07",
   "addedAt": "2026-11-05",
   "keywords": [
     "טארט או סיטרון",
@@ -84,7 +90,7 @@
     "question": "למה אופים את הקלתית לפני שמוסיפים את מילוי הלימון?",
     "options": [
       "כדי שהלימון לא יאבד את החמיצות שלו",
-      "כדי שהתחתית לא תצא רכה וספוגה מהמילוי הרטוב",
+      "כדי שהמילוי הרטוב לא ירכך את התחתית",
       "כדי להמיס את הסוכר שבבצק",
       "כדי שהמילוי יתקרש מהר יותר"
     ],

@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Pavlova_(cake)",
       "supports": "המחלוקת על המקור, הרכיבים, טמפרטורת האפייה והזמנים, ספיגת הלחות והקישוטים"
+    },
+    {
+      "title": "Pavlova",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/pavlova-recipe",
+      "supports": "הביקורים של אנה פבלובה בשנות העשרים והוויכוח בין אוסטרליה לניו זילנד, קליפה פריכה ולב רך, קירור בתנור הכבוי עד לילה, וקישוט סמוך להגשה"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-07",
   "addedAt": "2026-11-02",
   "keywords": [
     "מרנג",
@@ -80,7 +86,7 @@
     "question": "מה מבדיל פבלובה ממרנג רגיל?",
     "options": [
       "יש בה גם חלמונים",
-      "מתחת לקליפה הפריכה, הלב שלה נשאר רך ולח",
+      "בפנים היא נשארת רכה ולחה",
       "היא נאפית בחום גבוה מאוד ולזמן קצר",
       "אין בה סוכר בכלל"
     ],

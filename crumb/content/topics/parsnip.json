@@ -6,7 +6,18 @@
   "kind": "ingredients",
   "column": "בשוק עכשיו",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "parsnip",
+    "width": 1280,
+    "height": 1656,
+    "alt": "מקלות פסטינקה צלויים ומוזהבים בתבנית",
+    "credit": {
+      "author": "Takeaway",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=19289587"
+    }
+  },
   "season": [
     11,
     12,
