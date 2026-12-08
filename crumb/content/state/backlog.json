@@ -195,16 +195,6 @@
     "kind": "dishes"
   },
   {
-    "id": "rosti",
-    "name": "רסטי",
-    "kind": "dishes"
-  },
-  {
-    "id": "salat-turki",
-    "name": "סלט טורקי",
-    "kind": "dishes"
-  },
-  {
     "id": "pan-con-tomate",
     "name": "פן קון טומטה",
     "kind": "dishes"
@@ -222,11 +212,6 @@
   {
     "id": "okonomiyaki",
     "name": "אוקונומיאקי",
-    "kind": "dishes"
-  },
-  {
-    "id": "chana-masala",
-    "name": "צ׳אנה מסאלה",
     "kind": "dishes"
   },
   {
@@ -253,16 +238,6 @@
     "id": "baked-potato",
     "name": "תפוח אדמה אפוי",
     "kind": "dishes"
-  },
-  {
-    "id": "pao-de-queijo",
-    "name": "לחמניות גבינה ברזילאיות",
-    "kind": "baking"
-  },
-  {
-    "id": "canele",
-    "name": "קנלה",
-    "kind": "baking"
   },
   {
     "id": "paris-brest",
@@ -300,11 +275,6 @@
     "kind": "baking"
   },
   {
-    "id": "galette-des-rois",
-    "name": "גלט דה רואה",
-    "kind": "baking"
-  },
-  {
     "id": "monkey-bread",
     "name": "לחם קופים",
     "kind": "baking"
@@ -335,11 +305,6 @@
     "kind": "science"
   },
   {
-    "id": "plate-color",
-    "name": "צבע הצלחת והטעם",
-    "kind": "science"
-  },
-  {
     "id": "sonic-seasoning",
     "name": "צליל וטעם",
     "kind": "science"
@@ -347,11 +312,6 @@
   {
     "id": "miracle-berry",
     "name": "פרי הנס",
-    "kind": "science"
-  },
-  {
-    "id": "brain-freeze",
-    "name": "כאב ראש מגלידה",
     "kind": "science"
   },
   {
@@ -365,11 +325,6 @@
     "kind": "science"
   },
   {
-    "id": "aluminum-foil-sides",
-    "name": "הצד המבריק של נייר הכסף",
-    "kind": "science"
-  },
-  {
     "id": "cold-water-start",
     "name": "התחלה במים קרים",
     "kind": "science"
@@ -380,29 +335,14 @@
     "kind": "drinks"
   },
   {
-    "id": "hops",
-    "name": "כשות",
-    "kind": "drinks"
-  },
-  {
     "id": "tequila",
     "name": "טקילה",
-    "kind": "drinks"
-  },
-  {
-    "id": "rum",
-    "name": "רום",
     "kind": "drinks"
   },
   {
     "id": "umeshu",
     "name": "יין שזיפים יפני",
     "kind": "drinks"
-  },
-  {
-    "id": "sichuan-pepper",
-    "name": "פלפל סצ׳ואני",
-    "kind": "ingredients"
   },
   {
     "id": "tomato-paste",
@@ -435,11 +375,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "kombu",
-    "name": "קומבו",
-    "kind": "ingredients"
-  },
-  {
     "id": "pink-peppercorns",
     "name": "פלפל ורוד",
     "kind": "ingredients"
@@ -447,11 +382,6 @@
   {
     "id": "white-chocolate",
     "name": "שוקולד לבן",
-    "kind": "ingredients"
-  },
-  {
-    "id": "cacao-nibs",
-    "name": "ניבס קקאו",
     "kind": "ingredients"
   },
   {
@@ -478,11 +408,6 @@
     "id": "millet",
     "name": "דוחן",
     "kind": "ingredients"
-  },
-  {
-    "id": "stainless-steel-pan",
-    "name": "מחבת נירוסטה",
-    "kind": "techniques"
   },
   {
     "id": "bread-knife",

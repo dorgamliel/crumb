@@ -45,10 +45,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Blind-baking",
       "supports": "הגדרה, אפייה מלאה וחלקית, מניעת תחתית ספוגה, ריפוד ומשקולות וחלופותיהן, הוצאת המשקולות להזהבה, שיטת שתי התבניות, ניקוב במזלג והמגבלה בבצק רך"
+    },
+    {
+      "title": "How to prebake pie crust — and why you should",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/blog/2026/09/01/prebake-blind-bake-pie-crust",
+      "supports": "אפייה מלאה למילוי שלא נאפה ואפייה חלקית למילוי קצר, מניעת תחתית ספוגה, ריפוד ומילוי בקטניות, אורז או משקולות, ניקוב במזלג והזהבה אחרי הוצאת המשקולות, ואפייה הפוכה בין שתי תבניות"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-08",
   "addedAt": "2026-11-01",
   "keywords": [
     "אפייה מקדימה",

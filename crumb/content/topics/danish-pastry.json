@@ -9,7 +9,7 @@
     "key": "danish-pastry",
     "width": 1400,
     "height": 1050,
-    "alt": "מאפה דני בצורת שבשבת עם מילוי ריבה צהובה בצלחת",
+    "alt": "מאפה דני בצורת שבשבת עם מילוי ריבה צהובה על צלחת",
     "credit": {
       "author": "Bigul Malayi",
       "source": "wordpress",
@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Danish_pastry",
       "supports": "השם, הרכב הבצק, הקיפולים, כמות השומן, ההיסטוריה והצורות"
+    },
+    {
+      "title": "Danish Pastry",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/danish-pastry-recipe",
+      "supports": "בצק שמרים עם חלב, ביצים, סוכר והרבה חמאה, סגירת החמאה בבצק, רידוד וקיפול עם קירור בין הסבבים, השכבות הפריכות ומילוי של פירות או גבינת שמנת במרכז"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-07",
+  "updatedAt": "2026-12-08",
   "addedAt": "2026-11-07",
   "keywords": [
     "וינרברוד",

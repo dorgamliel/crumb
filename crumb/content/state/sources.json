@@ -590,11 +590,11 @@
   },
   "https://en.wikipedia.org/wiki/Baking": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Staling": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Aquafaba": {
     "ok": true,
@@ -639,7 +639,7 @@
   },
   "https://en.wikipedia.org/wiki/Filo": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Boiling_point": {
     "ok": true,
@@ -979,7 +979,7 @@
   },
   "https://en.wikipedia.org/wiki/Custard": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Bain-marie": {
     "ok": true,
@@ -1192,7 +1192,7 @@
   },
   "https://en.wikipedia.org/wiki/Chocolate_brownie": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Meat_tenderizer": {
     "ok": true,
@@ -1443,7 +1443,7 @@
   },
   "https://en.wikipedia.org/wiki/Puff_pastry": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Pour-over_coffee": {
     "ok": true,
@@ -1591,7 +1591,7 @@
   },
   "https://en.wikipedia.org/wiki/Angel_food_cake": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Genoise": {
     "ok": true,
@@ -1612,7 +1612,7 @@
   },
   "https://en.wikipedia.org/wiki/Cocoa_bean": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Frozen_food": {
     "ok": true,
@@ -2158,7 +2158,7 @@
   },
   "https://en.wikipedia.org/wiki/Cinnamon_roll": {
     "ok": true,
-    "checkedAt": "2026-10-29"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Pound_cake": {
     "ok": true,
@@ -2814,7 +2814,7 @@
   },
   "https://en.wikipedia.org/wiki/Blind-baking": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Repulgue": {
     "ok": false,
@@ -3290,7 +3290,7 @@
   },
   "https://en.wikipedia.org/wiki/Panettone": {
     "ok": true,
-    "checkedAt": "2026-11-05"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Chocolate_bloom": {
     "ok": true,
@@ -3613,7 +3613,7 @@
   },
   "https://en.wikipedia.org/wiki/Danish_pastry": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Knafeh": {
     "ok": true,
@@ -3952,7 +3952,7 @@
   },
   "https://en.wikipedia.org/wiki/Chana_masala": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Cassoulet": {
     "ok": true,
@@ -6337,10 +6337,6 @@
     "ok": true,
     "checkedAt": "2026-11-14"
   },
-  "https://html.duckduckgo.com/html/?q=matbucha+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-14"
-  },
   "https://www.jewishfoodsociety.org/recipes/yerushalmi-kugel": {
     "ok": true,
     "checkedAt": "2026-11-14"
@@ -7031,14 +7027,6 @@
     "status": 404,
     "checkedAt": "2026-11-15"
   },
-  "https://www.bing.com/search?q=tahdig+recipe+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-15"
-  },
-  "https://lite.duckduckgo.com/lite/?q=tahdig+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-15"
-  },
   "https://www.jewishfoodsociety.org/recipes/tahdig": {
     "ok": false,
     "status": 404,
@@ -7286,15 +7274,15 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=1": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=2": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Grape_juice": {
     "ok": true,
@@ -7302,11 +7290,11 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=3": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=4": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/blog/2023/02/08/how-to-melt-chocolate": {
     "ok": true,
@@ -7558,7 +7546,7 @@
   },
   "https://en.wikipedia.org/wiki/Cookware_and_bakeware": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-08"
   },
   "https://www.americastestkitchen.com/articles/4568-what-is-nonreactive-cookware": {
     "ok": false,
@@ -7714,10 +7702,6 @@
     "status": 404,
     "checkedAt": "2026-11-17"
   },
-  "https://html.duckduckgo.com/html/?q=aquafaba+meringue+recipe+cream+of+tartar": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=29553544,41895942,37761100&rettype=abstract&retmode=text": {
     "ok": true,
     "checkedAt": "2026-11-17"
@@ -7805,10 +7789,6 @@
     "ok": true,
     "checkedAt": "2026-11-17"
   },
-  "https://www.bing.com/search?q=site%3Adavidson.weizmann.ac.il+%D7%A2%D7%A8%D7%A7+%D7%9E%D7%9C%D7%91%D7%99%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
   "https://www.law.cornell.edu/cfr/text/21/172.575": {
     "ok": true,
     "checkedAt": "2026-11-17"
@@ -7822,10 +7802,6 @@
     "status": 404,
     "checkedAt": "2026-11-17"
   },
-  "https://www.bing.com/search?q=arak+anise+spirit+Lebanon+water+ice+saveur+OR+npr+OR+punch": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
   "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%A7_%D7%A7%D7%95%D7%91%D7%94": {
     "ok": false,
     "status": 404,
@@ -7836,14 +7812,6 @@
     "checkedAt": "2026-11-17"
   },
   "https://he.wikipedia.org/wiki/ארטישוק_ירושלמי": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://lite.duckduckgo.com/lite/?q=%D7%90%D7%A8%D7%98%D7%99%D7%A9%D7%95%D7%A7+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99+%D7%A2%D7%95%D7%A0%D7%94+%D7%97%D7%95%D7%A8%D7%A3": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=%22%D7%90%D7%A8%D7%98%D7%99%D7%A9%D7%95%D7%A7+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99%22+%D7%A2%D7%95%D7%A0%D7%94&setlang=he&cc=IL": {
     "ok": true,
     "checkedAt": "2026-11-17"
   },
@@ -7868,10 +7836,6 @@
     "status": 404,
     "checkedAt": "2026-11-17"
   },
-  "https://www.bing.com/search?q=Jerusalem+artichoke+Israel+season+winter+months+market": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
   "https://indianapublicmedia.org/amomentofscience/the-blue-glow-of-quinine.php": {
     "ok": false,
     "status": 404,
@@ -7890,10 +7854,6 @@
     "ok": true,
     "checkedAt": "2026-11-17"
   },
-  "https://www.bing.com/search?q=%D7%90%D7%A8%D7%98%D7%99%D7%A9%D7%95%D7%A7%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99%20%D7%A2%D7%95%D7%A0%D7%94%20%D7%93%D7%A6%D7%9E%D7%91%D7%A8%20%D7%9E%D7%A8%D7%A5&cc=IL": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12015239/": {
     "ok": true,
     "checkedAt": "2026-11-17"
@@ -7903,14 +7863,6 @@
     "checkedAt": "2026-11-17"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12015239": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=sunchoke+Jerusalem+artichoke+season+Israel+Moroccan+batata+kasbiya": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=%22batata+kasbiya%22": {
     "ok": true,
     "checkedAt": "2026-11-17"
   },
@@ -7960,18 +7912,6 @@
     "checkedAt": "2026-11-17"
   },
   "https://www.177milkstreet.com/search?q=laffa": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=laffa+bread+recipe+kingarthurbaking": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=laffa+recipe+bon+appetit+OR+saveur+OR+nytimes+OR+milkstreet": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=Iraqi+laffa+flatbread+recipe": {
     "ok": true,
     "checkedAt": "2026-11-17"
   },
@@ -8171,18 +8111,6 @@
     "checkedAt": "2026-11-17"
   },
   "https://www.tastingtable.com/search/?query=laffa": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=laffa+bread+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=laffa+recipe+Solomonov": {
-    "ok": true,
-    "checkedAt": "2026-11-17"
-  },
-  "https://www.bing.com/search?q=Iraqi+laffa+recipe": {
     "ok": true,
     "checkedAt": "2026-11-17"
   },
@@ -8943,10 +8871,6 @@
     "status": 404,
     "checkedAt": "2026-11-19"
   },
-  "https://www.bing.com/search?q=swiss+chard+extension+stems+leaves+cook+separately+harvest": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
   "https://www.myjewishlearning.com/the-nosher/moroccan-meat-cigars/": {
     "ok": false,
     "status": 404,
@@ -8957,15 +8881,7 @@
     "status": 404,
     "checkedAt": "2026-11-20"
   },
-  "https://lite.duckduckgo.com/lite/?q=swiss+chard+extension+cooking+stems+leaves": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
   "https://en.wikipedia.org/wiki/Rémoulade": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=%22Swiss+chard%22+site%3Aextension.illinois.edu+OR+site%3Ahgic.clemson.edu+OR+site%3Afood.unl.edu": {
     "ok": true,
     "checkedAt": "2026-11-19"
   },
@@ -9011,18 +8927,6 @@
   "https://www.jewishfoodsociety.org/recipes/moroccan-beef-cigars": {
     "ok": true,
     "checkedAt": "2026-11-23"
-  },
-  "https://www.bing.com/search?q=%22Preparing+Chard%22+Illinois+Extension": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=chard+stems+leaves+cook+separately+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=chard+cool+season+crop+extension+bolting+heat+leaves": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
   },
   "https://www.sciencebuddies.org/stem-activities/ice-cream-bag": {
     "ok": true,
@@ -9282,10 +9186,6 @@
     "ok": true,
     "checkedAt": "2026-11-19"
   },
-  "https://www.bing.com/search?q=chamomile+tea+how+to+brew+steep+minutes+flowers+bbcgoodfood+OR+bonappetit+OR+saveur": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
   "https://www.177milkstreet.com/recipes/asparagus-herb-pashtida": {
     "ok": true,
     "checkedAt": "2026-11-19"
@@ -9306,31 +9206,11 @@
     "ok": true,
     "checkedAt": "2026-11-19"
   },
-  "https://www.bing.com/search?q=kreplach+recipe+site%3Amyjewishlearning.com": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=kreplach+recipe+site%3Ajewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=kreplach+recipe+americastestkitchen+OR+nytimes+OR+saveur+OR+bonappetit": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
   "https://www.myjewishlearning.com/the-nosher/how-to-make-kreplach-two-ways/": {
     "ok": true,
     "checkedAt": "2026-11-19"
   },
   "https://www.myjewishlearning.com/the-nosher/kreplach-recipe-jewish-dumplings-you-can-make-at-home/": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=basque+cheesecake+recipe+bbcgoodfood": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=basque+burnt+cheesecake+recipe+kingarthurbaking+OR+americastestkitchen": {
     "ok": true,
     "checkedAt": "2026-11-19"
   },
@@ -9347,22 +9227,6 @@
   "https://www.kingarthurbaking.com/recipes/burnt-basque-cheesecake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=%22basque+cheesecake%22+recipe+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=%22basque+cheesecake%22+site%3Akingarthurbaking.com": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=%22basque+cheesecake%22+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-19"
-  },
-  "https://www.bing.com/search?q=%22basque+cheesecake%22+site%3Asaveur.com+OR+site%3Abonappetit.com": {
-    "ok": true,
     "checkedAt": "2026-11-19"
   },
   "https://www.kingarthurbaking.com/recipes/basque-cheesecake-tarta-de-queso-recipe": {
@@ -9421,15 +9285,7 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://www.bing.com/search?q=barberries+zereshk+americastestkitchen+OR+ottolenghi+OR+saveur+OR+bonappetit": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://bakerbettie.com/?p=9782": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=unesco+harissa+tunisia+intangible+heritage": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -9441,33 +9297,9 @@
     "ok": true,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=barberries+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=barberries+site%3A177milkstreet.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://html.duckduckgo.com/html/?q=jachnun+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.americastestkitchen.com/cooksillustrated/how_tos/9169-cold-fermentation-and-flavor-in-yeasted-breads": {
     "ok": true,
     "checkedAt": "2026-12-01"
-  },
-  "https://lite.duckduckgo.com/lite/?q=harissa+tunisia+chili+olive+oil+caraway+history": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://html.duckduckgo.com/html/?q=barberries+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=jachnun+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
   },
   "https://www.myjewishlearning.com/?s=jachnun": {
     "ok": true,
@@ -9481,27 +9313,7 @@
     "ok": true,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=harissa+tunisia+site%3Abbcgoodfood.com+OR+site%3Asaveur.com+OR+site%3Anpr.org+OR+site%3Asmithsonianmag.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=halloumi+squeak+casein+site%3Ancbi.nlm.nih.gov": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.kingarthurbaking.com/blog/2020/08/05/how-to-make-candied-citrus-peel": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=site%3Ajewishfoodsociety.org+jachnun": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=site%3Amyjewishlearning.com+jachnun+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://html.duckduckgo.com/html/?q=zereshk+polo+recipe+milk+street": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -9528,57 +9340,9 @@
     "status": 404,
     "checkedAt": "2026-11-20"
   },
-  "https://html.duckduckgo.com/html/?q=barberries+ottolenghi+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://lite.duckduckgo.com/lite/?q=barberries+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=jewish+food+society+jachnun+dana+schneider": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=America%27s+Test+Kitchen+barberry+rice+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=Milk+Street+barberries+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=Saveur+zereshk+polo": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=nytimes+cooking+barberry+rice": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.jewishfoodsociety.org/sitemap.xml": {
     "ok": true,
     "checkedAt": "2026-11-21"
-  },
-  "https://html.duckduckgo.com/html/?q=americastestkitchen+bubble+tea+tapioca+pearls": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=site%3Aamericastestkitchen.com+bubble+tea": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=zereshk%20polo%20recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=barberries%20rice%20recipe%20chicken%20saffron": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=boba+milk+tea+recipe+tapioca+pearls+brown+sugar+syrup": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
   },
   "https://www.jewishfoodsociety.org/recipes/jachnun-yemenite-jewish-bread-with-slow-cooked-egg": {
     "ok": true,
@@ -9589,10 +9353,6 @@
     "checkedAt": "2026-11-28"
   },
   "https://www.jewishfoodsociety.org/recipes/kubaneh": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=maamoul+date+cookies+recipe+semolina": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -9625,22 +9385,6 @@
     "status": 404,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=basbousa+recipe+semolina+cake+syrup": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=ginger+ale+history+Cantrell+Belfast+McLaughlin+Canada+Dry": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=ginger+tea+salabat+saenggang-cha": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=agar+gelatin+melting+setting+temperature+hysteresis": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.maariv.co.il/food/food-recipes/Article-817984": {
     "ok": true,
     "checkedAt": "2026-11-20"
@@ -9662,22 +9406,6 @@
     "checkedAt": "2026-11-20"
   },
   "https://foodsmartcolorado.colostate.edu/recipes/cooking-and-baking/gluten-free-baking": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=bubble+tea+recipe+america%27s+test+kitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=boba+tea+recipe+bon+appetit": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=taiwan+bubble+tea+history+tapioca+pearls+article": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=how+to+cook+tapioca+pearls+boba+recipe": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -9723,22 +9451,6 @@
     "ok": true,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=seriouseats+maamoul": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=americastestkitchen+maamoul": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=bbcgoodfood+maamoul": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=nytimes+cooking+maamoul": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://asif.org/en/recipes/maamoul/": {
     "ok": false,
     "status": 404,
@@ -9780,30 +9492,6 @@
   "https://www.americastestkitchen.com/recipes/javaher-polo-jeweled-rice": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=%22What+Are+Dried+Barberries%22": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=%22Javaher+Polo%22+jeweled+rice+test+kitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=glazed+carrots+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=glaze+confectioners+sugar+site%3Akingarthurbaking.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=latkes+box+grater+food+processor+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=skin+hazelnuts+towel+site%3Aamericastestkitchen.com+OR+site%3Akingarthurbaking.com": {
-    "ok": true,
     "checkedAt": "2026-11-20"
   },
   "https://en.wikipedia.org/wiki/Lapsang_souchong": {
@@ -9964,26 +9652,6 @@
     "status": 404,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=shishbarak": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shishbarak%20recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shishbarak%20yogurt%20dumplings": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shish%20barak%20recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shushbarak": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.bbcgoodfood.com/recipes/ginger-tea": {
     "ok": false,
     "status": 404,
@@ -10008,39 +9676,7 @@
     "ok": true,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=shish%20barak%20recipe&first=11": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shish%20barak%20ottolenghi": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shish%20barak%20new%20york%20times": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=shish%20barak%20saveur": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=ginger+tea+recipe+bbc+good+food": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.cnn.com/travel/article/taiwan-bubble-tea-origins/index.html": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=salabat+filipino+ginger+tea": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=saenggang-cha+korean+ginger+tea": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=%D7%A9%D7%99%D7%A9%D7%91%D7%A8%D7%A7%20%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -10073,15 +9709,7 @@
     "ok": true,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=korean+ginger+tea+saenggangcha+recipe+jujube+pine+nuts": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.bbc.com/travel/article/20200623-indias-original-turmeric-latte": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=salabat+site%3Afoodandwine.com": {
     "ok": true,
     "checkedAt": "2026-11-20"
   },
@@ -10165,14 +9793,6 @@
     "status": 404,
     "checkedAt": "2026-11-20"
   },
-  "https://www.bing.com/search?q=bon+appetit+fresh+ginger+tea+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=salabat+ginger+tea+philippines+smithsonian+OR+npr+OR+saveur+OR+epicurious": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
   "https://www.bonappetit.com/recipe/adrak-chai": {
     "ok": false,
     "status": 404,
@@ -10249,18 +9869,6 @@
   "https://he.wikipedia.org/wiki/קיצרי": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=kitchri": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=kitchri%20iraqi%20jewish": {
-    "ok": true,
-    "checkedAt": "2026-11-20"
-  },
-  "https://www.bing.com/search?q=kitchri%20recipe": {
-    "ok": true,
     "checkedAt": "2026-11-20"
   },
   "https://en.wikipedia.org/wiki/Iraqi_Jewish_cuisine": {
@@ -10443,39 +10051,11 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=kuku+sabzi+recipe+site%3Ajewishfoodsociety.org+OR+site%3Abbcgoodfood.com+OR+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.jewishfoodsociety.org/search?q=kuku": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=kuku+sabzi+site%3Ajewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+kaak+sesame+bread+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kuku+sabzi+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=lahmajun+recipe+americastestkitchen+OR+bonappetit+OR+bbcgoodfood+OR+nytimes": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0251": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kuku+sabzi+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=musakhan+recipe+americastestkitchen+OR+bonappetit+OR+bbcgoodfood+OR+nytimes": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10497,18 +10077,6 @@
     "status": 404,
     "checkedAt": "2026-11-21"
   },
-  "https://lite.duckduckgo.com/lite/?q=bimuelos+recipe+hanukkah": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://lite.duckduckgo.com/lite/?q=king+arthur+baking+shaping+round+loaf+boule": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://lite.duckduckgo.com/lite/?q=yogurt+curdle+heat+prevent+cornstarch+temper": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.bonappetit.com/recipe/lahmajun": {
     "ok": false,
     "status": 404,
@@ -10528,27 +10096,7 @@
     "status": 404,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+humidity+flour+dough": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bimuelos+recipe+hanukkah": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.myjewishlearning.com/the-nosher/bimuelos-with-honey-orange-drizzle/": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://html.duckduckgo.com/html/?q=jerusalem+kaak+sesame+bread+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+bagel+ka%27ak+recipe+kingarthurbaking+OR+nytimes+OR+bonappetit+OR+jewishfoodsociety": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jewish+food+society+bimuelos+OR+bunuelos+hanukkah+recipe": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10559,18 +10107,6 @@
   "https://bakerpedia.com/processes/proofing/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22bimuelos%22+jewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://html.duckduckgo.com/html/?q=induction+cooktop+magnet+cookware+energy.gov": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22bumuelos%22+recipe+sephardic+fritters+syrup": {
-    "ok": true,
     "checkedAt": "2026-11-21"
   },
   "https://www.kingarthurbaking.com/recipes/jerusalem-bagel-recipe": {
@@ -10596,18 +10132,6 @@
   "https://www.bonappetit.com/recipe/kaak": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
-  },
-  "https://html.duckduckgo.com/html/?q=induction+cooktop+magnet+cookware": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=induction+cooking+magnet+test+cookware+energystar": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=Stroum+Center+Manna+from+heaven+Bumuelos+Sephardic+Hanukkah+treat": {
-    "ok": true,
     "checkedAt": "2026-11-21"
   },
   "https://www.jewishfoodsociety.org/search?q=bimuelos": {
@@ -10638,14 +10162,6 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=bumuelos+site%3Ajsis.washington.edu": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bimuelos+site%3Ajewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.energy.gov/energysaver/induction-cooktops": {
     "ok": false,
     "status": 404,
@@ -10668,55 +10184,7 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=%D7%A7%D7%95%D7%A7%D7%95+%D7%A1%D7%91%D7%96%D7%99+ynet": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%D7%90%D7%95%D7%A8%D7%96+%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=national+honey+board+crystallized+honey+liquefy": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=orez+shuit+white+bean+stew+jerusalem+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=lemon+verbena+tea+crush+leaves+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11606876/": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=tiger+nuts+chufa+horchata+valencia+tuber+soak": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=toast+skin+hazelnuts+kitchen+towel+rub": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=humid+weather+bread+dough+flour+absorbs+moisture+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bimuelos+epicurious": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bimuelos+kingarthurbaking": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bimuelos+food52+OR+saveur+OR+tablet": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://html.duckduckgo.com/html/?q=orez+shuit+jerusalem+white+beans+rice": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10728,10 +10196,6 @@
   "https://www.177milkstreet.com/recipes/jerusalem-sesame-bread-rings": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22white+bean%22+stew+rice+Kurdish+Jerusalem+recipe+jewishfoodsociety": {
-    "ok": true,
     "checkedAt": "2026-11-21"
   },
   "https://www.bonappetit.com/recipe/jerusalem-bagel": {
@@ -10747,63 +10211,7 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://lite.duckduckgo.com/lite/?q=how+to+skin+hazelnuts+towel": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22hazelnuts%22+%22towel%22+skins+toast&setlang=en": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=how+to+skin+hazelnuts+towel": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://toriavey.com/hanukkah-bunuelos/": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=fasoulia+white+bean+stew+jewish+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kurdish+jewish+white+bean+stew+rice": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=orez+shuit+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+jerusalem+bagel": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=site%3Ajewishfoodsociety.org+ka%27ak": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22ka%27ak+al+quds%22+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=site%3Acooking.nytimes.com+jerusalem+bagels": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=site%3Abonappetit.com+ka%27ak": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=epicurious+toast+and+skin+hazelnuts": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+skin+hazelnuts+towel": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+skinning+hazelnuts": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10812,35 +10220,11 @@
     "status": 404,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+%D7%91%D7%99%D7%99%D7%92%D7%9C%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99+%D7%A9%D7%95%D7%9E%D7%A9%D7%95%D7%9D&setlang=he&cc=IL": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+bagels+recipe+milk+street&setlang=he&cc=IL": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+sesame+bagels+recipe+nyt+cooking&setlang=he&cc=IL": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.americastestkitchen.com/how_tos/6194-skinning-hazelnuts": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=bumuelos+jewish+food+society+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.epicurious.com/recipes/food/views/to-toast-and-skin-hazelnuts-14905": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=sephardic+bimuelos+yeast+honey+syrup+recipe+nosher": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=honey+crystallization+glucose+extension+university": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10902,22 +10286,6 @@
     "checkedAt": "2026-11-21"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40961844,34557679,32327805,25354298,24112293,23729426,23585014&rettype=abstract&retmode=text": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=ka%27ak+al+quds+jerusalem+sesame+bread+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kaek+al+quds+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+bagel+recipe+sesame+zaatar+oval": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%D7%9B%D7%A2%D7%9A+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -10996,23 +10364,7 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=jewish+food+society+white+bean+stew": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41174375,41140595,38561653,37174277,35716497,33616702,32396680,31801241,30292754,30277806,29040654,28764007,28150728,27313540,26466366&rettype=abstract&retmode=text": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=avas+kon+arroz": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=fijones+con+arroz+sephardic": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=sabzi+kuku+ynet": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11104,22 +10456,6 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=kaak+recipe&form=QBLH": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=jerusalem+bagels+recipe&form=QBLH": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=ka%27ak+el+eid+reem+kassis+nyt&form=QBLH": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=king+arthur+baking+how+to+shape+a+round+loaf+surface+tension": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.myjewishlearning.com/recipe/jerusalem-bagels/": {
     "ok": false,
     "status": 404,
@@ -11155,18 +10491,6 @@
   "https://www.wipo.int/web/ipadvantage/w/stories/protecting-darjeeling-tea": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kingarthurbaking+shaping+boule": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=kingarthurbaking+surface+tension+loaf": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=bread+shaping+surface+tension+guide": {
-    "ok": true,
     "checkedAt": "2026-11-21"
   },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011R1050": {
@@ -11302,10 +10626,6 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://search.brave.com/search?q=creamed+honey+seed+crystals+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.fao.org/4/t0395e/T0395E06.htm": {
     "ok": true,
     "checkedAt": "2026-11-21"
@@ -11351,14 +10671,6 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=yogurt+curdling+when+cooking": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=prevent+yogurt+curdling+curry": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://app.ckbk.com/search?q=yogurt%20curdling": {
     "ok": true,
     "checkedAt": "2026-11-21"
@@ -11367,23 +10679,7 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=roasting+sunflower+seeds+extension+salt+water+soak": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=roast+pumpkin+seeds+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.bbcgoodfood.com/recipes/roasted-pumpkin-seeds": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=stop+yogurt+curdling": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=yogurt+split+when+heated": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11418,14 +10714,6 @@
     "checkedAt": "2026-11-21"
   },
   "https://en.wikipedia.org/wiki/Ash-e_doogh": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22keep+yogurt+from+curdling%22": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%22yogurt+from+curdling%22+sauce+cornstarch": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11539,15 +10827,7 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://www.bing.com/search?q=%D7%A1%D7%9C%D7%98%20%D7%97%D7%A6%D7%99%D7%9C%D7%99%D7%9D%20%D7%91%D7%9E%D7%99%D7%95%D7%A0%D7%96%20%D7%9E%D7%AA%D7%9B%D7%95%D7%9F&setmkt=he-IL&cc=IL": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.bonappetit.com/search?q=yogurt%20soup": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=%D7%A1%D7%9C%D7%98%20%D7%97%D7%A6%D7%99%D7%9C%D7%99%D7%9D%20%D7%91%D7%9E%D7%99%D7%95%D7%A0%D7%96%20%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11581,22 +10861,6 @@
     "checkedAt": "2026-11-21"
   },
   "https://he.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=%D7%9E%D7%99%D7%95%D7%A0%D7%96&format=json&ellimit=100": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+humidity+flour+water+dough": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=lemon+verbena+tea+leaves+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=horchata+de+chufa+tiger+nuts+site%3Aamericastestkitchen.com+OR+site%3Asaveur.com+OR+site%3Abonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=site%3Abonappetit.com+crystallized+honey": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11644,10 +10908,6 @@
     "status": 404,
     "checkedAt": "2026-11-21"
   },
-  "https://search.brave.com/search?q=lemon+verbena+Aloysia+citrodora+leaves+crushed+lemon+scent+extension+edu": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.jewishfoodsociety.org/recipes/eggplant-with-mayonnaise": {
     "ok": false,
     "status": 404,
@@ -11675,55 +10935,11 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://search.brave.com/search?q=crystallized+honey+glucose+warm+water+extension+edu+granulated": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=israeli+eggplant+salad+mayonnaise+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=salata+de+vinete+cu+maioneza+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=romanian+eggplant+salad+mayonnaise": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=eggplant+mayonnaise+salad+site%3Ajewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=eggplant+salad+mayonnaise+site%3Amyjewishlearning.com": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://www.bing.com/search?q=salata+de+vinete+site%3Ajewishfoodsociety.org": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=eggplant+salad+with+mayonnaise+israeli+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.myjewishlearning.com/the-nosher/eggplant-with-mayonnaise/": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://search.brave.com/search?q=commercial+mayonnaise+acidic+myth+food+safety+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-mayo-has-had-a-bum-rap": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=%D7%A7%D7%95%D7%A7%D7%95%20%D7%A1%D7%91%D7%96%D7%99%20ynet": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=creamed+honey+seed+crystals+site%3Aedu": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11747,10 +10963,6 @@
     "ok": true,
     "checkedAt": "2026-11-21"
   },
-  "https://search.brave.com/search?q=honey+crystallized+not+spoiled+absorbs+moisture+ferment+store+tightly+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
   "https://honey.com/about-honey/faq": {
     "ok": false,
     "status": 404,
@@ -11767,14 +10979,6 @@
     "checkedAt": "2026-11-21"
   },
   "https://honey.com/faq": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=%D7%90%D7%95%D7%A8%D7%96%20%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99%20%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-11-21"
-  },
-  "https://search.brave.com/search?q=orez+shuit+jerusalem+kurdish+white+beans+rice": {
     "ok": true,
     "checkedAt": "2026-11-21"
   },
@@ -11802,27 +11006,11 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=cholent+recipe+site%3Amyjewishlearning.com": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.myjewishlearning.com/the-nosher/classic-cholent-recipe/": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://en.wikipedia.org/wiki/Hot_toddy": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=scoville+heat+units+HPLC+extension+university+chile+pepper": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=labneh+strained+yogurt+salt+seriouseats+OR+bonappetit+OR+kingarthurbaking+OR+nosher": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=hamin+recipe+eggs+chickpeas+wheat+jewish+food+society": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -11834,10 +11022,6 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=kokosh+cake+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.myjewishlearning.com/the-nosher/making-your-own-labneh/": {
     "ok": true,
     "checkedAt": "2026-11-22"
@@ -11846,19 +11030,11 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=Measuring+Chile+Pepper+Heat+New+Mexico+State+University+pubs.nmsu.edu": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.jta.org/2019/10/10/food/like-babka-youll-love-this-recipe-for-chocolate-kokosh-cake": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://www.latimes.com/food/story/2023-09-13/babka-kokosh-cake-recipe-yom-kippur-ben-mims": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=kimchi+fermentation+Leuconostoc+carbon+dioxide+heterofermentative+review": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -11874,27 +11050,7 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=jewishfoodsociety.org+cholent+with+chickpeas": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=site%3Apmc.ncbi.nlm.nih.gov+kimchi+Leuconostoc+heterofermentative+CO2": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=serious+eats+vegetable+stock+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=mahlab+spice+cherry+pit+how+to+use+store": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049203/": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=%D7%A7%D7%95%D7%A7%D7%95%D7%A9+%D7%A2%D7%95%D7%92%D7%AA+%D7%A9%D7%9E%D7%A8%D7%99%D7%9D": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -11906,39 +11062,11 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=serious+eats+swiss+meringue+buttercream+stella+parks": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=guardian+felicity+cloake+perfect+vegetable+stock": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=vegetable+stock+recipe+simmer+how+long+bitter+bon+appetit+OR+bbcgoodfood+OR+kitchn": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.bonappetit.com/recipe/vegetable-stock-recipe": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=king+arthur+baking+swiss+meringue+buttercream+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://en.wikipedia.org/wiki/Craquelin": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=lecithin+chocolate+viscosity+emulsifier+cocoa+butter+extension+OR+university": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=choux+au+craquelin+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=soy+lecithin+chocolate+seriouseats+OR+kingarthurbaking+OR+americastestkitchen+OR+bakerpedia": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -11954,19 +11082,7 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=%22Soy+lecithin+is+an+emulsifier+that+also+reduces+chocolate%E2%80%99s+viscosity%22": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+how+to+fix+broken+buttercream": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.kingarthurbaking.com/blog/2025/06/23/how-to-fix-broken-buttercream": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=bakerpedia+%224+reasons+to+bake+with+lecithin%22": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -11978,23 +11094,11 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=craquelin+topping+choux+why+even+rise+round+shape+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=leeks+leaf+sheaths+pseudostem+edible+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://foodcrumbles.com/how-craquelin-on-choux-pastry-works/": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://www.kingarthurbaking.com/recipes/craquelin-cream-puffs-recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+blog+universal+appeal+infinite+possibilities+cookie+cap": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12010,10 +11114,6 @@
   "https://www.jewishfoodsociety.org/recipes/cholent-with-chickpeas": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=%D7%A7%D7%95%D7%A7%D7%95%D7%A9+%D7%94%D7%95%D7%A0%D7%92%D7%A8%D7%99+%D7%95%D7%95%D7%90%D7%9C%D7%94+%D7%90%D7%95%D7%9B%D7%9C": {
-    "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://maureenabood.com/mahleb/": {
@@ -12035,14 +11135,6 @@
     "status": 404,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=%D7%9E%D7%97%D7%9C%D7%91+%D7%AA%D7%91%D7%9C%D7%99%D7%9F+%D7%92%D7%A8%D7%A2%D7%99%D7%A0%D7%99+%D7%93%D7%95%D7%91%D7%93%D7%91%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=chicken+shawarma+recipe+thighs+the+nosher+OR+serious+eats+OR+bon+appetit": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.bonappetit.com/recipe/sheet-pan-shawarma-spiced-chicken": {
     "ok": true,
     "checkedAt": "2026-11-22"
@@ -12052,18 +11144,6 @@
     "checkedAt": "2026-11-22"
   },
   "https://scienceinmyplate.com/2024/01/18/על-קצה-המזלג-מחלב/": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=ribollita+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=ynet+%D7%9B%D7%A2%D7%9B%D7%99+%D7%9E%D7%97%D7%9C%D7%91+%D7%94%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA+%D7%94%D7%A1%D7%95%D7%93%D7%99%D7%95%D7%AA+%D7%A9%D7%9C+%D7%A1%D7%91%D7%AA%D7%90": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=israeli+cheesecake+gvina+levana+recipe+nosher": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12096,15 +11176,7 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=felicity+cloake+how+to+cook+perfect+dal+guardian": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://en.wikipedia.org/wiki/Shallot": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=fesenjan+recipe+chicken+walnut+pomegranate+jewish": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12112,17 +11184,9 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=shallots+vs+onions+flavor+milder+cooking+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.bonappetit.com/story/what-is-a-shallot": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=red+lentils+split+hulled+break+down+when+cooked+thicken+soup+extension+OR+americastestkitchen+OR+bonappetit": {
-    "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://www.jewishfoodsociety.org/recipes/fesenjan-persian-chicken-with-walnuts-and-pomegranate": {
@@ -12134,10 +11198,6 @@
     "checkedAt": "2026-11-22"
   },
   "https://www.jewishfoodsociety.org/recipes/hagits-cholent": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=starch+retrogradation+cooking+fried+rice+day-old+rice+cornstarch+sauce+freezing+weeping+waxy": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12173,23 +11233,11 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=bon+appetit+what+is+dal+chitra+agrawal": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.bonappetit.com/story/what-is-dal": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://www.bonappetit.com/recipe/dal-palak": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=hot+toddy+history+recipe+whisky": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=bon+appetit+shallots+vs+onions+what%27s+the+difference": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12201,10 +11249,6 @@
   "https://www.bonappetit.com/story/what-is-a-shallot-vs-onion": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=shallot+extension+university+growing+clusters+storage+flavor": {
-    "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://aggie-horticulture.tamu.edu/vegetable/guides/specialty-vegetables/shallots/": {
@@ -12238,23 +11282,11 @@
     "status": 404,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=britishfoodhistory.com+hot+toddy": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+focaccia+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.kingarthurbaking.com/recipes/no-fuss-focaccia-recipe": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
   "https://www.americastestkitchen.com/articles/7651-word-of-the-week-retrogradation": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=gelatin+bloom+strength+sheets+silver+gold+platinum+convert+powder": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12267,10 +11299,6 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=david+lebovitz+how+to+use+gelatin+sheets+bloom": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.kingarthurbaking.com/blog/2022/02/16/how-to-use-gelatin-in-baking-and-desserts": {
     "ok": true,
     "checkedAt": "2026-11-25"
@@ -12280,10 +11308,6 @@
     "checkedAt": "2026-11-22"
   },
   "https://en.wikipedia.org/wiki/Meghli": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=wondrich+esquire+hot+toddy+essential+winter+cocktail": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12300,10 +11324,6 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=NPR+Meghli+Lebanon+rice+pudding+welcomes+babies": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://www.npr.org/sections/thesalt/2016/12/19/504694918/meghli-lebanons-own-rice-pudding-welcomes-babies-including-jesus": {
     "ok": true,
     "checkedAt": "2026-11-22"
@@ -12316,27 +11336,7 @@
     "ok": true,
     "checkedAt": "2026-11-22"
   },
-  "https://search.brave.com/search?q=assam+tea+malty+CTC+orthodox+tea+board+india": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://html.duckduckgo.com/html/?q=epicurious+tamimi+adha+garlic+garnish": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=site%3Ateaboard.gov.in+assam+tea": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=epicurious+tamimi+adha+garlic+garnish": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
   "https://en.wikipedia.org/wiki/Crush,_tear,_curl": {
-    "ok": true,
-    "checkedAt": "2026-11-22"
-  },
-  "https://search.brave.com/search?q=tea+board+of+india+assam+tea+strong+malty+brahmaputra": {
     "ok": true,
     "checkedAt": "2026-11-22"
   },
@@ -12437,7 +11437,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2022/06/17/what-to-do-with-stale-bread": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-08"
   },
   "https://www.mako.co.il/food-recipes/recipes_column-cakes/Recipe-3d8cbfdbf762d51006.htm": {
     "ok": true,
@@ -12791,23 +11791,11 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=musakhan+sumac+taboon+olive+harvest+palestinian": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=soy+milk+lipoxygenase+beany+flavor+Cornell+1966": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://en.wikipedia.org/wiki/Egg_coffee": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
   "https://www.bbcgoodfood.com/recipes/carrot-cake": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=musakhan+sumac+onions+taboon+site%3Abonappetit.com+OR+site%3Asaveur.com+OR+site%3Atheguardian.com+OR+site%3A177milkstreet.com+OR+site%3Aamericastestkitchen.com": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -12841,15 +11829,7 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=nutmeg+mace+aril+Banda+islands+spice+history+smithsonian+OR+university+OR+bonappetit+OR+seriouseats": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.smithsonianmag.com/smart-news/prehistoric-pumpkin-spice-archaeologists-uncover-earliest-use-nutmeg-180970478/": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=oats+kilning+steamed+inactivate+lipase+rancid+rolled+steel+cut+quick+oats+thinner": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -12911,19 +11891,7 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=BfR+lupin+seeds+bitter+alkaloids+poisoning+debittering": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://en.wikipedia.org/wiki/Rosemary": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=bfr.bund.de+lupin+seeds+health+impairments+possible+with+bitter+taste": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=foodstandards.gov.au+lupin+allergen+peanut": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -12975,15 +11943,7 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://html.duckduckgo.com/html/?q=pkaila+recipe+beef+beans+spinach": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://he.wikipedia.org/wiki/תורמוס": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://www.bing.com/search?q=pkaila+recipe+beef+white+beans": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13015,19 +11975,7 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://lite.duckduckgo.com/lite/?q=olives+oleuropein+bitter+curing+california+style+ripe+oxidation+ucanr": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://www.bing.com/search?q=olives+oleuropein+bitter+curing+California+style+black+ripe+oxidation+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://en.wikipedia.org/wiki/Palmier": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=palmiers+recipe+king+arthur+OR+seriouseats+OR+bonappetit": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13035,25 +11983,13 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://www.bing.com/search?q=ucanr+olives+safe+methods+home+pickling+oleuropein": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.foodhero.org/recipes/vegetarian-borscht": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=bonappetit.com+how+to+make+palmiers": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://lite.duckduckgo.com/lite/?q=pkaila+recipe+beef": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
   "https://www.kingarthurbaking.com/recipes/fast-and-easy-puff-pastry-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-08"
   },
   "https://www.theguardian.com/search?q=pkaila": {
     "ok": false,
@@ -13108,15 +12044,7 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=flodni+recipe+tabletmag+OR+myjewishlearning+OR+nytimes+OR+food52": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://he.wikipedia.org/wiki/%D7%A4%D7%A7%D7%99%D7%99%D7%9C%D7%94": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=flodni+recipe+poppy+seed+walnut+apple+plum+layers": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13187,10 +12115,6 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=spanish+tortilla+potatoes+onion+cooked+in+olive+oil+until+tender+not+browned+drained+eggs+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.bonappetit.com/recipe/speculoos-cookies": {
     "ok": false,
     "status": 404,
@@ -13252,23 +12176,11 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=how+to+make+a+frittata+low+heat+finish+under+grill+or+oven+mix+fillings+into+eggs+site%3Abbcgoodfood.com+OR+site%3Aamericastestkitchen.com+OR+site%3Aseriouseats.com+OR+site%3Abonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.americastestkitchen.com/recipes/1982-bacon-potato-and-cheddar-frittata": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=bake+stable+chocolate+batons+pain+au+chocolat+less+cocoa+butter+hold+shape+baking": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.bonappetit.com/search?q=speculoos": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=why+chocolate+chips+hold+their+shape+less+cocoa+butter+baking": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13342,10 +12254,6 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=egyptian+molokhia+recipe+chicken+guardian": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.kingarthurbaking.com/recipes/chocolate-croissants-recipe": {
     "ok": false,
     "status": 404,
@@ -13383,23 +12291,11 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=pancake+batter+lumps+overmixing+gluten+tough+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Aseriouseats.com": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.kingarthurbaking.com/blog/2017/04/20/dont-make-this-pancake-mistake": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=orange+juice+flavor+packs+ethyl+butyrate+cook%27s+illustrated+lab+test": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.mcgill.ca/oss/article/science-science-everywhere/orange-juice-silliness": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=flodni+myjewishlearning+nosher+recipe": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13408,19 +12304,7 @@
     "status": 404,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=curing+olives+at+home+oleuropein+bitter+brine+lye+california+black+ripe+oxidation+university+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://www.tastehungary.com/journal/flodni-the-four-act-pastry/": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=oolong+tea+processing+withering+tossing+bruising+leaf+edges+fixing+kill-green+enzymes+oxidation+review": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=foodish.anumuseum.org.il+flodni": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13432,23 +12316,11 @@
     "ok": true,
     "checkedAt": "2026-11-24"
   },
-  "https://search.brave.com/search?q=flodni+recipe+epicurious+OR+food52+OR+theguardian+OR+jamiegeller": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=Oriental+Beauty+oolong+leafhopper+bitten+leaves+Taiwan+site%3Anpr.org+OR+site%3Asmithsonianmag.com+OR+site%3Aatlasobscura.com+OR+site%3Aseriouseats.com": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
   "https://en.wikipedia.org/wiki/Lupin_bean": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
   "https://www.smithsonianmag.com/travel/how-tea-taste-your-way-through-taiwan-180973641/": {
-    "ok": true,
-    "checkedAt": "2026-11-24"
-  },
-  "https://search.brave.com/search?q=macerate+strawberries+sugar+osmosis+draws+juice+out+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Aexploratorium.edu": {
     "ok": true,
     "checkedAt": "2026-11-24"
   },
@@ -13562,7 +12434,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/best-ever-chocolate-brownies-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-08"
   },
   "https://hort.purdue.edu/newcrop/morton/japanese_persimmon.html": {
     "ok": true,
@@ -13586,10 +12458,6 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=paprika+smoked+pimenton+la+vera+oak+seriouseats": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.kingarthurbaking.com/recipes/classic-shortbread-recipe": {
     "ok": false,
     "status": 404,
@@ -13602,14 +12470,6 @@
   "https://www.bbcgoodfood.com/recipes/minestrone-soup": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=parmigiano+reggiano+hammer+test+battitura+consortium": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=pasta+water+starch+emulsify+sauce+seriouseats": {
-    "ok": true,
     "checkedAt": "2026-11-25"
   },
   "https://www.kingarthurbaking.com/recipes/alfajores-recipe": {
@@ -13666,21 +12526,9 @@
     "status": 404,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=site%3Aseriouseats.com+paprika+pimenton": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.bbcgoodfood.com/recipes/vegetable-minestrone": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=how+to+separate+eggs+cold+eggs+easier+yolk+whites+fat+three+bowl": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=parmigiano+reggiano+hammer+inspection+expert+wheel+fire+brand": {
-    "ok": true,
     "checkedAt": "2026-11-25"
   },
   "https://www.americastestkitchen.com/recipes/918-classic-minestrone": {
@@ -13693,14 +12541,6 @@
     "checkedAt": "2026-11-25"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&retmode=json&retmax=10&term=paprika+capsanthin+color+loss+storage": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=pimenton+de+la+vera+PDO+oak+smoke+drying+official": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=foodswinesfromspain+pimenton+de+la+vera+pdo": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -13725,15 +12565,7 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://lite.duckduckgo.com/lite/?q=foodswinesfromspain+pimenton+de+la+vera+pdo": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.bbcgoodfood.com/recipes/classic-minestrone-soup": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://www.bing.com/search?q=foodswinesfromspain+pimenton+de+la+vera+pdo": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -13767,20 +12599,12 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=paprika+sweet+remove+seeds+veins+hot+paprika+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.ice.edu/blog/ingredient-spotlight-paprika": {
     "ok": false,
     "status": 404,
     "checkedAt": "2026-11-25"
   },
   "https://www.saveur.com/article/Recipes/Minestrone": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=ice.edu+blog+ingredient+spotlight+paprika": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -13809,10 +12633,6 @@
     "status": 404,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=separate+eggs+cold+yolk+fat+whites+whip+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Aexploratorium.edu+OR+site%3Aedu": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.saveur.com/minestrone-soup-recipe": {
     "ok": true,
     "checkedAt": "2026-11-25"
@@ -13834,10 +12654,6 @@
     "checkedAt": "2026-11-25"
   },
   "https://www.americastestkitchen.com/articles/1126-kitchen-smarts-how-to-crack-and-separate-eggs": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+starchy+pasta+cooking+water+sauce+emulsify": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -13865,23 +12681,7 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=macerate+fruit+sugar+how+long+strawberries+syrup+liqueur+mushy+site%3Abonappetit.com+OR+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Aepicurious.com+OR+site%3Afoodnetwork.com": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=bonappetit+macerated+strawberries+need+2+ingredients+and+0+skills": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.americastestkitchen.com/cooksillustrated/articles/7229-dont-cook-strawberries": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=pierogi+ruskie+ruthenian+not+russian+history+1682+cookbook+culture.pl": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://www.bing.com/search?q=bonappetit.com+macerated+strawberries+2+ingredients+0+skills": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -13931,10 +12731,6 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=clay+pot+cooking+soak+before+use+cold+oven+thermal+shock+unglazed+flame+tamer+Paula+Wolfert": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.kingarthurbaking.com/recipes/amaretti-recipe": {
     "ok": true,
     "checkedAt": "2026-11-25"
@@ -13957,19 +12753,7 @@
     "status": 404,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=natural+nut+butter+oil+separation+stir+no+stabilizer+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/specific-products-and-risks/commonly-occurring-issues-food/separation-oil": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=thixotropic+ketchup+yogurt+honey+food+rheology+shear+thinning+time+dependent+university": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=calcium+chloride+pickles+firm+pectin+extension+university": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -14062,10 +12846,6 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=hard+water+beans+do+not+soften+calcium+pectin+cooking+time+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://en.wikipedia.org/wiki/Piccolo_latte": {
     "ok": false,
     "status": 404,
@@ -14109,10 +12889,6 @@
     "status": 404,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=paprika+color+fades+storage+carotenoid+capsanthin+store+cool+dark+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://en.wikipedia.org/wiki/Dalgona_coffee": {
     "ok": true,
     "checkedAt": "2026-11-25"
@@ -14134,14 +12910,6 @@
     "checkedAt": "2026-11-25"
   },
   "https://he.wikipedia.org/wiki/שבת_ריחני": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://www.bing.com/search?q=beans+cooked+in+hard+water+calcium+pectin+cell+walls+longer+cooking+site%3Aedu+OR+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Aexploratorium.edu": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=hard+water+beans+calcium+site%3Aamericastestkitchen.com+OR+site%3Akingarthurbaking.com+OR+site%3Abonappetit.com+OR+site%3Aedu": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -14232,14 +13000,6 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://www.bing.com/search?q=tea+scum+hard+water+calcium+carbonate+film+study": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://lite.duckduckgo.com/lite/?q=tea+scum+hard+water+calcium+carbonate+film+Spiro": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://en.wikipedia.org/wiki/Mashed_potatoes": {
     "ok": true,
     "checkedAt": "2026-11-25"
@@ -14248,19 +13008,11 @@
     "ok": true,
     "checkedAt": "2026-11-25"
   },
-  "https://search.brave.com/search?q=tea+scum+hard+water+calcium+carbonate+film+study": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411494/": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
   "https://www.the-independent.com/life-style/food-and-drink/tea-scum-science-study-b1916123.html": {
-    "ok": true,
-    "checkedAt": "2026-11-25"
-  },
-  "https://search.brave.com/search?q=ETH+Zurich+tea+film+hard+water+calcium+Physics+of+Fluids+2021+news": {
     "ok": true,
     "checkedAt": "2026-11-25"
   },
@@ -14355,19 +13107,7 @@
     "status": 404,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=khachapuri+recipe+bbcgoodfood+OR+kingarthurbaking+OR+seriouseats+OR+bonappetit": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=khachapuri+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.kingarthurbaking.com/recipes/khachapuri-georgian-cheese-bread-recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=potato+gratin+don%27t+rinse+slices+starch+thickens+cream+serious+eats": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14380,10 +13120,6 @@
     "checkedAt": "2026-11-26"
   },
   "https://en.wikipedia.org/wiki/Caff%C3%A8_mocha": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=gratin+dauphinois+starch+thickens+cream+americastestkitchen+OR+bonappetit+OR+kingarthurbaking+OR+saveur+OR+epicurious": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14405,19 +13141,7 @@
     "ok": true,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=kofta+kebab+recipe+seriouseats": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=israeli+kebab+recipe+parsley+onion+grill": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://hort.extension.wisc.edu/articles/ornamental-cabbage-and-kale-brassica-oleracea/": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=kofta+kebabs+recipe+bbcgoodfood": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14427,14 +13151,6 @@
     "checkedAt": "2026-11-26"
   },
   "https://www.bbcgoodfood.com/recipes/iraqi-lamb-kofta-kebabs": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://www.bing.com/search?q=ghraybeh+recipe+saveur+OR+%22bon+appetit%22+OR+%22serious+eats%22+OR+%22nyt+cooking%22": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://www.bing.com/search?q=ghraybeh+butter+cookies+recipe": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14455,31 +13171,11 @@
     "status": 404,
     "checkedAt": "2026-11-26"
   },
-  "https://www.bing.com/search?q=site%3Asaveur.com+ghraybeh+OR+ghorayeba+OR+ghribia": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://www.bing.com/search?q=site%3Afood52.com+OR+site%3Abonappetit.com+OR+site%3Atheguardian.com+ghraybeh": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://www.bing.com/search?q=site%3A177milkstreet.com+OR+site%3Akingarthurbaking.com+OR+site%3Aseriouseats.com+ghraybeh+OR+ghorayeba": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.smithsonianmag.com/travel/the-layered-history-of-koshary-egypts-most-beloved-street-food-180988250/": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
   "https://ich.unesco.org/en/RL/koshary-daily-life-dish-and-practices-associated-with-it-02278": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=ghraybeh+recipe+saveur+OR+food52+OR+guardian+OR+%22milk+street%22": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=ghraybeh+shortbread+recipe+ghee+pistachio+nyt+OR+bon+appetit": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14493,14 +13189,6 @@
     "status": 404,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=myjewishlearning+kufta+kebab+recipe+nosher": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=roasting+vegetables+don%27t+crowd+the+pan+steam+instead+of+brown+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.bbc.co.uk/food/recipes/turkishkoftakebabswi_71862": {
     "ok": true,
     "checkedAt": "2026-11-26"
@@ -14510,40 +13198,12 @@
     "status": 404,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=ghraybeh+recipe+%22test+kitchen%22": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=ghorayeba+recipe+guardian+ottolenghi+OR+tamimi": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=ghraybeh+saveur+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=roasted+vegetables+single+layer+steam+crowded+site%3Aamericastestkitchen.com+OR+site%3Aextension.umn.edu+OR+site%3Aextension.illinois.edu+OR+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.saveur.com/recipes/koshari/": {
     "ok": false,
     "status": 404,
     "checkedAt": "2026-11-26"
   },
   "https://www.americastestkitchen.com/articles/8018-how-to-roast-any-vegetable": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=ghraybeh+ottolenghi+jerusalem+recipe+epicurious+OR+npr+OR+%22food+and+wine%22": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=epicurious+ghraybeh": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=pastry+blender+warm+hands+melt+butter+cut+in+two+knives+kingarthurbaking+OR+americastestkitchen+OR+bbcgoodfood+OR+extension": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14564,10 +13224,6 @@
     "ok": true,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=how+to+cut+butter+into+flour+pastry+blender+fingertips+warm": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.epicurious.com/recipes/food/views/ghorayebah-373609": {
     "ok": true,
     "checkedAt": "2026-11-26"
@@ -14577,15 +13233,7 @@
     "status": 404,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=bakefromscratch+test+kitchen+technique+cutting+in+butter": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.almanac.com/plant/kale": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+blog+cut+butter+into+flour+pastry+blender+fingers+warm+hands": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14601,14 +13249,6 @@
   "https://bakefromscratch.com/how-tos/test-kitchen-technique-cutting-in-butter/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=toasted+flour+baking+king+arthur+OR+%22serious+eats%22+OR+%22bon+appetit%22+OR+%22america%27s+test+kitchen%22": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=toasted+flour+gluten+water+absorption+study": {
-    "ok": true,
     "checkedAt": "2026-11-26"
   },
   "https://www.bakefromscratch.com/test-kitchen-technique-cutting-in-butter/": {
@@ -14630,14 +13270,6 @@
     "checkedAt": "2026-11-26"
   },
   "https://www.kingarthurbaking.com/recipes/toasted-flour-shortbread-recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=radish+glucosinolate+myrosinase+isothiocyanate+pungency+chewing+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=mandelbrot+mandel+bread+recipe+king+arthur+OR+%22jewish+food+society%22+OR+%22america%27s+test+kitchen%22+OR+nosher": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -14683,14 +13315,6 @@
   "https://toriavey.com/tzimmes/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=smithsonian+magazine+mocha+named+after+birthplace+of+coffee+trade": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=mocha+recipe+bbc+good+food+OR+%22serious+eats%22+OR+%22bon+appetit%22": {
-    "ok": true,
     "checkedAt": "2026-11-26"
   },
   "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/": {
@@ -14751,14 +13375,6 @@
     "ok": true,
     "checkedAt": "2026-11-26"
   },
-  "https://search.brave.com/search?q=%D7%92%D7%A8%D7%99%D7%91%D7%94+%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA+%D7%A2%D7%99%D7%93": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=%D7%A2%D7%95%D7%92%D7%99%D7%95%D7%AA+%D7%A8%D7%99%D7%99%D7%91%D7%94+%D7%95%D7%95%D7%90%D7%9C%D7%94+%D7%90%D7%95%D7%9B%D7%9C": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
   "https://www.ynet.co.il/articles/0,7340,L-3916126,00.html": {
     "ok": true,
     "checkedAt": "2026-11-26"
@@ -14768,14 +13384,6 @@
     "checkedAt": "2026-11-26"
   },
   "https://extension.umn.edu/vegetables/growing-radishes": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=quince+turns+red+pink+when+cooked+anthocyanin+pectin+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-11-26"
-  },
-  "https://search.brave.com/search?q=quince+Cydonia+oblonga+pectin+astringent+cooked+jelly+extension+edu": {
     "ok": true,
     "checkedAt": "2026-11-26"
   },
@@ -15024,7 +13632,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/cinnamon-rolls-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Fatteh": {
     "ok": true,
@@ -15046,19 +13654,7 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=fatteh+recipe+serious+eats+kassis": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://www.splendidtable.org/story/2017/10/06/the-evolution-of-red-velvet-cake-an-iconic-american-dessert": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=gondi+recipe+persian+jewish+chicken+chickpea+flour": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=menemen+recipe+turkish+eggs": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15075,35 +13671,7 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=king+arthur+baking+what+is+semolina+flour+how+do+I+bake+with+it": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://en.wikipedia.org/wiki/Arugula": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=purdue+newcrop+sesame+alternative+field+crops+manual+shattering": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Aseriouseats.com+hummus+fatteh": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Aseriouseats.com+menemen": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Ajewishfoodsociety.org+gondi": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Amyjewishlearning.com+gondi": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Aseriouseats.com+1001+faces+of+fatteh": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15120,17 +13688,9 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=king+arthur+baking+rye+flour+amylase+sourdough+acid+starch": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://he.wikipedia.org/wiki/בן-חרדל": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=serious+eats+kosher+salt+diamond+crystal+morton+volume+weight": {
-    "ok": true,
     "checkedAt": "2026-11-27"
   },
   "https://www.bbcgoodfood.com/recipes/easy-moussaka": {
@@ -15155,35 +13715,11 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=serious+eats+searing+does+not+seal+in+juices+food+lab": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+scones+cold+butter+tips": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://www.kingarthurbaking.com/blog/2016/03/23/make-jewish-rye-bread-part-2": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=fatteh+hummus+recipe+chickpeas+yogurt+pita+site%3A177milkstreet.com+OR+site%3Abbcgoodfood.com+OR+site%3Abonappetit.com+OR+site%3Atheguardian.com+OR+site%3Aottolenghi.co.uk": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://www.kingarthurbaking.com/blog/2026/10/15/flour-enzymes": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=bbc+fatteh+layered+dish+of+bread+and+yoghurt": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=fsis+safe+minimum+internal+temperature+chart": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Amyjewishlearning.com+gondi+persian+jewish+soup+you+need+right+now": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15200,18 +13736,6 @@
     "checkedAt": "2026-11-27"
   },
   "https://www.kingarthurbaking.com/learn/guides/scone": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=searing+meat+seal+in+juices+myth+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=searing+seal+in+juices+myth+extension+edu+maillard": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=searing+myth+seal+juices+bbc+science+focus+OR+smithsonian+OR+npr": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15345,39 +13869,7 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://www.bing.com/search?q=mohn+poppy+seed+filling+ashkenazi+jewish+purim+history": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://www.bing.com/search?q=americastestkitchen.com+hungarian+goulash+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=poppy+seed+mohn+jewish+baking+history+article": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=sfenj+moroccan+doughnut+history+sponge+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=americas+test+kitchen+hungarian+goulash": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=sfenj+hanukkah+jewish+food+society+OR+nosher+OR+tablet": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10453120/": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=americastestkitchen.com+recipes+hungarian+beef+stew": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=americastestkitchen.com+recipes+moussaka": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15402,18 +13894,6 @@
     "checkedAt": "2026-11-27"
   },
   "https://he.wikipedia.org/w/index.php?title=%D7%AA%D7%91%D7%A0%D7%99%D7%AA:%D7%94%D7%90%D7%A8%D7%A5&action=raw": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+perfect+scrambled+eggs": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+pan+sauce": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=site%3Abonappetit.com+scrambled+eggs+low+and+slow": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15449,23 +13929,7 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=menemen+recipe+site%3Abbcgoodfood.com+OR+site%3A177milkstreet.com+OR+site%3Abonappetit.com+OR+site%3Atheguardian.com+OR+site%3Acooking.nytimes.com+OR+site%3Afood52.com": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=sfenj+saveur+OR+atlasobscura+OR+npr+OR+bbc+OR+taste+atlas": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=sfenj+moroccan+doughnut+flour+water+yeast+no+eggs+street+vendors": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://en.wikipedia.org/wiki/SodaStream": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=menemen+site%3Abbc.co.uk%2Ffood": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15485,10 +13949,6 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=taste+of+carbonation+carbonic+anhydrase+sour+cells+Chandrashekar+2009": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3654389/": {
     "ok": true,
     "checkedAt": "2026-11-27"
@@ -15501,22 +13961,6 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=%D7%A1%D7%A4%D7%99%D7%A0%D7%92%27+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+ynet": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=why+overcooked+cabbage+smells+hydrogen+sulfide+dimethyl+trisulfide+cooking+time+sulfur+compounds": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=%D7%A1%D7%A4%D7%99%D7%A0%D7%92%27+%D7%94%D7%90%D7%A8%D7%A5+%D7%97%D7%A0%D7%95%D7%9B%D7%94": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=jewishfoodsociety+sfenj": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://www.jewishfoodsociety.org/recipes/sfenj-moroccan-yeasted-doughnut": {
     "ok": true,
     "checkedAt": "2026-11-27"
@@ -15526,14 +13970,6 @@
     "checkedAt": "2026-11-27"
   },
   "https://www.jewishfoodsociety.org/recipes/moroccan-sfenj": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+blog+pie+crust+cold+butter+steam+flaky+gluten+tough": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=extension+cooking+cabbage+odor+overcooking+sulfur+compounds+short+cooking+time+uncovered": {
     "ok": true,
     "checkedAt": "2026-11-27"
   },
@@ -15599,10 +14035,6 @@
     "ok": true,
     "checkedAt": "2026-11-27"
   },
-  "https://search.brave.com/search?q=menemen+turkish+eggs+onion+debate+cretan+1923": {
-    "ok": true,
-    "checkedAt": "2026-11-27"
-  },
   "https://en.wikipedia.org/w/index.php?title=Caff%C3%A8_Americano&action=raw": {
     "ok": true,
     "checkedAt": "2026-11-27"
@@ -15648,10 +14080,6 @@
   "https://perfectdailygrind.com/2021/05/americano-vs-filter-coffee/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-27"
-  },
-  "https://search.brave.com/search?q=pie+crust+science+fat+coats+flour+gluten+steam+flaky+extension+edu": {
-    "ok": true,
     "checkedAt": "2026-11-27"
   },
   "https://www.myjewishlearning.com/the-nosher/lahoh-yemenite-flatbread/": {
@@ -15911,10 +14339,6 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://www.bing.com/search?q=chia+seed+mucilage+gel+water+absorption+site%3Ancbi.nlm.nih.gov%2Fpmc": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://www.bonappetit.com/story/how-to-braise": {
     "ok": false,
     "status": 404,
@@ -15949,14 +14373,6 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://lite.duckduckgo.com/lite/?q=chia+seed+mucilage+egg+replacer+pmc": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=chia+seed+mucilage+egg+replacer+pmc+ncbi": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6994964/": {
     "ok": true,
     "checkedAt": "2026-11-28"
@@ -15974,10 +14390,6 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=chia+egg+substitute+baking+kingarthurbaking+OR+bbcgoodfood+OR+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://www.theguardian.com/lifeandstyle/wordofmouth/2013/jul/25/how-to-cook-perfect-vichyssoise": {
     "ok": false,
     "status": 404,
@@ -15993,22 +14405,6 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+chia+seeds+egg+replacer": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://www.bing.com/search?q=site%3Abbcgoodfood.com+chia+pudding": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=vichyssoise+recipe+bbc+good+food+OR+guardian+OR+king+arthur+OR+americas+test+kitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+chia+seeds+gel+egg": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://www.americastestkitchen.com/recipes/7124-vichyssoise": {
     "ok": true,
     "checkedAt": "2026-11-28"
@@ -16021,31 +14417,7 @@
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=kasha+varnishkes+recipe+egg+coat+groats": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://www.myjewishlearning.com/the-nosher/the-history-of-kasha-varnishkes/": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=braising+collagen+gelatin+meat+loses+moisture+americastestkitchen+OR+kingarthur+OR+extension": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=cardamom+pods+whole+seeds+grind+fresh+third+most+expensive+spice+bonappetit+OR+guardian+OR+bbcgoodfood": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=egg+wash+yolk+water+milk+darker+shine+kingarthurbaking": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=goulash+gulyas+herdsman+soup+paprika+off+heat+burn+bitter+tastehungary+OR+guardian+OR+bbc": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=כרישה+עונה+חורף+בשוק": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16058,10 +14430,6 @@
     "checkedAt": "2026-11-28"
   },
   "https://www.kingarthurbaking.com/blog/2021/11/12/soy-milk-best-vegan-egg-wash": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=MSU+extension+moist+heat+braising+less+tender+cuts+collagen+breaks+down": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16094,31 +14462,11 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://html.duckduckgo.com/html/?q=%22%D7%A2%D7%9B%D7%A9%D7%99%D7%95+%D7%91%D7%91%D7%A1%D7%98%D7%94%22+%D7%9B%D7%A8%D7%99%D7%A9%D7%94+walla": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=myjewishlearning+nosher+kasha+varnishkes+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=jewish+food+society+kasha+varnishkes": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://jewishfoodsociety.org/recipes/kasha-varnishkes-with-mushrooms": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=kasha+egg+coating+keeps+grains+separate+fluffy+not+mushy": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://archive.nytimes.com/well.blogs.nytimes.com/2015/02/13/not-your-bubbes-kasha/": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=exploratorium+science+of+cooking+braising+makes+a+tough+cut+tender": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16143,10 +14491,6 @@
     "status": 404,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=%22original+brownies+were+blondies%22+Fannie+Farmer+molasses+1896": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://secondshistory.com/brownies-blondies-history/": {
     "ok": false,
     "status": 404,
@@ -16165,19 +14509,7 @@
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=orange+wine+tannin+serve+temperature+food+pairing+guardian+OR+decanter": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://en.wikipedia.org/wiki/Victoria_sponge": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=decanter+orange+wine+guide+serve+temperature": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=victoria+sponge+recipe+bbc+good+food+king+arthur": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16194,19 +14526,7 @@
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=site%3Atheguardian.com+orange+wine+skin+contact": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://www.theguardian.com/food/2020/sep/18/is-orange-wine-the-future-fiona-beckett": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=betalain+stability+heat+pH+beetroot+cooking+prickly+pear+indicaxanthin+review": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=shading+green+tea+theanine+catechins+gyokuro+pmc+ncbi": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16234,10 +14554,6 @@
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=beets+bleed+color+betalain+extension+university+cooking+roast+whole+skin": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://extension.psu.edu/preserving-beets": {
     "ok": true,
     "checkedAt": "2026-11-28"
@@ -16254,23 +14570,11 @@
     "ok": true,
     "checkedAt": "2026-11-28"
   },
-  "https://search.brave.com/search?q=gyokuro+shaded+three+weeks+before+harvest+brewing+temperature+50+60": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
   "https://en.wikipedia.org/wiki/Opuntia_ficus-indica": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
   "https://en.wikipedia.org/wiki/Gyokuro": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=mdpi+shading+tea+theanine+catechin+gyokuro+umami": {
-    "ok": true,
-    "checkedAt": "2026-11-28"
-  },
-  "https://search.brave.com/search?q=why+steam+burns+worse+than+boiling+water+latent+heat+university": {
     "ok": true,
     "checkedAt": "2026-11-28"
   },
@@ -16357,10 +14661,6 @@
     "status": 404,
     "checkedAt": "2026-11-29"
   },
-  "https://search.brave.com/search?q=cacio+e+pepe+recipe+bbcgoodfood+OR+bonappetit+OR+theguardian": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
   "https://www.theguardian.com/food/2021/apr/21/pasta-cacio-e-pepe-recipe-felicity-cloake-masterclass": {
     "ok": true,
     "checkedAt": "2026-11-29"
@@ -16392,18 +14692,6 @@
   "https://he.wikipedia.org/wiki/לצ׳ו": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=risotto+bianco+parmesan+recipe+bbcgoodfood+OR+theguardian+OR+bonappetit": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=ratatouille+recipe+bbcgoodfood+OR+theguardian+OR+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=potato+gnocchi+recipe+bbcgoodfood+OR+kingarthurbaking+OR+theguardian+OR+bonappetit": {
-    "ok": true,
     "checkedAt": "2026-11-29"
   },
   "https://www.sherry.wine/": {
@@ -16546,23 +14834,7 @@
     "status": 404,
     "checkedAt": "2026-11-29"
   },
-  "https://search.brave.com/search?q=dutch+oven+enameled+vs+cast+iron+braising+bread+site%3Aamericastestkitchen.com+OR+site%3Akingarthurbaking.com+OR+site%3Abonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
   "https://en.wikipedia.org/wiki/Macaroni_and_cheese": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://lite.duckduckgo.com/lite/?q=bonappetit+enameled+cast+iron+is+not+nonstick": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://lite.duckduckgo.com/lite/?q=americastestkitchen+best+dutch+ovens+equipment+review": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://www.bing.com/search?q=bonappetit+enameled+cast+iron+is+not+nonstick": {
     "ok": true,
     "checkedAt": "2026-11-29"
   },
@@ -16571,14 +14843,6 @@
     "checkedAt": "2026-11-29"
   },
   "https://www.americastestkitchen.com/recipes/12654-lemon-sorbet": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://www.bing.com/search?q=%22surface+area%22+cooking+science+browning+smaller+pieces+site%3Aamericastestkitchen.com+OR+site%3Aexploratorium.edu+OR+site%3Aextension": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+articles+dutch+oven+enameled+traditional+cast+iron+difference": {
     "ok": true,
     "checkedAt": "2026-11-29"
   },
@@ -16607,14 +14871,6 @@
     "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Surface-area-to-volume_ratio": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=how+to+brew+tea+steeping+time+temperature+black+green+bbcgoodfood+OR+guardian+OR+tea.co.uk": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=Royal+Society+of+Chemistry+how+to+make+a+perfect+cup+of+tea+2003+Stapley": {
     "ok": true,
     "checkedAt": "2026-11-29"
   },
@@ -16659,14 +14915,6 @@
     "ok": true,
     "checkedAt": "2026-11-29"
   },
-  "https://html.duckduckgo.com/html/?q=mantecatura+risotto+technique": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://www.bing.com/search?q=mantecatura+risotto": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
   "https://it.wikipedia.org/wiki/Mantecatura": {
     "ok": false,
     "status": 404,
@@ -16704,15 +14952,7 @@
     "ok": true,
     "checkedAt": "2026-11-29"
   },
-  "https://search.brave.com/search?q=mantecatura+risotto+cold+butter+parmesan+off+the+heat": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
   "https://www.greatitalianchefs.com/recipes/pasta-alla-norma-recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=mantecatura+site%3Atheguardian.com+OR+site%3Agreatitalianchefs.com+OR+site%3Abbc.co.uk": {
     "ok": true,
     "checkedAt": "2026-11-29"
   },
@@ -16741,10 +14981,6 @@
     "checkedAt": "2026-11-29"
   },
   "https://en.wikipedia.org/wiki/Sweet_corn": {
-    "ok": true,
-    "checkedAt": "2026-11-29"
-  },
-  "https://search.brave.com/search?q=extension+cooling+leftovers+shallow+containers+surface+area+cool+quickly": {
     "ok": true,
     "checkedAt": "2026-11-29"
   },
@@ -16829,19 +15065,11 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://html.duckduckgo.com/html/?q=krupnik+jewish+barley+soup+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://en.wikipedia.org/wiki/Baking_stone": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
   "https://he.wikipedia.org/wiki/קרופניק_(מרק)": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://www.bing.com/search?q=krupnik+jewish+barley+soup+recipe": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -16961,18 +15189,6 @@
     "status": 404,
     "checkedAt": "2026-11-30"
   },
-  "https://www.bing.com/search?q=tarte+tatin+history+Tatin+sisters+Lamotte-Beuvron+Curnonsky+Maxim%27s": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://html.duckduckgo.com/html/?q=tarte+tatin+history+Tatin+sisters+Curnonsky": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://www.bing.com/search?q=%22Lamotte-Beuvron%22+Tatin+sisters+upside-down+apple+tart+history": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.greatitalianchefs.com/recipes/pesto-lasagne-recipe": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -16986,10 +15202,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=bialys+recipe+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.kingarthurbaking.com/recipes/classic-bialys-recipe": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -16998,31 +15210,7 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=pizza+steel+vs+pizza+stone+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=%D7%A4%D7%A1%D7%95%D7%9C%D7%99%D7%94+%D7%A2%D7%9D+%D7%91%D7%A9%D7%A8+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=stand+mixer+paddle+whisk+dough+hook+when+to+use+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.kingarthurbaking.com/blog/2026/07/17/pizza-steel-vs-stone": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=aleppojews.co.il+%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA+%D7%9C%D7%91%D7%A0%D7%94+%D7%A2%D7%9D+%D7%91%D7%A9%D7%A8": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=kingarthurbaking.com+blog+stand+mixer+dough+hook+kneading": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+stand+mixer+paddle+whisk+attachment+which+to+use": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17048,10 +15236,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=king+arthur+blog+why+you+should+make+pie+crust+in+a+stand+mixer": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.kingarthurbaking.com/blog/2023/07/19/why-you-should-make-pie-crust-in-a-stand-mixer": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -17071,10 +15255,6 @@
     "checkedAt": "2026-11-30"
   },
   "https://www.calcalist.co.il/articles/0,7340,L-3751428,00.html": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=%22A+Dimpled+Bread%22+Russ+Parsons+bialy+latimes": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17144,14 +15324,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://www.bing.com/search?q=why+brush+sides+of+pan+with+wet+pastry+brush+sugar+crystallization+caramel": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://www.bing.com/search?q=wet%20pastry%20brush%20sugar%20crystals%20side%20of%20pan%20caramel%20corn%20syrup%20crystallization": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.asif.org/": {
     "ok": true,
     "checkedAt": "2026-12-05"
@@ -17183,10 +15355,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA+%D7%9C%D7%91%D7%A0%D7%94+%D7%91%D7%A8%D7%95%D7%98%D7%91+%D7%A2%D7%92%D7%91%D7%A0%D7%99%D7%95%D7%AA+%D7%A2%D7%9D+%D7%91%D7%A9%D7%A8+%D7%A4%D7%A1%D7%95%D7%9C%D7%99%D7%94+ynet": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://www.freshplaza.com/north-america/article/2113450/grapefruit-shipments-out-of-israel-to-start-soon/": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -17199,27 +15367,7 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=fasoulia+white+bean+stew+tomato+beef+recipe+jewish+iraqi": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=%D7%A4%D7%A1%D7%95%D7%9C%D7%99%D7%94+site%3Aynet.co.il": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=fasolia+OR+fasoulia+OR+fasulye+white+beans+recipe+site%3Atheguardian.com": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=kuru+fasulye+recipe+saveur+OR+bonappetit+OR+food52+OR+nytimes": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=lezzet.com.tr+Turkish+Kuru+Fasulye+White+Bean+Stew": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17238,23 +15386,7 @@
     "status": 404,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=tears+of+wine+physics+alcohol+evaporation+surface+tension+Marangoni+university": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=%D7%A4%D7%A1%D7%95%D7%9C%D7%99%D7%94+%D7%A2%D7%99%D7%A8%D7%90%D7%A7%D7%99%D7%AA+%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA+%D7%9C%D7%91%D7%A0%D7%94": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://xnet.ynet.co.il/food/articles/0,14567,L-3107416,00.html": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=kuru+fasulye+recipe+lamb+OR+beef+guardian+OR+bbc+OR+%22cookbook%22": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=%D7%AA%D7%91%D7%A9%D7%99%D7%9C+%D7%A9%D7%A2%D7%95%D7%A2%D7%99%D7%AA+%D7%9C%D7%91%D7%A0%D7%94+%D7%A2%D7%9D+%D7%91%D7%A9%D7%A8+%D7%91%D7%A7%D7%A8+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+mako+OR+haaretz+OR+walla": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17283,14 +15415,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=physicsworld+tears+of+wine+gravity+induced+shock+waves": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=technologyreview+wine+weeping+shock+waves": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://physicsworld.com/a/tears-of-wine-created-by-gravity-induced-shock-waves/": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -17299,19 +15423,7 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=Iraqi+Jewish+dolma+sweet+sour+stuffed+vegetables+recipe": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=dolma+sarma+difference+stuffed+wrapped+Turkish+zeytinyagli+olive+oil+served+cold": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://en.wikipedia.org/wiki/Pea_soup": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=vegetarian+split+pea+soup+recipe+bbcgoodfood+OR+bonappetit+OR+americastestkitchen+OR+theguardian": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17328,10 +15440,6 @@
     "ok": true,
     "checkedAt": "2026-11-30"
   },
-  "https://search.brave.com/search?q=split+peas+do+not+need+soaking+extension+edu+OR+usapulses": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
   "https://extension.missouri.edu/publications/n690": {
     "ok": true,
     "checkedAt": "2026-11-30"
@@ -17342,10 +15450,6 @@
     "checkedAt": "2026-11-30"
   },
   "https://ich.unesco.org/en/RL/dolma-making-and-sharing-tradition-a-marker-of-cultural-identity-01188": {
-    "ok": true,
-    "checkedAt": "2026-11-30"
-  },
-  "https://search.brave.com/search?q=chinois+vs+china+cap+strainer+fine+mesh": {
     "ok": true,
     "checkedAt": "2026-11-30"
   },
@@ -17443,14 +15547,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://www.bing.com/search?q=americastestkitchen+double+fried+french+fries+why+fry+twice": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=why+fry+french+fries+twice+science": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://en.wikipedia.org/wiki/Lift_(food)": {
     "ok": false,
     "status": 404,
@@ -17525,10 +15621,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=cafe+de+olla+recipe+piloncillo+cinnamon+clay+pot": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://patijinich.com/comfort-me-with-cafe-de-olla-or-coffee-from-the-pot/": {
     "ok": false,
     "status": 404,
@@ -17563,10 +15655,6 @@
     "checkedAt": "2026-12-01"
   },
   "https://cooking.nytimes.com/recipes/1023126-cafe-de-olla": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=gob.mx+caf%C3%A9+de+olla+historia+revoluci%C3%B3n+adelitas": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17611,14 +15699,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=korean+fried+chicken+fried+twice+americastestkitchen+OR+smithsonianmag": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=salt+suppresses+bitterness+grapefruit+coffee+science+sweet+salty+taste+interaction": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://www.npr.org/sections/thesalt/2016/11/14/491376510/grapefruit-and-salt-the-science-behind-this-unlikely-power-couple": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17628,10 +15708,6 @@
     "checkedAt": "2026-12-01"
   },
   "https://www.smithsonianmag.com/travel/how-korean-fried-chicken-aka-candy-chicken-became-transnational-comfort-food-180965276/": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=americastestkitchen.com+korean+fried+chicken+wings+recipe": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17687,10 +15763,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=al+dente+pasta+starch+gelatinization+core+science+seriouseats+OR+americastestkitchen+OR+university": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://publishing.aip.org/publications/latest-content/physics-models-better-define-what-makes-pasta-al-dente/": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17716,10 +15788,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=immersion+blender+mayonnaise+jar+seconds+americastestkitchen+OR+bonappetit+OR+bbcgoodfood": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://en.wikipedia.org/wiki/Spelt": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17742,22 +15810,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://html.duckduckgo.com/html/?q=americastestkitchen+best+immersion+blenders": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://lite.duckduckgo.com/lite/?q=americastestkitchen+best+immersion+blenders": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=seriouseats+pasta+al+dente+finish+cooking+in+sauce+starch": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+how+to+tell+pasta+al+dente": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://www.kingarthurbaking.com/blog/2017/04/27/fresh-milled-spelt-sourdough": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17774,18 +15826,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://www.bing.com/search?format=rss&q=immersion+blender+mayonnaise+jar+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://www.bing.com/search?format=rss&q=site%3Aamericastestkitchen.com+immersion+blender+mayonnaise": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://www.bing.com/search?format=rss&q=site%3Abonappetit.com+immersion+blender+aioli": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://www.latimes.com/food/la-xpm-2012-oct-31-la-dd-test-kitchen-tips-defining-al-dente-20121031-story.html": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17794,15 +15834,7 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://www.bing.com/search?format=rss&q=stick%20blender%20mayonnaise%20americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://www.merriam-webster.com/wordplay/where-do-we-get-cappuccino-from": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+homemade+mayonnaise+immersion+blender": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17822,10 +15854,6 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=cpsc+recall+cuisinart+immersion+hand+blender+laceration": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://www.americastestkitchen.com/articles/3673-how-to-use-a-moka-pot-to-make-superb-coffee": {
     "ok": true,
     "checkedAt": "2026-12-01"
@@ -17833,10 +15861,6 @@
   "https://www.cpsc.gov/Recalls/2023/Conair-Recalls-Cuisinart-Smart-Stick-Hand-Blenders-Due-to-Laceration-Hazard": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=immersion+blender+safety+unplug+before+touching+blade+hot+soup+tips": {
-    "ok": true,
     "checkedAt": "2026-12-01"
   },
   "https://www.americastestkitchen.com/articles/5548-i-just-got-an-immersion-blender-now-what": {
@@ -17866,10 +15890,6 @@
     "checkedAt": "2026-12-01"
   },
   "https://en.wikipedia.org/wiki/Mushroom_soup": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=BBC+News+2007+Happy+Birthday+Cake+Sachertorte+175": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17917,15 +15937,7 @@
     "ok": true,
     "checkedAt": "2026-12-01"
   },
-  "https://search.brave.com/search?q=%D7%A2%D7%95%D7%92%D7%AA+%D7%A4%D7%99%D7%A8%D7%95%D7%A8%D7%99%D7%9D+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
   "https://food.walla.co.il/recipe/641376": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=kingarthurbaking+streusel+melted+butter+vs+cold+butter+big+crumbs": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17940,10 +15952,6 @@
     "checkedAt": "2026-12-01"
   },
   "https://www.kingarthurbaking.com/recipes/classic-crumb-cake-recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=%D7%9B%D7%A8%D7%95%D7%91%D7%99%D7%AA+%D7%9E%D7%98%D7%95%D7%92%D7%A0%D7%AA+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+%D7%95%D7%95%D7%90%D7%9C%D7%94+OR+ynet+OR+mako": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -17964,10 +15972,6 @@
     "checkedAt": "2026-12-01"
   },
   "https://food.walla.co.il/recipe/642370": {
-    "ok": true,
-    "checkedAt": "2026-12-01"
-  },
-  "https://search.brave.com/search?q=israeli+fried+cauliflower+recipe+myjewishlearning+OR+jewishfoodsociety+OR+bonappetit+OR+americastestkitchen": {
     "ok": true,
     "checkedAt": "2026-12-01"
   },
@@ -18042,10 +16046,6 @@
     "ok": true,
     "checkedAt": "2026-12-02"
   },
-  "https://lite.duckduckgo.com/lite/?q=%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+%D7%A7%D7%A8%D7%9E%D7%91%D7%95+%D7%91%D7%99%D7%AA%D7%99": {
-    "ok": true,
-    "checkedAt": "2026-12-02"
-  },
   "https://www.kingarthurbaking.com/blog/2018/04/23/introducing-tangzhong": {
     "ok": false,
     "status": 404,
@@ -18055,15 +16055,7 @@
     "ok": true,
     "checkedAt": "2026-12-02"
   },
-  "https://www.bing.com/search?q=%D7%9E%D7%AA%D7%9B%D7%95%D7%9F+%D7%A7%D7%A8%D7%9E%D7%91%D7%95+%D7%91%D7%99%D7%AA%D7%99+%D7%95%D7%95%D7%90%D7%9C%D7%94": {
-    "ok": true,
-    "checkedAt": "2026-12-02"
-  },
   "https://en.wikipedia.org/wiki/Chicken_egg": {
-    "ok": true,
-    "checkedAt": "2026-12-02"
-  },
-  "https://www.bing.com/search?q=homemade+krembo+recipe": {
     "ok": true,
     "checkedAt": "2026-12-02"
   },
@@ -18078,7 +16070,7 @@
   "https://www.kingarthurbaking.com/recipes/baklava-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-08"
   },
   "https://www.loveandlemons.com/polenta/": {
     "ok": true,
@@ -18437,10 +16429,6 @@
     "ok": true,
     "checkedAt": "2026-12-03"
   },
-  "https://search.brave.com/search?q=parchment+paper+vs+wax+paper+vs+foil+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
   "https://www.kingarthurbaking.com/recipes/golden-vanilla-pound-cake-recipe": {
     "ok": true,
     "checkedAt": "2026-12-03"
@@ -18457,14 +16445,6 @@
   "https://www.americastestkitchen.com/equipment_reviews/the-best-parchment-paper": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+best+parchment+paper+equipment+review+temperature": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=ouzo+anethole+crystals+freezer+water+ice+louche": {
-    "ok": true,
     "checkedAt": "2026-12-03"
   },
   "https://www.americastestkitchen.com/cooksillustrated/how_tos/5858-can-you-heat-parchment-paper-higher-than-manufacturers-recommend": {
@@ -18498,14 +16478,6 @@
     "checkedAt": "2026-12-03"
   },
   "https://www.americastestkitchen.com/recipes/9010-classic-pound-cake": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=chemistry+world+ouzo+effect+anethole": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=how+to+peel+tomatoes+score+blanch+ice+bath+extension+OR+americastestkitchen": {
     "ok": true,
     "checkedAt": "2026-12-03"
   },
@@ -18552,14 +16524,6 @@
   "https://www.kingarthurbaking.com/recipes/brown-butter-pound-cake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=peeling+tomatoes+boiling+water+30+to+60+seconds+cold+water+slip+off+skins+nchfp": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+how+to+peel+tomatoes": {
-    "ok": true,
     "checkedAt": "2026-12-03"
   },
   "https://www.kingarthurbaking.com/recipes/almond-biscotti-recipe": {
@@ -18714,10 +16678,6 @@
     "ok": true,
     "checkedAt": "2026-12-03"
   },
-  "https://search.brave.com/search?q=americastestkitchen+spice+grinder+blade+burr+whole+spices+ground": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
   "https://www.americastestkitchen.com/articles/7714-how-to-toast-and-grind-spices-chiles": {
     "ok": true,
     "checkedAt": "2026-12-03"
@@ -18735,10 +16695,6 @@
     "checkedAt": "2026-12-03"
   },
   "https://whc.unesco.org/en/list/1571/": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=charmat+tank+method+prosecco+fresh+fruity+aromas+decanter+OR+winefolly": {
     "ok": true,
     "checkedAt": "2026-12-03"
   },
@@ -18776,10 +16732,6 @@
     "ok": true,
     "checkedAt": "2026-12-03"
   },
-  "https://search.brave.com/search?q=ETH+Zurich+beer+foam+stability+study+tripel+Marangoni": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
   "https://ethz.ch/en/news-and-events/eth-news/news/2025/08/why-the-foam-on-belgian-beers-lasts-so-long.html": {
     "ok": true,
     "checkedAt": "2026-12-03"
@@ -18789,14 +16741,6 @@
     "checkedAt": "2026-12-03"
   },
   "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%95%D7%98%D7%99": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=parmigiana+di+melanzane+recipe+lacucinaitaliana+OR+greatitalianchefs+OR+theguardian": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://search.brave.com/search?q=does+alcohol+cook+off+azeotrope+evaporate+with+water+america%27s+test+kitchen+OR+seriouseats+OR+%22food+science%22": {
     "ok": true,
     "checkedAt": "2026-12-03"
   },
@@ -18822,10 +16766,6 @@
     "status": 404,
     "checkedAt": "2026-12-03"
   },
-  "https://search.brave.com/search?q=does+salt+kill+yeast+touching+myth+king+arthur+OR+seriouseats+OR+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
   "https://www.kingarthurbaking.com/blog/2023/07/05/does-salt-kill-yeast": {
     "ok": true,
     "checkedAt": "2026-12-03"
@@ -18841,10 +16781,6 @@
   "https://www.kingarthurbaking.com/blog/2020/07/29/why-is-salt-important-in-yeast-bread": {
     "ok": true,
     "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+coleslaw+salt+cabbage+watery+mayonnaise": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
   },
   "https://hodmedods.co.uk/blogs/recipes/traditional-british-mushy-peas": {
     "ok": true,
@@ -18883,14 +16819,6 @@
   "https://www.epicurious.com/recipes/food/views/classic-coleslaw": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-03"
-  },
-  "https://www.bing.com/search?q=site%3Aamericastestkitchen.com+coleslaw+salting+cabbage": {
-    "ok": true,
-    "checkedAt": "2026-12-03"
-  },
-  "https://www.bing.com/search?q=%D7%9B%D7%A8%D7%95%D7%91+%D7%A2%D7%95%D7%A0%D7%94+%D7%97%D7%95%D7%A8%D7%A3+%D7%99%D7%A8%D7%A7%D7%95%D7%AA+%D7%A2%D7%95%D7%A0%D7%AA%D7%99%D7%99%D7%9D": {
-    "ok": true,
     "checkedAt": "2026-12-03"
   },
   "https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/": {
@@ -19052,10 +16980,6 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=why+did+my+cake+sink+in+the+middle+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.bbcgoodfood.com/recipes/easy-oven-frittata": {
     "ok": true,
     "checkedAt": "2026-12-04"
@@ -19100,19 +17024,7 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=pad+thai+tamarind+fish+sauce+palm+sugar+seriouseats+OR+bonappetit+OR+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.kingarthurbaking.com/blog/2026/01/12/things-bakers-know-drop-your-cake-like-its-hot": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=bbcgoodfood+common+cake+problems+solved+sunk+middle": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=pad+thai+tamarind+garnishes+lime+peanuts+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Asaveur.com+OR+site%3Abbcgoodfood.com": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19163,31 +17075,11 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://html.duckduckgo.com/html/?q=einsp%C3%A4nner+wien.info": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://ricette.giallozafferano.it/Madeleine.html": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://www.bing.com/search?q=einsp%C3%A4nner+site%3Awien.info": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=einspanner+coffee+vienna+whipped+cream+glass": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=Salvia+fruticosa+Greek+sage+glandular+trichomes+essential+oil+review": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.tasteofhome.com/recipes/einspanner-coffee/": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=wien.info+einspanner+fiaker+coffee+specialities": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19219,15 +17111,7 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://www.bing.com/search?q=decanter+what+is+london+dry+gin+ask+decanter": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.olivemagazine.com/recipes/vegan/andalucian-gazpacho/": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=difford%27s+guide+gin+botanicals": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19239,10 +17123,6 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=green+vegetables+turn+olive+drab+acid+lemon+juice+chlorophyll+cooking+extension+edu": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://extension.illinois.edu/sites/default/files/the_whys_and_hows_of_cooking_vegetables.pdf": {
     "ok": true,
     "checkedAt": "2026-12-04"
@@ -19251,23 +17131,7 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+acid+lemon+juice+green+vegetables+drab+olive": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=site%3Abonappetit.com+acid+brighten+dish+balance+richness+lemon+vinegar+taste": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.americastestkitchen.com/articles/1212-all-about-acid-cooking-s-most-versatile-ingredient": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=orange+cake+recipe+site%3Akingarthurbaking.com+OR+site%3Abbcgoodfood.com+OR+site%3Arecipetineats.com+OR+site%3Abonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=claudia+roden+whole+orange+almond+cake+sephardi+boiled+oranges": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19285,14 +17149,6 @@
     "checkedAt": "2026-12-04"
   },
   "https://en.wikipedia.org/wiki/Sticky_toffee_pudding": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=BBC+contentious+origins+of+England%27s+famous+pudding+sticky+toffee+MacEacheran": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=sticky+toffee+pudding+recipe+bbcgoodfood": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19340,10 +17196,6 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=%D7%A2%D7%95%D7%A0%D7%AA+%D7%94%D7%93%D7%9C%D7%A2%D7%AA+%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C+%D7%A7%D7%98%D7%99%D7%A3+%D7%93%D7%9C%D7%A2%D7%AA+%D7%A2%D7%A8%D7%9E%D7%95%D7%A0%D7%99%D7%9D": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://he.wikipedia.org/wiki/%D7%93%D7%9C%D7%A2%D7%AA_%D7%A2%D7%A8%D7%9E%D7%95%D7%A0%D7%99%D7%9D": {
     "ok": true,
     "checkedAt": "2026-12-04"
@@ -19364,13 +17216,9 @@
   },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0787": {
     "ok": true,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-08"
   },
   "https://en.wikipedia.org/wiki/Mandoline": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=how+to+use+a+mandoline+safely+hand+guard+cut+resistant+glove": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19393,14 +17241,6 @@
     "status": 404,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=americastestkitchen+oil+in+pasta+water+myth+sticking": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=oil+floats+pasta+water+does+not+prevent+sticking+science+university+OR+guardian+OR+washingtonpost": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://en.wikipedia.org/wiki/Sea_salt": {
     "ok": true,
     "checkedAt": "2026-12-04"
@@ -19410,10 +17250,6 @@
     "checkedAt": "2026-12-04"
   },
   "https://en.wikipedia.org/wiki/Hopper_crystal": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=bon+appetit+history+of+maldon+salt+stuff+you+already+put+on+everything": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19429,18 +17265,6 @@
   "https://www.bonappetit.com/story/maldon-salt": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=lacucinaitaliana+spaghetti+alla+puttanesca+origin+name+ischia+petti": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=gamberorossointernational+history+of+spaghetti+alla+puttanesca+naples": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://html.duckduckgo.com/html/?q=gamberorossointernational+history+spaghetti+alla+puttanesca+where+to+eat+naples": {
-    "ok": true,
     "checkedAt": "2026-12-04"
   },
   "https://www.gamberorossointernational.com/news/the-history-of-spaghetti-alla-puttanesca-and-where-to-eat-it-in-naples/": {
@@ -19459,14 +17283,6 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=%D7%A7%D7%98%D7%99%D7%A3+%D7%A4%D7%A7%D7%90%D7%9F+%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C+%D7%A2%D7%95%D7%A0%D7%94": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=%D7%A4%D7%A7%D7%90%D7%9F+%D7%92%D7%93%D7%99%D7%A9%D7%94+%D7%A7%D7%99%D7%91%D7%95%D7%A5+%D7%A7%D7%98%D7%99%D7%A3+%D7%A0%D7%95%D7%91%D7%9E%D7%91%D7%A8+ynet+OR+haaretz+OR+gov.il+OR+volcani": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://www.ynet.co.il/food/article/r1wrli5dgl": {
     "ok": true,
     "checkedAt": "2026-12-04"
@@ -19475,15 +17291,7 @@
     "ok": true,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=pecan+storage+freezer+rancid+oil+extension+university": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://pubs.nmsu.edu/_h/H620/index.html": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=ras+el+hanout+head+of+the+shop+spice+blend+history+rosebuds": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19498,10 +17306,6 @@
   "https://en.wikipedia.org/wiki/Pastry_scraper": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=ras+el+hanout+americastestkitchen+OR+theguardian+OR+bbcgoodfood+OR+nytimes+OR+saveur": {
-    "ok": true,
     "checkedAt": "2026-12-04"
   },
   "https://www.kingarthurbaking.com/shop/items/bench-knife": {
@@ -19519,26 +17323,6 @@
     "checkedAt": "2026-12-04"
   },
   "https://www.kingarthurbaking.com/search?query=bench%20knife": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=bench+scraper+uses+kitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=bench+knife+king+arthur+baking+blog": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=bench+scraper+serious+eats": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=%22bench+scraper%22+dough": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://www.bing.com/search?q=%22bench+knife%22+kingarthurbaking": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19560,15 +17344,7 @@
     "status": 404,
     "checkedAt": "2026-12-04"
   },
-  "https://search.brave.com/search?q=chile+pepper+heat+placenta+not+seeds+capsaicin+glands+extension+nmsu+edu": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
   "https://pubs.nmsu.edu/_h/H240/index.html": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=bench+knife+dough+scraper+king+arthur+baking+blog": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19581,10 +17357,6 @@
     "checkedAt": "2026-12-04"
   },
   "https://www.kingarthurbaking.com/blog/2017/06/19/kneading-wet-dough-by-hand": {
-    "ok": true,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=einspanner+wien.info+viennese+coffee": {
     "ok": true,
     "checkedAt": "2026-12-04"
   },
@@ -19606,10 +17378,6 @@
   "https://www.wien.info/en/dine-drink/coffeehouses/facts-viennese-coffee-house": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-04"
-  },
-  "https://search.brave.com/search?q=site%3Awien.info+einsp%C3%A4nner+mokka+glass+whipped+cream": {
-    "ok": true,
     "checkedAt": "2026-12-04"
   },
   "https://www.wien.info/en/dine-drink/viennese-cuisine/quirks-viennese-cuisine": {
@@ -19685,7 +17453,7 @@
   "https://www.bbcgoodfood.com/recipes/lemon-tart": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-08"
   },
   "https://www.saveur.com/article/Recipes/Dukkah/": {
     "ok": true,
@@ -19704,7 +17472,7 @@
   "https://www.bbcgoodfood.com/recipes/classic-lemon-tart": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-08"
   },
   "https://www.bbcgoodfood.com/recipes/tarte-au-citron": {
     "ok": false,
@@ -19748,25 +17516,9 @@
     "status": 404,
     "checkedAt": "2026-12-05"
   },
-  "https://html.duckduckgo.com/html/?q=tarte+au+citron+recipe+guardian+OR+bbcgoodfood+OR+olivemagazine": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://en.wikipedia.org/wiki/Marak_Teimani": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
-  },
-  "https://www.bing.com/search?q=tarte+au+citron+recipe+site%3Aolivemagazine.com": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=lemon+tart+recipe+site%3Aolivemagazine.com+OR+site%3Atheguardian.com+OR+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=lemon+tart+recipe+olivemagazine": {
-    "ok": true,
     "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Yemenite_Jewish_cuisine": {
@@ -19799,10 +17551,6 @@
   "https://www.bonappetit.com/recipe/yemenite-chicken-soup": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=ajo+blanco+recipe+almonds+bread+garlic+olivemagazine+OR+bbcgoodfood+OR+guardian": {
-    "ok": true,
     "checkedAt": "2026-12-05"
   },
   "https://www.epicurious.com/ingredients/radicchio-chicory-endive-guide-article": {
@@ -19850,14 +17598,6 @@
     "ok": true,
     "checkedAt": "2026-12-05"
   },
-  "https://html.duckduckgo.com/html/?q=ijjeh+recipe+parsley+omelette": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://www.bing.com/search?q=ijjeh+recipe+parsley": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://en.wikipedia.org/wiki/Cranberry": {
     "ok": true,
     "checkedAt": "2026-12-05"
@@ -19875,10 +17615,6 @@
   "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%A7_%D7%AA%D7%99%D7%9E%D7%A0%D7%99": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=pierogi+ruskie+recipe+potato+cheese+olivemagazine+OR+bbcgoodfood+OR+guardian+OR+nytimes": {
-    "ok": true,
     "checkedAt": "2026-12-05"
   },
   "https://www.bbcgoodfood.com/recipes/pierogi": {
@@ -20000,10 +17736,6 @@
     "status": 404,
     "checkedAt": "2026-12-05"
   },
-  "https://html.duckduckgo.com/html/?q=kubbeh+hamusta+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.jessicagavin.com/sauteing/": {
     "ok": true,
     "checkedAt": "2026-12-05"
@@ -20015,10 +17747,6 @@
   "https://ottolenghi.co.uk/recipes/kubbeh-hamusta": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=pierogi+ruskie+recipe+theguardian.com": {
-    "ok": true,
     "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/wiki/Vanillekipferl": {
@@ -20113,10 +17841,6 @@
     "status": 404,
     "checkedAt": "2026-12-05"
   },
-  "https://search.brave.com/search?q=kubbeh+hamusta+recipe+semolina+chard": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.ciafoodies.com/?p=153521": {
     "ok": true,
     "checkedAt": "2026-12-05"
@@ -20134,14 +17858,6 @@
     "checkedAt": "2026-12-05"
   },
   "https://www.pastemagazine.com/food/10-strange-and-wonderful-korean-teas": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://html.duckduckgo.com/html/?q=saluf+yemenite+bread+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=foodish+anumuseum+kubbeh+hamusta": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20173,23 +17889,11 @@
     "ok": true,
     "checkedAt": "2026-12-05"
   },
-  "https://search.brave.com/search?q=pastel+de+nata+recipe+guardian+OR+bbcgoodfood+OR+kingarthurbaking+OR+leitesculinaria": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.theguardian.com/food/2023/mar/11/how-to-make-the-perfect-pastel-de-nata-recipe-felicity-cloake": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
   "https://jewishfoodsociety.org/recipes/yemenite-soup-with-chicken-and-hawaij": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+how+to+freeze+bread+slice+before+freezing+thaw": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=freezing+bread+staling+refrigerator+retrogradation+extension+university": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20206,10 +17910,6 @@
     "checkedAt": "2026-12-05"
   },
   "https://nchfp.uga.edu/how/can/selecting-preparing-canning/troubleshooting-pickled-vegetables/": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=why+do+cranberries+float+four+air+pockets+bounce+university+extension": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20345,15 +18045,7 @@
     "ok": true,
     "checkedAt": "2026-12-05"
   },
-  "https://search.brave.com/search?q=banneton+proofing+basket+king+arthur+baking": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.kingarthurbaking.com/blog/2023/01/25/bannetons-brotforms-proofing-baskets": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=how+to+julienne+carrots+americastestkitchen+OR+seriouseats+OR+bonappetit+OR+finecooking": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20365,35 +18057,11 @@
     "ok": true,
     "checkedAt": "2026-12-05"
   },
-  "https://search.brave.com/search?q=%D7%A2%D7%92%27%D7%94+%D7%A4%D7%98%D7%A8%D7%95%D7%96%D7%99%D7%9C%D7%99%D7%94+%D7%9E%D7%AA%D7%9B%D7%95%D7%9F": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=ijeh+syrian+jewish+herb+fritters+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.jewishfoodsociety.org/recipes/ejjeh-syrian-vegetable-fritters": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
-  "https://search.brave.com/search?q=myjewishlearning+syrian+frittata+you+will+make+again+and+again": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
   "https://www.jta.org/2020/05/27/food/the-syrian-frittata-you-will-make-again-and-again": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=vanillekipferl+recipe+kingarthurbaking+OR+theguardian+OR+bbcgoodfood+OR+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=vanillekipferl+king+arthur+baking": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=vanillekipferl+guardian+recipe": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20402,10 +18070,6 @@
     "checkedAt": "2026-12-05"
   },
   "https://en.wikipedia.org/w/index.php?title=Kifli&action=raw": {
-    "ok": true,
-    "checkedAt": "2026-12-05"
-  },
-  "https://search.brave.com/search?q=traditionelle+lebensmittel+kipferl+bml.gv.at": {
     "ok": true,
     "checkedAt": "2026-12-05"
   },
@@ -20606,10 +18270,6 @@
     "ok": true,
     "checkedAt": "2026-12-06"
   },
-  "https://search.brave.com/search?q=why+whip+egg+whites+in+copper+bowl+conalbumin+science": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://www.americastestkitchen.com/articles/the-starchy-secrets-to-cooking-potatoes": {
     "ok": false,
     "status": 404,
@@ -20668,14 +18328,6 @@
     "ok": true,
     "checkedAt": "2026-12-06"
   },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+copper+bowl+egg+whites": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+copper+bowl+egg+whites+cream+of+tartar": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561096": {
     "ok": true,
     "checkedAt": "2026-12-06"
@@ -20692,31 +18344,11 @@
     "ok": true,
     "checkedAt": "2026-12-06"
   },
-  "https://search.brave.com/search?q=americastestkitchen+best+mixing+bowls": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=harold+mcgee+copper+bowl+egg+whites+1984+nature+silver+bowl+conalbumin+yellow": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://avocado.ucr.edu/short-history-hass-avocado": {
     "ok": true,
     "checkedAt": "2026-12-06"
   },
-  "https://search.brave.com/search?q=haroldmcgee.substack.com+eggs+again+old+and+new+whipping+whites": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://haroldmcgee.substack.com/p/eggs-again-old-and-new-whipping-whites": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+why+wait+to+slice+bread+hot+out+of+oven+cool": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+cool+bread+before+slicing+steam+gummy": {
     "ok": true,
     "checkedAt": "2026-12-06"
   },
@@ -20742,11 +18374,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2020/07/08/the-best-way-to-store-yeast-bread": {
     "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=site%3Akingarthurbaking.com+glass+vs+metal+baking+pan+lower+temperature+25": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-08"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4515277": {
     "ok": true,
@@ -20761,10 +18389,6 @@
     "checkedAt": "2026-12-06"
   },
   "https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-4": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=pyrex+glass+bakeware+safety+and+usage+instructions+sudden+temperature+changes": {
     "ok": true,
     "checkedAt": "2026-12-06"
   },
@@ -20789,10 +18413,6 @@
     "checkedAt": "2026-12-06"
   },
   "https://www.177milkstreet.com/stories/how-to-cook-lentils": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+food+processor+tips+pulse+tricks": {
     "ok": true,
     "checkedAt": "2026-12-06"
   },
@@ -20828,10 +18448,6 @@
     "ok": true,
     "checkedAt": "2026-12-06"
   },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+salad+spinner+dry+greens+dressing": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://www.jefferson.edu/news/2019/04/hot-brew-coffee-has-higher-antioxidant-levels-than-cold-brew.html": {
     "ok": true,
     "checkedAt": "2026-12-06"
@@ -20847,10 +18463,6 @@
   "https://www.fda.gov/food/buy-store-serve-safe-food/7-tips-cleaning-fruits-vegetables": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-06"
-  },
-  "https://search.brave.com/search?q=FDA+selecting+and+serving+produce+safely+pre-washed+bagged+running+water+leafy+greens": {
-    "ok": true,
     "checkedAt": "2026-12-06"
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely": {
@@ -20925,44 +18537,12 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://www.bing.com/search?q=avgolemono+recipe+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=avgolemono+soup+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.myjewishlearning.com/the-nosher/flodni-a-hungarian-jewish-pastry-thats-perfect-for-purim/": {
     "ok": false,
     "status": 404,
     "checkedAt": "2026-12-07"
   },
   "https://www.bbcgoodfood.com/recipes/mango-sorbet": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=avgolemono+site%3Athekitchn.com": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=avgolemono+site%3Afood52.com+OR+site%3Aepicurious.com+OR+site%3Aamericastestkitchen.com": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://html.duckduckgo.com/html/?q=avgolemono+americastestkitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=americas+test+kitchen+avgolemono+greek+chicken+rice+soup": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=the+nosher+greek+chicken+soup+sephardic+history+agristada": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=the+kitchn+avgolemono+greek+lemon+chicken+soup": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21010,7 +18590,7 @@
   "https://www.kingarthurbaking.com/recipes/angel-food-cake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/recipes/eclairs-recipe": {
     "ok": false,
@@ -21023,7 +18603,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-08"
   },
   "https://www.kingarthurbaking.com/recipes/chocolate-eclairs-recipe": {
     "ok": false,
@@ -21064,18 +18644,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://html.duckduckgo.com/html/?q=king+arthur+baking+ciabatta+recipe+biga": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=king+arthur+baking+ciabatta+recipe+biga": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=%22Avgolemono+(Greek+Chicken+and+Rice+Soup+with+Egg+and+Lemon)%22": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.kingarthurbaking.com/pro/formulas/ciabatta": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -21100,31 +18668,11 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://html.duckduckgo.com/html/?q=knafeh+recipe+king+arthur+OR+food52+OR+epicurious": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=knafeh+recipe+food52": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=kanafeh+recipe+bonappetit.com": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.americastestkitchen.com/sitemap/recipes.xml?page=2": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://www.bing.com/search?q=knafeh+recipe+epicurious": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.americastestkitchen.com/sitemap/recipes.xml?page=10": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=kunafa+recipe+americastestkitchen": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21136,22 +18684,6 @@
   "https://www.americastestkitchen.com/cookscountry/sitemap/recipes.xml": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=site%3Abonappetit.com+knafeh": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=site%3Aepicurious.com+kanafeh": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=site%3Afoodandwine.com+knafeh": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=site%3Aseriouseats.com+knafeh": {
-    "ok": true,
     "checkedAt": "2026-12-07"
   },
   "https://www.americastestkitchen.com/recipes/4894-all-american-potato-salad-with-eggs-and-sweet-pickles": {
@@ -21174,14 +18706,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=biga+vs+poolish+stiff+preferment+flavor+keeping+king+arthur+OR+serious+eats+OR+america%27s+test+kitchen": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=knafeh+recipe+site%3Abonappetit.com+OR+site%3Aepicurious.com+OR+site%3Afood52.com+OR+site%3Akingarthurbaking.com+OR+site%3Abbcgoodfood.com": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.kingarthurbaking.com/blog/2020/02/05/baking-with-preferments": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -21191,10 +18715,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://www.bonappetit.com/search?q=avgolemono": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=knafeh+recipe+bonappetit": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21214,14 +18734,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=angel+food+cake+recipe+cool+upside+down+ungreased+tube+pan+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=financiers+recipe+brown+butter+almond+flour+egg+whites+king+arthur": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.kingarthurbaking.com/blog/2026/02/25/cool-angel-food-cake-upside-down": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -21230,23 +18742,7 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=cannoli+shells+fill+just+before+serving+soggy+chocolate+coat+inside+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=paella+valencian+word+means+pan+socarrat+bomba+rice": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=empanada+repulgue+fold+argentina+filling+cool+before+assembling": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.americastestkitchen.com/recipes/13711-homemade-chocolate-cannoli": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=empanadas+recipe+filling+chill+completely+americastestkitchen+OR+bonappetit+OR+epicurious+OR+food52": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21259,10 +18755,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://www.epicurious.com/recipes/food/views/empanadas-385614": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=site%3Aamericastestkitchen.com+empanadas": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21324,26 +18816,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=Sami+Tamimi+Tara+Wigley+knafeh+nabulseyeh+guardian": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=israel21c+In+Israel+its+knafeh+that+takes+the+cake": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=cooking.nytimes.com+avgolemono+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=bbc+food+avgolemono+soup+recipe": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://www.bing.com/search?q=epicurious+avgolemono+soup": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.theguardian.com/food/2021/mar/29/20-best-cheese-recipes-sami-tamimi-and-tara-wigley-knafeh-nabulseyeh": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -21357,18 +18829,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://he.wikipedia.org/wiki/טף": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=opening+oven+door+temperature+drop+how+much+test": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=does+opening+oven+door+make+souffle+fall+myth": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=opening+oven+door+cake+sink+king+arthur+OR+americastestkitchen": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21426,18 +18886,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://akispetretzikis.com/sitemap.xml": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=americastestkitchen+opening+oven+door+temperature+drops+degrees": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=oven+door+opened+air+temperature+recovers+walls+store+heat+science": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=cooksillustrated+how+much+heat+lost+opening+oven+door": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -21818,10 +19266,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=did+israel+invent+the+cherry+tomato+myth+Rabinowitch": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.epicurious.com/sitemap-2024-09.xml": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -21843,10 +19287,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://www.epicurious.com/sitemap-2024-04.xml": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=%D7%A2%D7%92%D7%91%D7%A0%D7%99%D7%95%D7%AA+%D7%A9%D7%A8%D7%99+%D7%94%D7%9E%D7%A6%D7%90%D7%94+%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA+%D7%9E%D7%99%D7%AA%D7%95%D7%A1": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -22022,14 +19462,6 @@
     "ok": true,
     "checkedAt": "2026-12-07"
   },
-  "https://search.brave.com/search?q=bon+appetit+science+behind+this+mesmerizing+color-changing+tea": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=butterfly+pea+anthocyanin+color+pH+stability+ncbi+pmc": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
   "https://www.mcgill.ca/oss/article/student-contributors-environment/magic-butterfly-pea-tea": {
     "ok": true,
     "checkedAt": "2026-12-07"
@@ -22039,14 +19471,6 @@
     "checkedAt": "2026-12-07"
   },
   "https://en.wikipedia.org/wiki/Empanada": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=how+to+roll+fresh+pasta+with+pasta+machine+settings+fold+laminate+americastestkitchen+OR+kingarthurbaking+OR+bonappetit": {
-    "ok": true,
-    "checkedAt": "2026-12-07"
-  },
-  "https://search.brave.com/search?q=fresh+egg+pasta+dough+recipe+pasta+machine+thinnest+setting+fold+in+thirds": {
     "ok": true,
     "checkedAt": "2026-12-07"
   },
@@ -22260,5 +19684,367 @@
   "https://www.saveur.com/article/recipes/avgolemono/": {
     "ok": true,
     "checkedAt": "2026-12-07"
+  },
+  "https://en.wikipedia.org/wiki/Kombu": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/R%C3%B6sti": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/P%C3%A3o_de_queijo": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Sichuan_pepper": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.theguardian.com/lifeandstyle/wordofmouth/2011/oct/13/how-to-cook-perfect-rosti": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3779329/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/08/28/blind-baking": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.umamiinfo.com/2011/02/kombu.php": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/brazilian-cheese-bread-pao-de-queijo-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/pao-de-queijo-brazilian-cheese-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/traditional-angel-food-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/brazilian-cheese-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/pao-de-queijo-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/pao-de-queijo-brazilian-cheese-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/article/Kitchen/Kombu/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/pavlova": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/articles/4423-what-is-kombu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/financiers": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/chana-masala": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/brazilian-cheese-buns-pao-de-queijo-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/recipes/491-classic-lemon-tart": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/article/Recipes/Pao-de-Queijo/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/articles/6526-make-pao-de-queijo-a-cheesy-brazilian-roll": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/culture/konbu-spotlight/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/articles/8034-how-to-make-dashi": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://link.springer.com/article/10.1186/2044-7248-2-24": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://he.wikipedia.org/wiki/סלט_טורקי": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Ezme": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.ynet.co.il/food/recipies/article/rkOnhruJD": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Chole_bhature": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Amchoor": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/King_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/galette-des-rois-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfoodme.com/recipes/ezme/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/galette-des-rois": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/ezme": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/galette-des-rois-kings-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/galette-des-rois-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://fr.wikipedia.org/wiki/Galette_des_rois": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Ice-cream_headache": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/caneles-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Canelé": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/pastry-cream-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.livescience.com/17046-plate-color-flavor-psychology.html": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/how-to-make-canele": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/how-tos/9704-cracking-the-cocoa-nib": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.greatbritishchefs.com/features/what-are-cacao-nibs": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/how-tos/6190-using-aluminum-foil-shiny-side-up-or-down": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/rough-puff-pastry": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-blind-bake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-blind-bake-pastry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.americastestkitchen.com/articles/8156-how-to-make-stainless-steel-nonstick": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/panettone-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bbcgoodfood.com/recipes/filo-pastry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC139031/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/2025/05/21/types-of-brownies": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/11/21/simple-cinnamon-roll-trick": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/danish-pastry-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/american-style-panettone-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/overnight-panettone-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/2008/11/23/thinking-outside-the-blue-box-homemade-panettone": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/blind-bake": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Aluminium_foil": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/blog/2026/09/01/prebake-blind-bake-pie-crust": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/pastry-cream-creme-patissiere-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/twice-baked-caramelized-cashew-baklava-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Rum": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://vinepair.com/articles/difference-between-light-and-dark-rum/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.kingarthurbaking.com/recipes/napoleons-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://he.wikipedia.org/wiki/כשות_השיכר": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-08"
+  },
+  "https://he.wikipedia.org/wiki/%D7%9B%D7%A9%D7%95%D7%AA": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://en.wikipedia.org/wiki/Hops": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://he.wikipedia.org/wiki/%D7%9B%D7%A9%D7%95%D7%AA%D7%A0%D7%99%D7%AA": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://health.harvard.edu/pain/what-causes-ice-cream-headache": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.npr.org/sections/thesalt/2017/07/31/540062185/why-we-all-scream-when-we-get-ice-cream-brain-freeze": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.swinburne.edu.au/news/2017/01/health-check-does-my-brain-really-freeze-when-i-eat-ice-cream/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.sciencedaily.com/releases/2013/01/130103073238.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://riunet.upv.es/entities/publication/a53703fa-9041-45cf-a5bf-ddfed714a07b": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.bjcp.org/exam-certification/program/studying/beer-exam-study-guide/hops/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://he.wikipedia.org/wiki/נייר_כסף": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.saveur.com/article/Recipes/Sichuan-Pepper-Salt": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.jamesbeard.org/recipes/ground-toasted-sichuan-peppercorns": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://scalar.chapman.edu/scalar/baking-recipes/caneles-de-bordeaux": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://uk.style.yahoo.com/perfect-cannel-recipe-120024178.html": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
+  },
+  "https://www.gourmettraveller.com.au/recipe/explainers/canele-19943/": {
+    "ok": true,
+    "checkedAt": "2026-12-08"
   }
 }

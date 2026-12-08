@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Puff_pastry",
       "supports": "רכיבי הבצק, טמפרטורת העבודה, חשבון השכבות, הגרסאות המהירות, סוגי השומן וההיסטוריה בספרד ובצרפת"
+    },
+    {
+      "title": "Rough-puff pastry",
+      "publisher": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/recipes/rough-puff-pastry",
+      "supports": "בצק עלים מהיר: חמאה בחתיכות קטנות במקום לוח אחד, קיפול לשלוש, רבע סיבוב ורידוד חוזר, מעט סבבים וקירור לפני השימוש"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-12-08",
   "addedAt": "2026-10-25",
   "keywords": [
     "בצק עלים מהיר",

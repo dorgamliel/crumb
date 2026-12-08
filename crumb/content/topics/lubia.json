@@ -6,7 +6,18 @@
   "kind": "dishes",
   "column": "המטבח הישראלי",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "lubia",
+    "width": 1280,
+    "height": 853,
+    "alt": "תקריב של גרגרי לוביה יבשים, בהירים עם כתם שחור",
+    "credit": {
+      "author": "Toby Hudson",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:BlackEyedPeas.JPG"
+    }
+  },
   "season": [
     11,
     12,
