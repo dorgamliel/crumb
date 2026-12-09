@@ -67,11 +67,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Anthocyanin",
       "supports": "פיגמנטים מסיסים במים, טווח הצבעים לפי חומציות, מזונות עשירים בהם ומקור השם"
+    },
+    {
+      "title": "Color Changing Chemistry",
+      "publisher": "OMSI (Oregon Museum of Science and Industry)",
+      "url": "https://omsi.edu/explore/color-changing-chemistry",
+      "supports": "הפיגמנט בכרוב סגול הוא אנתוציאנין, מד חומציות טבעי שסגול בסביבה ניטרלית ומשנה צבע כשמוסיפים חומצה או חומר בסיסי, והכנת מד חומציות ביתי ממי בישול של כרוב סגול"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-10-20",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-09",
   "keywords": [
     "כרוב אדום",
     "אנתוציאנינים",

@@ -6,7 +6,18 @@
   "kind": "drinks",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "cafe-de-olla",
+    "width": 1280,
+    "height": 851,
+    "alt": "ספל חרס מקסיקני מעוטר בפסים לבנים, מלא קפה כהה, על שולחן עץ",
+    "credit": {
+      "author": "AlejandroLinaresGarcia",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=35047385"
+    }
+  },
   "season": [
     11,
     12,

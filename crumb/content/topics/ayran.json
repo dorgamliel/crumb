@@ -9,7 +9,7 @@
     "key": "ayran",
     "width": 1280,
     "height": 1920,
-    "alt": "קערות נחושת עם איירן קצפי ועלה נענע מעל",
+    "alt": "קערות מתכת עם איירן קצפי ועלה נענע בכל אחת",
     "credit": {
       "author": "Hamdigumus",
       "source": "Wikimedia Commons",
@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Syneresis_(chemistry)",
       "supports": "נוזל שנפרד מג׳ל, כמו מי הגבינה שמצטברים על פני יוגורט"
+    },
+    {
+      "title": "Turkish Buttermilk",
+      "publisher": "Republic of Türkiye Ministry of Culture and Tourism",
+      "url": "https://www.ktb.gov.tr/EN-98849/turkish-buttermilk.html",
+      "supports": "איירן הוא משקה יוגורט מהול במים קרים ומלח, שמגישים קר ליד קבב, קציצות, מנות בשר ואורז, או כמשקה מרענן בקיץ"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-09",
   "addedAt": "2026-10-30",
   "keywords": [
     "עיירן",
@@ -90,7 +96,7 @@
   "angles": {
     "note": {
       "kicker": "ידעתם?",
-      "text": "בעיירה סוסורלוק שבטורקיה שואבים את האיירן מהמכל ושופכים אותו בחזרה מלמעלה דרך צינור צר, שוב ושוב. השומן שבמשקה עוזר לבנות על פניו שכבת קצף, והגרסה הזאת אף נרשמה כמוצר מקומי."
+      "text": "בעיירה סוסורלוק שבטורקיה שואבים את האיירן מהמכל ושופכים אותו בחזרה מלמעלה דרך צינור צר, שוב ושוב. השומן שבמשקה עוזר לבנות על פניו שכבת קצף, והגרסה הזאת אף נרשמה בטורקיה כמוצר מקומי מוגן."
     }
   },
   "origin": "pipeline",

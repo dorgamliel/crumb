@@ -73,11 +73,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Bramley_apple",
       "supports": "ברמלי חמוץ, נאכל בעיקר מבושל ונעשה זהוב ואוורירי בבישול"
+    },
+    {
+      "title": "Apple Harvest and Storage",
+      "publisher": "Cooperative Extension (eXtension)",
+      "url": "https://apples.extension.org/apple-harvest-and-storage/",
+      "supports": "אחסון מסחרי בחדרים קרים עם מעט חמצן, שמאט את הנשימה של הפרי ומאריך את חיי המדף, אחסון ביתי במקרר, ופירות שמפיקים אתילן ומקצרים את זמן האחסון"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-09",
   "keywords": [
     "תפוח",
     "זני תפוחים",

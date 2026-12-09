@@ -135,16 +135,6 @@
     "kind": "drinks"
   },
   {
-    "id": "kefir",
-    "name": "קפיר",
-    "kind": "drinks"
-  },
-  {
-    "id": "boza",
-    "name": "בוזה",
-    "kind": "drinks"
-  },
-  {
     "id": "cold-foam",
     "name": "קולד פום",
     "kind": "drinks"
@@ -180,11 +170,6 @@
     "kind": "techniques"
   },
   {
-    "id": "sheet-pan",
-    "name": "תבנית תנור שטוחה",
-    "kind": "techniques"
-  },
-  {
     "id": "ajvar",
     "name": "איוואר",
     "kind": "dishes"
@@ -210,11 +195,6 @@
     "kind": "dishes"
   },
   {
-    "id": "okonomiyaki",
-    "name": "אוקונומיאקי",
-    "kind": "dishes"
-  },
-  {
     "id": "guacamole",
     "name": "גואקמולה",
     "kind": "dishes"
@@ -230,28 +210,8 @@
     "kind": "dishes"
   },
   {
-    "id": "injera",
-    "name": "אינג׳רה",
-    "kind": "dishes"
-  },
-  {
-    "id": "baked-potato",
-    "name": "תפוח אדמה אפוי",
-    "kind": "dishes"
-  },
-  {
     "id": "paris-brest",
     "name": "פריז ברסט",
-    "kind": "baking"
-  },
-  {
-    "id": "lamingtons",
-    "name": "למינגטון",
-    "kind": "baking"
-  },
-  {
-    "id": "kouign-amann",
-    "name": "קווין אמאן",
     "kind": "baking"
   },
   {
@@ -280,11 +240,6 @@
     "kind": "baking"
   },
   {
-    "id": "rogaliki",
-    "name": "רוגליקי",
-    "kind": "baking"
-  },
-  {
     "id": "pain-de-mie",
     "name": "לחם אנגלי",
     "kind": "baking"
@@ -297,16 +252,6 @@
   {
     "id": "room-temperature-ingredients",
     "name": "מצרכים בטמפרטורת החדר",
-    "kind": "science"
-  },
-  {
-    "id": "preheating-oven",
-    "name": "חימום מוקדם של התנור",
-    "kind": "science"
-  },
-  {
-    "id": "sonic-seasoning",
-    "name": "צליל וטעם",
     "kind": "science"
   },
   {
@@ -345,11 +290,6 @@
     "kind": "drinks"
   },
   {
-    "id": "tomato-paste",
-    "name": "רסק עגבניות",
-    "kind": "ingredients"
-  },
-  {
     "id": "bananas",
     "name": "בננות",
     "kind": "ingredients"
@@ -372,16 +312,6 @@
   {
     "id": "romanesco",
     "name": "רומנסקו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "pink-peppercorns",
-    "name": "פלפל ורוד",
-    "kind": "ingredients"
-  },
-  {
-    "id": "white-chocolate",
-    "name": "שוקולד לבן",
     "kind": "ingredients"
   },
   {
@@ -437,11 +367,6 @@
   {
     "id": "roasting-garlic",
     "name": "צליית שום שלם",
-    "kind": "techniques"
-  },
-  {
-    "id": "bundt-pan",
-    "name": "תבנית בונט",
     "kind": "techniques"
   }
 ]

@@ -26,7 +26,7 @@
     "תפוח או בננה בסמוך מזרזים את ההבשלה",
     "כ־80% מהאבוקדו המגודל בעולם הוא מזן האס"
   ],
-  "takeaway": "קניתם אבוקדו קשה? השאירו אותו מחוץ למקרר בקערה אחת עם תפוח או בננה, ובדקו כל יום. אבוקדו בשל נכנע ללחיצה עדינה כשמחזיקים אותו בכף היד. אחרי החיתוך, סחטו על הבשר מעט לימון כדי להאט את ההשחמה.",
+  "takeaway": "קניתם אבוקדו קשה? השאירו אותו מחוץ למקרר בקערה אחת עם תפוח או בננה, ובדקו כל יום. אבוקדו בשל שוקע מעט כשלוחצים עליו בעדינות בכף היד. אחרי החיתוך, סחטו על הבשר מעט לימון כדי להאט את ההשחמה.",
   "related": [
     {
       "target": "enzymatic-browning",
@@ -55,10 +55,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Avocado",
       "supports": "מוצא, הבשלה אחרי הקטיף ואתילן, השחמה אנזימטית, זן האס ומקור השם גוואקמולה"
+    },
+    {
+      "title": "Answers to frequently asked questions about Avocados",
+      "publisher": "University of California Cooperative Extension, Ventura County",
+      "url": "https://ucanr.edu/county/cooperative-extension-ventura-county/answers-frequently-asked-questions-about-avocados",
+      "supports": "אבוקדו מגיע לבגרות על העץ אבל לא מבשיל עליו, מתרכך רק אחרי שקוטפים אותו, ויכול להישאר תלוי על העץ זמן רב"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-12-09",
   "addedAt": "2026-10-22",
   "keywords": [
     "גוואקמולה",
@@ -71,7 +77,7 @@
   "quiz": {
     "question": "למה אבוקדו נמכר בדרך כלל קשה?",
     "options": [
-      "כי הוא מבשיל רק אחרי שקוטפים אותו",
+      "כי הוא מבשיל רק אחרי הקטיף",
       "כי מקררים אותו עד שהוא מתקשה",
       "כי זנים רכים אסורים למכירה",
       "כי הוא מתקשה מחדש בזמן המשלוח"
