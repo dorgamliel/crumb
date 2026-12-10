@@ -27,7 +27,7 @@
     "החריפות נוצרת רק כשחותכים או לועסים את העלים",
     "בישול יתר משחרר מימן גופרתי, מקור הריח הכבד"
   ],
-  "takeaway": "כשאתם מבשלים כרוב, קצרו: פרסו אותו דק והקפיצו כמה דקות במחבת חמה עם מעט שמן, או צלו פלחים בתנור עד שהשוליים משחימים. בבישול ארוך במים מתחיל להיווצר הריח הכבד.",
+  "takeaway": "כשאתם מבשלים כרוב, קצרו את זמן הבישול: פרסו אותו דק והקפיצו כמה דקות במחבת חמה עם מעט שמן, או צלו פלחים בתנור עד שהשוליים משחימים. בבישול ארוך במים מתחיל להיווצר הריח הכבד.",
   "related": [
     {
       "target": "anthocyanins",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Glucosinolate",
       "supports": "האנזים מירוזינאז, היווצרות שמני חרדל בחיתוך ובלעיסה, צמחים נוספים שמכילים גלוקוזינולטים"
+    },
+    {
+      "title": "The Impact of Domestic Cooking Methods on Myrosinase Stability, Glucosinolates and Their Hydrolysis Products in Different Cabbage (Brassica oleracea) Accessions",
+      "publisher": "Foods (MDPI), דרך PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8700523/",
+      "supports": "כשרקמת הכרוב נפגעת בחיתוך או בלעיסה, הגלוקוזינולטים נחשפים לאנזים מירוזינאז והופכים לאיזותיוציאנטים (שמני חרדל), והם אחראים לחלק מהמרירות ומהטעם והריח החריפים של הכרוב"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-28",
+  "updatedAt": "2026-12-10",
   "addedAt": "2026-10-28",
   "keywords": [
     "כרוב לבן",

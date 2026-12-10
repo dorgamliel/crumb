@@ -85,11 +85,6 @@
     "kind": "drinks"
   },
   {
-    "id": "rice-milk",
-    "name": "חלב אורז",
-    "kind": "drinks"
-  },
-  {
     "id": "lager",
     "name": "לאגר",
     "kind": "drinks"
@@ -102,11 +97,6 @@
   {
     "id": "pumpkin-seeds",
     "name": "גרעיני דלעת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "anise-seed",
-    "name": "אניס",
     "kind": "ingredients"
   },
   {
@@ -190,11 +180,6 @@
     "kind": "dishes"
   },
   {
-    "id": "spaetzle",
-    "name": "שפצלה",
-    "kind": "dishes"
-  },
-  {
     "id": "guacamole",
     "name": "גואקמולה",
     "kind": "dishes"
@@ -202,11 +187,6 @@
   {
     "id": "chimichurri",
     "name": "צ׳ימיצ׳ורי",
-    "kind": "dishes"
-  },
-  {
-    "id": "romesco",
-    "name": "רומסקו",
     "kind": "dishes"
   },
   {
@@ -220,16 +200,6 @@
     "kind": "baking"
   },
   {
-    "id": "crumpets",
-    "name": "קראמפטס",
-    "kind": "baking"
-  },
-  {
-    "id": "snickerdoodles",
-    "name": "סניקרדודל",
-    "kind": "baking"
-  },
-  {
     "id": "thumbprint-cookies",
     "name": "עוגיות טביעת אגודל",
     "kind": "baking"
@@ -240,19 +210,9 @@
     "kind": "baking"
   },
   {
-    "id": "pain-de-mie",
-    "name": "לחם אנגלי",
-    "kind": "baking"
-  },
-  {
     "id": "yorkshire-pudding",
     "name": "יורקשייר פודינג",
     "kind": "baking"
-  },
-  {
-    "id": "room-temperature-ingredients",
-    "name": "מצרכים בטמפרטורת החדר",
-    "kind": "science"
   },
   {
     "id": "miracle-berry",
@@ -260,24 +220,9 @@
     "kind": "science"
   },
   {
-    "id": "lid-on-or-off",
-    "name": "מכסה או בלי",
-    "kind": "science"
-  },
-  {
-    "id": "avocado-pit-myth",
-    "name": "גלעין האבוקדו בגואקמולה",
-    "kind": "science"
-  },
-  {
     "id": "cold-water-start",
     "name": "התחלה במים קרים",
     "kind": "science"
-  },
-  {
-    "id": "carignan",
-    "name": "קריניאן",
-    "kind": "drinks"
   },
   {
     "id": "tequila",
@@ -292,11 +237,6 @@
   {
     "id": "bananas",
     "name": "בננות",
-    "kind": "ingredients"
-  },
-  {
-    "id": "lettuce",
-    "name": "חסה",
     "kind": "ingredients"
   },
   {
@@ -335,28 +275,13 @@
     "kind": "ingredients"
   },
   {
-    "id": "millet",
-    "name": "דוחן",
-    "kind": "ingredients"
-  },
-  {
     "id": "bread-knife",
     "name": "סכין לחם",
     "kind": "techniques"
   },
   {
-    "id": "toaster-sandwich",
-    "name": "טוסט במכשיר",
-    "kind": "techniques"
-  },
-  {
     "id": "microplane",
     "name": "פומפייה דקה",
-    "kind": "techniques"
-  },
-  {
-    "id": "smashing-cucumbers",
-    "name": "מלפפונים מרוסקים",
     "kind": "techniques"
   },
   {

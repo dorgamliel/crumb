@@ -6,7 +6,18 @@
   "kind": "dishes",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "mushroom-soup",
+    "width": 1280,
+    "height": 960,
+    "alt": "מרק פטריות בשמנת בצלחת עמוקה מעוטרת פרחים, עם פיסות פטריות ועשבי תיבול קצוצים",
+    "credit": {
+      "author": "Redeemer|Vodesnet",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cream_Mushroom_soup_2.jpg"
+    }
+  },
   "season": [
     11,
     12,

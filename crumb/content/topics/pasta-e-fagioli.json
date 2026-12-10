@@ -6,7 +6,18 @@
   "kind": "dishes",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "pasta-e-fagioli",
+    "width": 1280,
+    "height": 960,
+    "alt": "צלחת פסטה פנה עם שעועית לבנה ברוטב סמיך",
+    "credit": {
+      "author": "Spinoziano",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=51398285"
+    }
+  },
   "season": [
     11,
     12,

@@ -23,9 +23,9 @@
   "facts": [
     "גבן ומי־גבינה: ההתחלה של כל גבינה",
     "פסטה פילטה: מותחים גבן במים חמים",
-    "יישון = פירוק איטי שיוצר טעם"
+    "יישון: פירוק איטי שיוצר טעם"
   ],
-  "takeaway": "גבינה קרה מהמקרר מסתירה את רוב הטעם שלה. הוציאו אותה חצי שעה לפני ההגשה, והשוו.",
+  "takeaway": "גבינה קרה מהמקרר מסתירה חלק מהטעם שלה, כי בקור חומרי הטעם והריח משתחררים פחות. הוציאו אותה חצי שעה לפני ההגשה, וטעמו את ההבדל.",
   "related": [
     {
       "target": "yogurt",
@@ -52,17 +52,24 @@
     {
       "title": "Cheese",
       "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Cheese"
+      "url": "https://en.wikipedia.org/wiki/Cheese",
+      "supports": "הקרשה בחומצה וברנט, גבן ומי־גבינה, מתיחת הגבן במים חמים, פירוק חלבונים ושומן ביישון, הגשה בטמפרטורת החדר"
     },
     {
       "title": "Burrata",
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Burrata",
       "supports": "מבנה הבורטה"
+    },
+    {
+      "title": "The science of cheese",
+      "publisher": "Science Learning Hub (University of Waikato)",
+      "url": "https://www.sciencelearn.org.nz/resources/827-the-science-of-cheese",
+      "supports": "הקרשת חלבוני החלב בחומצה, באנזים (רנט) או בשניהם, הפרדה לגבן ולמי־גבינה, ביישון חיידקים מפרקים חלבונים ויוצרים טעמים מורכבים, ובגבינות כחולות מחדירים עובש שמפרק חלבונים"
     }
   ],
   "status": "source-linked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-10",
   "keywords": [
     "מוצרלה",
     "בורטה",
