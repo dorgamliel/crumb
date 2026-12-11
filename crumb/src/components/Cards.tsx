@@ -54,34 +54,67 @@ function Meta({ topic, light }: { topic: Pick<TopicCard, "id" | "kind" | "minute
   );
 }
 
-export function CoverCard({ topic: t, from, eager, top }: { topic: Topic; from: Tab; eager?: boolean; top?: ReactNode }) {
+/** The edition's lead story: a magazine hero card, text beside the photo. */
+export function CoverCard({ topic: t, from, eager }: { topic: Topic; from: Tab; eager?: boolean }) {
   const id = t.id;
   return (
-    <article className={`cover ${top ? "cover--front" : ""}`} data-card>
-      {top && <div className="cover__top">{top}</div>}
-      <Picture image={t.image} name={t.name} kind={t.kind} eager={eager} sizes="(min-width: 760px) 720px, 100vw" className="cover__pic" heroId={t.id} />
-      <div className="cover__shade" aria-hidden="true" />
+    <article className="cover cover--hero" data-card>
       <div className="cover__body">
-        <Meta topic={t} light />
+        <Meta topic={t} />
         <h2 className="cover__title">
           <TopicLink id={id} from={from} className="stretched">
             {t.headline}
           </TopicLink>
         </h2>
         <p className="cover__dek">{t.dek}</p>
-        <div className="cover__actions">
-          <span className="cover__cta" aria-hidden="true">
-            לקריאה על {t.name}
-            <ArrowLeft size={16} />
-          </span>
-          {top && <SaveButton id={id} />}
-        </div>
+        <span className="cover__cta" aria-hidden="true">
+          לקריאה
+          <ArrowLeft size={16} />
+        </span>
       </div>
-      {!top && (
+      <div className="cover__media">
+        <Picture image={t.image} name={t.name} kind={t.kind} eager={eager} sizes="(min-width: 760px) 360px, 50vw" className="cover__pic" heroId={t.id} />
         <div className="cover__save">
           <SaveButton id={id} />
         </div>
-      )}
+      </div>
+    </article>
+  );
+}
+
+/** A story in a list: text beside a photo that carries the topic's category. */
+export function RowCard({ topic: t, from }: { topic: Topic; from: Tab }) {
+  const id = t.id;
+  const { read } = useStore();
+  return (
+    <article className="card card--row" data-card>
+      <div className="card__body">
+        <h3 className="card__title">
+          <TopicLink id={id} from={from} className="stretched">
+            {t.headline}
+          </TopicLink>
+        </h3>
+        <p className="card__dek">{t.dek}</p>
+        <p className="card__foot">
+          <span className="card__cta" aria-hidden="true">
+            לקריאה
+            <ArrowLeft size={15} />
+          </span>
+          {read.includes(id) && (
+            <span className="meta__read">
+              <Check size={13} aria-hidden="true" />
+              נקרא
+            </span>
+          )}
+        </p>
+      </div>
+      <div className="card__media">
+        <Picture image={t.image} name={t.name} kind={t.kind} sizes="(min-width: 760px) 300px, 45vw" heroId={t.id} />
+        <span className="card__chip">{kindLabels[t.kind]}</span>
+        <div className="card__save">
+          <SaveButton id={id} />
+        </div>
+      </div>
     </article>
   );
 }

@@ -97,6 +97,8 @@ export interface TopicCard {
   related: { target: string; kind: RelationKind }[];
   hasQuiz: boolean;
   hasRecipe?: boolean;
+  /** Months (1–12) when the topic is in season. */
+  season?: number[];
   status: EditorialStatus;
   /** Date added to the library (YYYY-MM-DD). */
   added?: string;

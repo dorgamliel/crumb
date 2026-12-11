@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Archive, ArrowLeft, Bookmark, ChefHat, Compass, Flame, Lock, X } from "lucide-react";
+import { ArrowLeft, Bookmark, CalendarDays, ChefHat, Compass, Flame, Leaf, Lock, Search, X } from "lucide-react";
 import { editions, periods } from "../data/editions";
 import { getTopic, useEdition, useTopics } from "../lib/content";
 import { formatDate, formatHour } from "../lib/hebrew";
@@ -18,7 +18,7 @@ import {
   CoverCard,
   FeatureCard,
   NoteCard,
-  SmallCard,
+  RowCard,
   SpotlightCard,
   StepsCard,
   Strip,
@@ -26,6 +26,8 @@ import {
 import { Quiz } from "../components/Quiz";
 import { Lab } from "../labs";
 import { ArchiveDialog } from "./ArchiveDialog";
+import { ATLAS_SEASON_EVENT } from "./Atlas";
+import { Picture } from "../components/Picture";
 
 const MANUAL_KEY = "edition";
 
@@ -80,7 +82,8 @@ function progressFor(edition: EditionData | undefined, read: string[], answers: 
 const labFor: Record<string, LabId> = { hydration: "hydration", emulsions: "emulsion", browning: "browning" };
 
 type Module =
-  | { type: "pair"; topics: [Topic, Topic] }
+  | { type: "list"; topics: Topic[]; title?: string }
+  | { type: "season" }
   | { type: "feature"; topic: Topic; kicker: string }
   | { type: "note"; topic: Topic }
   | { type: "spotlight"; topic: Topic }
@@ -110,7 +113,7 @@ function layout(topics: Topic[], quizId?: string): Module[] {
   const quiz = topics.find((t) => t.id === quizId && t.quiz);
   const labTopic = topics.find((t) => labFor[t.id]);
   const out: Module[] = [];
-  if (rest.length >= 2) out.push({ type: "pair", topics: [rest.shift()!, rest.shift()!] });
+  if (rest.length >= 2) out.push({ type: "list", topics: [rest.shift()!, rest.shift()!], title: "כתבות נבחרות" });
   if (steps) out.push({ type: "steps", topic: steps });
   if (note) out.push({ type: "note", topic: note });
   // When the edition's question is about its cover story, it is asked before the reader gets
@@ -119,8 +122,9 @@ function layout(topics: Topic[], quizId?: string): Module[] {
   if (spotlight) out.push({ type: "spotlight", topic: spotlight });
   if (compare) out.push({ type: "compare", topic: compare });
   if (labTopic) out.push({ type: "lab", lab: labFor[labTopic.id], topic: labTopic.id });
+  out.push({ type: "season" });
   if (rest.length >= 3) out.push({ type: "strip", topics: rest.splice(0) });
-  else if (rest.length === 2) out.push({ type: "pair", topics: [rest[0], rest[1]] });
+  else if (rest.length === 2) out.push({ type: "list", topics: [rest[0], rest[1]] });
   else if (rest.length === 1) out.push({ type: "feature", topic: rest[0], kicker: "לקינוח" });
   // The daily game sits early; the recall question waits in the middle of the edition.
   out.splice(Math.min(1, out.length), 0, { type: "game" });
@@ -128,7 +132,8 @@ function layout(topics: Topic[], quizId?: string): Module[] {
   return out;
 }
 
-const themeColors = { morning: "#f5ede0", afternoon: "#f3efe4", evening: "#1d1714" } as const;
+// One light magazine palette for every edition; the browser bar matches the paper.
+const themeColors = { morning: "#f6f1e8", afternoon: "#f6f1e8", evening: "#f6f1e8" } as const;
 
 /** Celebrates streak milestones once each, quietly. */
 function useStreakMilestones(count: number) {
@@ -196,51 +201,66 @@ export function Today({ now, visible }: { now: Date; visible: boolean }) {
         <span className="minibar__bar" style={{ "--p": `${(done / total) * 100}%` } as React.CSSProperties} />
       </div>
 
-      {(() => {
-        const top = (
-          <>
-            <div className="masthead">
-              <div>
-                <p className="wordmark" lang="en" dir="ltr">
-                  crumb
-                </p>
-                <p className="masthead__tag">משהו טעים לגלות.</p>
+      <header className="appbar">
+        <button type="button" className="icon-button appbar__btn" onClick={() => setArchiveOpen(true)} aria-haspopup="dialog" data-archive-trigger>
+          <CalendarDays size={22} strokeWidth={1.7} aria-hidden="true" />
+          <span className="sr-only">ארכיון מהדורות</span>
+        </button>
+        <div className="appbar__logo">
+          <p className="wordmark" lang="en" dir="ltr">
+            <Leaf size={20} strokeWidth={1.8} aria-hidden="true" className="wordmark__leaf" />
+            crumb
+          </p>
+          <p className="appbar__tag">מגזין אוכל</p>
+        </div>
+        <div className="appbar__end">
+          <button type="button" className="icon-button appbar__btn" onClick={() => nav.tab("saved")} aria-label="שמורים">
+            <Bookmark size={21} strokeWidth={1.7} aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            className="icon-button appbar__btn"
+            aria-label="חיפוש"
+            onClick={() => {
+              nav.tab("atlas");
+              requestAnimationFrame(() => document.querySelector<HTMLInputElement>(".search__input")?.focus());
+            }}
+          >
+            <Search size={21} strokeWidth={1.7} aria-hidden="true" />
+          </button>
+        </div>
+      </header>
+
+      <div className="front">
+        <p className="front__date">
+          {formatDate(date)} · מהדורת {meta.name}
+        </p>
+        <h1 className="front__title" id="edition-title">
+          {edition?.title ?? meta.fallbackTitle}
+        </h1>
+        <p className="front__sub">{edition?.subtitle ?? meta.fallbackSubtitle}</p>
+      </div>
+
+      {ready ? (
+        <CoverCard topic={topics[0]} from="today" eager />
+      ) : (
+        <div className="cover cover--hero cover--loading">
+          <div className="cover__body">
+            {error ? (
+              <div className="load-error" role="alert">
+                <p>לא הצלחנו לטעון את המהדורה. אולי החיבור לאינטרנט נותק.</p>
+                <button type="button" className="pill-button" onClick={retry}>
+                  לנסות שוב
+                </button>
               </div>
-              <button type="button" className="icon-button masthead__archive" onClick={() => setArchiveOpen(true)} aria-haspopup="dialog" data-archive-trigger>
-                <Archive size={20} aria-hidden="true" />
-                <span className="sr-only">ארכיון מהדורות</span>
-              </button>
-            </div>
-            <p className="front__date">
-              {formatDate(date)} · מהדורת {meta.name}
-            </p>
-            <h1 className="front__title" id="edition-title">
-              {edition?.title ?? meta.fallbackTitle}
-            </h1>
-            <p className="front__sub">{edition?.subtitle ?? meta.fallbackSubtitle}</p>
-          </>
-        );
-        if (ready) return <CoverCard topic={topics[0]} from="today" eager top={top} />;
-        return (
-          <div className="cover cover--front cover--loading">
-            <div className="cover__top">{top}</div>
-            <div className="cover__body">
-              {error ? (
-                <div className="load-error" role="alert">
-                  <p>לא הצלחנו לטעון את המהדורה. אולי החיבור לאינטרנט נותק.</p>
-                  <button type="button" className="pill-button" onClick={retry}>
-                    לנסות שוב
-                  </button>
-                </div>
-              ) : (
-                <p className="cover__loading" role="status">
-                  טוענים את המהדורה…
-                </p>
-              )}
-            </div>
+            ) : (
+              <p className="cover__loading" role="status">
+                טוענים את המהדורה…
+              </p>
+            )}
           </div>
-        );
-      })()}
+        </div>
+      )}
 
       {pending && (
         <div className="notice" role="status">
@@ -336,13 +356,19 @@ export function Today({ now, visible }: { now: Date; visible: boolean }) {
 
 function ModuleView({ module: m, now }: { module: Module; now: Date }) {
   switch (m.type) {
-    case "pair":
+    case "list":
       return (
-        <div className="pair">
-          <SmallCard topic={m.topics[0]} from="today" />
-          <SmallCard topic={m.topics[1]} from="today" />
-        </div>
+        <section className="list" aria-label={m.title ?? "עוד כתבות"}>
+          {m.title && <h2 className="section-title">{m.title}</h2>}
+          <div className="list__items">
+            {m.topics.map((t) => (
+              <RowCard key={t.id} topic={t} from="today" />
+            ))}
+          </div>
+        </section>
       );
+    case "season":
+      return <SeasonBanner now={now} />;
     case "feature":
       return <FeatureCard topic={m.topic} from="today" kicker={m.kicker} />;
     case "note":
@@ -368,6 +394,49 @@ function ModuleView({ module: m, now }: { module: Module; now: Date }) {
     case "steps":
       return <StepsCard topic={m.topic} from="today" title={m.topic.angles!.steps!.title} steps={m.topic.angles!.steps!.steps} />;
   }
+}
+
+function monthIn(now: Date) {
+  return Number(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jerusalem", month: "numeric" }).format(now));
+}
+
+/** "What is at its best now": a banner with one in-season photo, leading to the season filter. */
+function SeasonBanner({ now }: { now: Date }) {
+  const month = monthIn(now);
+  const inSeason = allTopics().filter((t) => t.season?.includes(month));
+  if (inSeason.length === 0) return null;
+  // Prefer a photo of produce (an ingredient) over a dish, since the banner is about shopping.
+  const withPhoto = inSeason.filter((t) => t.image);
+  const produce = withPhoto.filter((t) => t.kind === "ingredients");
+  const pool = produce.length ? produce : withPhoto.length ? withPhoto : inSeason;
+  const pick = pool[hash(`${month}-${now.getUTCDate()}`) % pool.length];
+  return (
+    <section className="season" aria-labelledby="season-title">
+      <div className="season__body">
+        <p className="season__kicker">עונתיות</p>
+        <h2 className="season__title" id="season-title">
+          מה בשיא העונה עכשיו?
+        </h2>
+        <p className="season__text">הפירות, הירקות וחומרי הגלם שכדאי לקנות, לבשל ולאפות החודש.</p>
+        <button
+          type="button"
+          className="pill-button season__cta"
+          onClick={() => {
+            nav.tab("atlas");
+            window.dispatchEvent(new Event(ATLAS_SEASON_EVENT));
+          }}
+        >
+          לכל המלצות העונה
+          <ArrowLeft size={16} aria-hidden="true" />
+        </button>
+      </div>
+      {pick.image && (
+        <div className="season__media" aria-hidden="true">
+          <Picture image={pick.image} name={pick.name} kind={pick.kind} sizes="(min-width: 760px) 300px, 45vw" decorative />
+        </div>
+      )}
+    </section>
+  );
 }
 
 /** The slot after this one: later today, or tomorrow morning. */

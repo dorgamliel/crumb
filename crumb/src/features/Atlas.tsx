@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ChevronLeft, RotateCcw, Search, X } from "lucide-react";
 import { allTopics, getTopic, useTopic } from "../lib/content";
 import { kindLabels, kindOrder, relationLabels } from "../data/relations";
@@ -29,9 +29,25 @@ function loadPath(): string[] {
   return ["sourdough"];
 }
 
+/** Fired by the home screen's season banner to open the atlas on "in season now". */
+export const ATLAS_SEASON_EVENT = "crumb:atlas-season";
+
+const currentMonth = () => Number(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jerusalem", month: "numeric" }).format(new Date()));
+
 export function Atlas() {
   const [query, setQuery] = useState("");
-  const [kind, setKind] = useState<Kind | "all">("all");
+  const [kind, setKind] = useState<Kind | "all" | "season">("all");
+
+  useEffect(() => {
+    const open = () => {
+      setQuery("");
+      setKind("season");
+      window.scrollTo({ top: 0 });
+      requestAnimationFrame(() => document.querySelector(".chip--season")?.scrollIntoView({ block: "nearest", inline: "nearest" }));
+    };
+    window.addEventListener(ATLAS_SEASON_EVENT, open);
+    return () => window.removeEventListener(ATLAS_SEASON_EVENT, open);
+  }, []);
   const [path, setPath] = useState<string[]>(loadPath);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -50,7 +66,12 @@ export function Atlas() {
   };
 
   const results = useMemo(
-    () => allTopics().filter((t) => (kind === "all" || t.kind === kind) && matches(haystack(t.id), query)),
+    () => {
+      const month = currentMonth();
+      return allTopics().filter(
+        (t) => (kind === "all" || (kind === "season" ? !!t.season?.includes(month) : t.kind === kind)) && matches(haystack(t.id), query),
+      );
+    },
     [query, kind],
   );
   const searching = query.trim().length > 0;
@@ -96,9 +117,12 @@ export function Atlas() {
             {k === "all" ? "הכול" : kindLabels[k]}
           </button>
         ))}
+        <button type="button" className="chip chip--season" aria-pressed={kind === "season"} onClick={() => setKind("season")}>
+          בעונה עכשיו
+        </button>
       </div>
 
-      {!searching && (
+      {!searching && kind !== "season" && (
         <section className="atlas__map" aria-labelledby="map-title">
           <div className="atlas__map-head">
             <h2 className="section-title" id="map-title">
@@ -158,7 +182,7 @@ export function Atlas() {
 
       <section className="atlas__list" aria-labelledby="list-title">
         <h2 className="section-title" id="list-title">
-          {searching ? "תוצאות" : kind === "all" ? "כל הנושאים" : kindLabels[kind]}
+          {searching ? "תוצאות" : kind === "all" ? "כל הנושאים" : kind === "season" ? "בעונה עכשיו" : kindLabels[kind]}
         </h2>
         <p className="atlas__count" aria-live="polite">
           {results.length === 0 ? "" : results.length === 1 ? "נושא אחד" : `${results.length} נושאים`}

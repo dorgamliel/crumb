@@ -35,6 +35,7 @@ const index = ordered.map((t) => ({
   related: t.related.filter((r) => ids.has(r.target)).map((r) => ({ target: r.target, kind: r.kind })),
   hasQuiz: Boolean(t.quiz),
   ...(t.recipe ? { hasRecipe: true } : {}),
+  ...(t.season?.length ? { season: t.season } : {}),
   status: t.status,
   added: t.addedAt ?? t.updatedAt,
 }));

@@ -1,7 +1,7 @@
 // Crumb service worker: the app keeps working offline with what it has already seen.
 // Build-specific values are filled in by scripts/postbuild.mjs.
-const VERSION = "20261211023314";
-const SHELL = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./assets/index-DZfMOhoK.js","./assets/index-DkFQmnS2.css"];
+const VERSION = "20261211052430";
+const SHELL = ["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./assets/index-CjSuWzLt.js","./assets/index-BGamB8mO.css"];
 const SHELL_CACHE = `crumb-shell-${VERSION}`;
 const DATA_CACHE = "crumb-data";
 const IMG_CACHE = "crumb-img";
