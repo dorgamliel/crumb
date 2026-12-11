@@ -1,7 +1,7 @@
 {
   "https://en.wikipedia.org/wiki/Garlic": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Brioche": {
     "ok": true,
@@ -69,7 +69,7 @@
   },
   "https://en.wikipedia.org/wiki/Allicin": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Kimchi": {
     "ok": true,
@@ -320,7 +320,7 @@
   },
   "https://en.wikipedia.org/wiki/Cinnamon": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-11"
   },
   "https://www.efsa.europa.eu/en/news/efsa-coumarin-cinnamon-and-other-foods": {
     "ok": false,
@@ -329,7 +329,7 @@
   },
   "https://en.wikipedia.org/wiki/Coumarin": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-11"
   },
   "https://www.bfr.bund.de/cm/349/frequently_asked_questions_about_coumarin_in_cinnamon_and_other_foods.pdf": {
     "ok": false,
@@ -941,7 +941,7 @@
   },
   "https://en.wikipedia.org/wiki/Broccoli": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Chlorophyllase": {
     "ok": true,
@@ -1320,7 +1320,7 @@
   },
   "https://en.wikipedia.org/wiki/Banana_bread": {
     "ok": true,
-    "checkedAt": "2026-10-24"
+    "checkedAt": "2026-12-11"
   },
   "https://he.wikipedia.org/wiki/חריימה": {
     "ok": true,
@@ -1328,11 +1328,11 @@
   },
   "https://en.wikipedia.org/wiki/Banana": {
     "ok": true,
-    "checkedAt": "2026-10-24"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Quick_bread": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Viscosity": {
     "ok": true,
@@ -1965,7 +1965,7 @@
   },
   "https://en.wikipedia.org/wiki/Glucosinolate": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Egg_white": {
     "ok": true,
@@ -2206,7 +2206,7 @@
   },
   "https://en.wikipedia.org/wiki/Betanin": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Geosmin": {
     "ok": true,
@@ -2284,7 +2284,7 @@
   },
   "https://en.wikipedia.org/wiki/Borscht": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Israeli_couscous": {
     "ok": true,
@@ -2482,7 +2482,7 @@
   },
   "https://en.wikipedia.org/wiki/Chestnut": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-11"
   },
   "https://he.wikipedia.org/wiki/ג'לאב": {
     "ok": false,
@@ -2495,7 +2495,7 @@
   },
   "https://en.wikipedia.org/wiki/Chiffon_cake": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Mint_julep": {
     "ok": true,
@@ -2524,7 +2524,7 @@
   },
   "https://en.wikipedia.org/wiki/Roasted_chestnut": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wiktionary.org/wiki/جلاب": {
     "ok": true,
@@ -2867,7 +2867,7 @@
   },
   "https://en.wikipedia.org/wiki/Carrot_cake": {
     "ok": true,
-    "checkedAt": "2026-11-02"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Olive_oil_cake": {
     "ok": false,
@@ -2884,7 +2884,7 @@
   },
   "https://en.wikipedia.org/wiki/Yorkshire_pudding": {
     "ok": true,
-    "checkedAt": "2026-11-02"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Steam": {
     "ok": true,
@@ -3103,19 +3103,19 @@
   },
   "https://en.wikipedia.org/wiki/Chicory": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Coffee_substitute": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Indian_filter_coffee": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Broccolini": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-11"
   },
   "https://www.themediterraneandish.com/basbousa-recipe/": {
     "ok": false,
@@ -3684,7 +3684,7 @@
   },
   "https://en.wikipedia.org/wiki/Boiled_egg": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Lahmajun": {
     "ok": true,
@@ -3865,15 +3865,15 @@
   },
   "https://en.wikipedia.org/wiki/Gram_flour": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Burmese_tofu": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Farinata": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Chocolate_milk": {
     "ok": true,
@@ -3976,7 +3976,7 @@
   },
   "https://en.wikipedia.org/wiki/Caf%C3%A9_au_lait": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Chili_powder": {
     "ok": true,
@@ -4001,7 +4001,7 @@
   },
   "https://en.wikipedia.org/wiki/Scalded_milk": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Dubai_chocolate": {
     "ok": true,
@@ -4009,7 +4009,7 @@
   },
   "https://en.wikipedia.org/wiki/White_coffee": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-11"
   },
   "https://fr.wikipedia.org/wiki/Mille-feuille": {
     "ok": true,
@@ -4039,11 +4039,11 @@
   },
   "https://en.wikipedia.org/wiki/Coffee_cherry_tea": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Qishr": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Pistacchio_verde_di_Bronte": {
     "ok": false,
@@ -4068,7 +4068,7 @@
   },
   "https://en.wikipedia.org/wiki/Coffee_bean": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Milk_bread": {
     "ok": true,
@@ -5765,7 +5765,7 @@
   },
   "https://en.wikipedia.org/wiki/Stock_(food)": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-11"
   },
   "https://he.wikipedia.org/wiki/ציר_(מזון)": {
     "ok": true,
@@ -6802,7 +6802,7 @@
   },
   "https://www.bonappetit.com/story/how-to-cook-dried-beans": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-11"
   },
   "https://www.bonappetit.com/story/how-to-cook-beans": {
     "ok": false,
@@ -6922,7 +6922,7 @@
   },
   "https://www.compoundchem.com/2017/10/19/broccoli/": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-11"
   },
   "https://www.cooksillustrated.com/articles/40-the-perfect-chocolate-chip-cookie": {
     "ok": true,
@@ -11797,7 +11797,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/carrot-cake": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Coffee_production_in_Vietnam": {
     "ok": true,
@@ -11835,7 +11835,7 @@
   },
   "https://www.saveur.com/article/recipes/lenas-vegetarian-borscht": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-11"
   },
   "https://www.bbcgoodfood.com/recipes/borscht": {
     "ok": false,
@@ -12032,7 +12032,7 @@
   },
   "https://en.wikipedia.org/wiki/Flódni": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-11"
   },
   "https://he.wikipedia.org/wiki/%D7%A4%D7%A7%D7%90%D7%99%D7%9C%D7%94": {
     "ok": false,
@@ -12214,7 +12214,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -12306,7 +12306,7 @@
   },
   "https://www.tastehungary.com/journal/flodni-the-four-act-pastry/": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-11"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=oolong+tea+processing+review[pt]&retmax=8": {
     "ok": true,
@@ -12941,7 +12941,7 @@
   },
   "https://www.americastestkitchen.com/cooksillustrated/articles/6444-mashed-potatoes-that-break-the-rules": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-11"
   },
   "https://en.wikipedia.org/wiki/Tortelli": {
     "ok": true,
@@ -17453,7 +17453,7 @@
   "https://www.bbcgoodfood.com/recipes/lemon-tart": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-11"
   },
   "https://www.saveur.com/article/Recipes/Dukkah/": {
     "ok": true,
@@ -17472,7 +17472,7 @@
   "https://www.bbcgoodfood.com/recipes/classic-lemon-tart": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-11"
   },
   "https://www.bbcgoodfood.com/recipes/tarte-au-citron": {
     "ok": false,
@@ -17950,11 +17950,11 @@
   },
   "https://www.scientificamerican.com/blog/cocktail-party-physics/pop-goes-the-new-year-popover-science/": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-11"
   },
   "https://www.theregister.com/2008/11/13/perfect_yorkshire_pud/": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-11"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180919": {
     "ok": true,
@@ -17970,7 +17970,7 @@
   },
   "https://extension.psu.edu/garlic-a-powerful-vegetable": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-11"
   },
   "https://hgic.clemson.edu/factsheet/common-pickle-problems/": {
     "ok": true,
@@ -18576,7 +18576,7 @@
   "https://www.kingarthurbaking.com/recipes/ciabatta-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-11"
   },
   "https://www.kingarthurbaking.com/recipes/financiers-recipe": {
     "ok": false,
@@ -18613,7 +18613,7 @@
   "https://www.kingarthurbaking.com/recipes/ciabatta-bread-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-11"
   },
   "https://www.kingarthurbaking.com/recipes/italian-ciabatta-recipe": {
     "ok": false,
@@ -18650,7 +18650,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/rustic-italian-ciabatta-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-11"
   },
   "https://www.bbcgoodfood.com/search?q=avgolemono": {
     "ok": true,
@@ -18768,7 +18768,7 @@
   },
   "https://www.americastestkitchen.com/recipes/5951-beef-empanadas": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-11"
   },
   "https://www.americastestkitchen.com/articles/7155-never-serve-bland-potato-salad-again-triple-season-your-spuds": {
     "ok": true,
@@ -19776,7 +19776,7 @@
   },
   "https://www.americastestkitchen.com/recipes/491-classic-lemon-tart": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-11"
   },
   "https://www.saveur.com/article/Recipes/Pao-de-Queijo/": {
     "ok": true,
@@ -21135,5 +21135,989 @@
   "https://en.wikipedia.org/wiki/Cheese": {
     "ok": true,
     "checkedAt": "2026-12-10"
+  },
+  "https://en.wikipedia.org/wiki/Romanesco_broccoli": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Tequila": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Lager": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Umeshu": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Ajvar": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2722699/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://ich.unesco.org/en/USL/culture-of-ukrainian-borscht-cooking-01852": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni-hungarian-jewish-layered-pastry/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/frequently-asked-questions-about-coumarin-in-cinnamon-and-other-foods/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/recipe/flodni/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://theconversation.com/why-do-cauliflowers-look-so-odd-weve-cracked-the-maths-behind-their-fractal-shape-164246": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/17046133/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bfr.bund.de/cm/349/frequently-asked-questions-about-coumarin-in-cinnamon-and-other-foods.pdf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.npr.org/sections/thesalt/2012/06/27/155838575/chicory-coffee-a-wartime-substitute-thats-still-on-the-menu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.umn.edu/vegetables/growing-broccoli-cauliflower-and-cabbage": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/03/23/how-to-ripen-bananas-for-banana-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Chimichurri": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://centerforagroforestry.org/chestnut-handling-and-storage/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/?s=flodni": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.google.com/search?q=flodni+recipe+nosher": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.wineenthusiast.com/basics/guide-to-tequila/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://duckduckgo.com/html/?q=flodni+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://theconversation.com/search?q=cauliflower+fractal": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/chimichurri": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=chicory+coffee+new+orleans+civil+war+history": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni-hungarian-layered-pastry/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://phys.org/news/2021-07-cauliflower-fractal-shape.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=ajvar+recipe+roasted+peppers+eggplant": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=tzatziki+recipe+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-to-make-flodni/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=tequila+agave+years+harvest+jimador+guide": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.sfgate.com/food/article/The-mysterious-origins-of-chimichurri-3920626.php": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=ajvar+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=ajvar+recipe+roasted+red+peppers+eggplant": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=cascara+coffee+husk+beverage&retmax=15": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=chestnut+Castanea+starch+moisture+composition+review&retmax=15": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=ajvar+recipe+site%3Abbcgoodfood.com+OR+site%3Asaveur.com+OR+site%3Abonappetit.com+OR+site%3Atheguardian.com": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=ajvar+recipe+site%3Aamericastestkitchen.com+OR+site%3Acooking.nytimes.com+OR+site%3Aepicurious.com+OR+site%3A177milkstreet.com": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=tzatziki+recipe+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Abbcgoodfood.com+OR+site%3Adianekochilas.com": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Abbcgoodfood.com+ajvar": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Asaveur.com+ajvar": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Abonappetit.com+ajvar": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Aamericastestkitchen.com+tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=cascara+coffee+cherry+husk+infusion&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Abbcgoodfood.com+tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=broccoli+cooking+boiling+steaming+glucosinolates+loss&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=site%3Adianekochilas.com+tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=chestnut+Castanea+sativa+fruit+nutritional+composition+starch&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=cinnamon+coumarin+cassia+Ceylon+content&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=36230220": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=33993075,17011103,19650196,32036908,22471240": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=36553794,35839721": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=26475130,34813609,38266436,19680836,31372918,22761548,40617844,18197622": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Paris%E2%80%93Brest": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.dianekochilas.com/tzatziki/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.recipetineats.com/tzatziki/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Paris%E2%80%93Brest%E2%80%93Paris": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/ajvar": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/17011103/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9777662/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8610277/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9563741/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/ajvar": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/paris-brest-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/paris-brest": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/paris-brest": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6332246/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.umn.edu/vegetables/growing-broccoli": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/recipes/ajvar/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.tastingtable.com/877787/what-is-ajvar-and-how-do-you-eat-it/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/recipes/paris-brest/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.epicurious.com/recipes/food/views/paris-brest": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/hazelnut-paris-brest-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbc.co.uk/food/recipes/paris-brest_93286": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=BBC+Ajvar+vegan+caviar+of+the+Balkans": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=NPR+Fall+Brings+Red+Peppers+and+Ajvar+Serbian+Salsa": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/search?q=paris+brest": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.theguardian.com/food/2019/jan/31/how-to-make-the-perfect-paris-brest-recipe-felicity-cloake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Ajvar&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Tzatziki&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Umeshu&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Lager&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbc.com/travel/article/20220417-ajvar-the-vegan-caviar-of-the-balkans": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/romanesco": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.npr.org/templates/story/story.php?storyId=6430271": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/34244409/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/21873232/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3167505/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=America%27s+Test+Kitchen+tzatziki+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=Cook%27s+Illustrated+tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=americastestkitchen+tzatziki": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=tzatziki+sauce+americastestkitchen.com+recipes": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/tzatziki-sauce-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.choya.co.jp/en/philosophy/history/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.jstage.jst.go.jp/article/jhej1987/48/4/48_4_295/_article/-char/en": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Prunus_mume": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.justonecookbook.com/how-to-make-umeshu/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Agave_tequilana": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=smithsonianmag+tequila+agave+jimador": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=npr+tequila+blue+agave+jalisco": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=tequila+worm+myth+mezcal+gusano+article": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://whc.unesco.org/en/list/1209/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://hgic.clemson.edu/factsheet/broccoli/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.greatbritishchefs.com/recipes/paris-brest-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://hort.purdue.edu/newcrop/CropFactSheets/chicory.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=chickpea+flour+besan+gluten-free+protein+review&retmax=8&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=Cichorium+intybus+coffee+substitute+roasted+root+review+inulin+lactucin&retmax=8&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.tasteofhome.com/recipes/paris-brest/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/socca-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.ncausa.org/about-coffee/coffee-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/socca": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://cafedumonde.com/history/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://jamiegeller.com/recipes/flodni/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kosher.com/recipe/flodni-9097": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=9654780,9777616,9873839,8750499,12071692,8542349,11296214,12470096": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12174007,11944710,8005178,3860133,5745685,4274826,9476815": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=flodni+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=flodni%20recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.jewishfoodsociety.org/recipes/flodni": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.jewishfoodsociety.org/recipes/hungarian-flodni": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni-hamantaschen/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/glossary/romanesco-glossary": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/glossary/romanesco": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/flodni-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/ciabatta": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/lemon-tart-0": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/best-yorkshire-puddings": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/yorkshire-pudding-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.americastestkitchen.com/recipes/paris-brest": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=flodni&per_page=20": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://jamiegeller.com/wp-json/wp/v2/search?search=flodni&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=flodni%20recipe&per_page=20&subtype=nosher": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.cnrs.fr/en/press/cauliflowers-reveal-secret-their-fractal-shape": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12174007/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22chickpea+flour%22+gluten-free+protein+fibre+composition+review&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=6213115,9901337,8348039,10416885,8774402,6560399,12428394,9007306,10815016,7468724": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=fl%C3%B3dni&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/search?search=hungarian%20layered&per_page=15": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.sciencenews.org/article/cauliflower-romanesco-fractal-shape-genes-plant-biology": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/glossary/gram-flour-glossary": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8774402/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.choya.co.jp/en/philosophy/process/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.smithsonianmag.com/smart-news/scientists-uncover-mystery-behind-cauliflowers-fractal-shapes-180978175/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.choya.co.jp/en/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/amp/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/recipes/burmese-chickpea-tofu/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/recipes/socca/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/flodni-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.epicurious.com/recipes/food/views/flodni": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/recipes/cafe-au-lait/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.newscientist.com/article/2283286-we-finally-know-how-cauliflowers-get-their-weird-fractal-shapes/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=romanesco+cauliflower+fractal+meristem+2021": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=romanesco+fractal+cauliflower+meristem+Science+2021": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/test-kitchen/ingredients/article/from-the-market-romanesco": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=cauliflower+fractal+shape+%22floral+gene+networks%22+news": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.saveur.com/article/recipes/new-orleans-cafe-au-lait/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.americastestkitchen.com/recipes/cafe-au-lait": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/cafe-au-lait": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/roasted-garlic": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.americastestkitchen.com/articles/how-to-roast-garlic": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=%D7%A8%D7%95%D7%9E%D7%A0%D7%A1%D7%A7%D7%95+%D7%A2%D7%95%D7%A0%D7%94+%D7%97%D7%95%D7%A8%D7%A3": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/roasted-garlic-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/types-of-coffee": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.ncausa.org/about-coffee/history-of-coffee": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.kingarthurbaking.com/recipes/beignets-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Butternut_squash": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=butternut+squash+curing+storage+starch+sugar+extension": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.umn.edu/vegetables/growing-squash-and-pumpkins": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.psu.edu/harvesting-and-storing-winter-squash": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.usu.edu/yardandgarden/research/winter-squash-in-the-garden": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.epicurious.com/recipes/food/views/roasted-garlic-354003": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=winter+squash+curing+butternut+storage+site%3Aedu": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/how-to-roast-garlic": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=butternut+squash+harvest+storage+sweeter+starch+extension+university": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.epicurious.com/expert-advice/how-to-roast-garlic-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://html.duckduckgo.com/html/?q=roasted+garlic+whole+head+recipe+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-roast-garlic": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/roasted-garlic": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://extension.umn.edu/vegetables/growing-pumpkins-and-winter-squash": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://hgic.clemson.edu/factsheet/squash/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Miraculin": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/how-to-cut-butternut-squash": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=Human+sweet+taste+receptor+mediates+acid-induced+sweetness+of+miraculin": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Slow_cooker": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=butternut%20squash%20curing%20storage&setlang=en": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=miraculin%20sweet%20receptor%20acid%20PNAS&setlang=en": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bing.com/search?q=sun-dried%20tomatoes%20history%20umami&setlang=en": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://search.marginalia.nu/search?query=miraculin": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.myjewishlearning.com/the-nosher/the-jewish-history-of-the-slow-cooker/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.smithsonianmag.com/innovation/history-slow-cooker-180977870/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Irving_Naxon": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Synsepalum_dulcificum": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.nature.com/articles/srep22807": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3189030/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.theguardian.com/world/2005/nov/25/japan.justinmccurry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://edition.cnn.com/2009/HEALTH/03/25/miracle.fruit/index.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.cnn.com/2009/HEALTH/03/25/miracle.fruit/index.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Synsepalum_dulcificum&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Miraculin&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Butternut_squash&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Sun-dried_tomato&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Winter_squash&format=json&ellimit=200": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.theguardian.com/world/2005/nov/25/japan.foodanddrink": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://crfg.org/homepage/library/fruitfacts/miracle-fruit/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.johnnyseeds.com/growers-library/vegetables/winter-squash-eating-guide.html": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.farmersweekly.co.za/crops/vegetables/the-strange-history-of-the-butternut/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.johnnyseeds.com/growers-library/vegetables/squash/butternut-winter-squash-key-growing-information.html": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.johnnyseeds.com/growers-library/vegetables/squash/winter-squash-eating-experience.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.cnet.com/home/kitchen-and-household/from-humble-to-high-tech-a-slow-cooker-history/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A8%D7%95%D7%9E%D7%A0%D7%A1%D7%A7%D7%95": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Sun-dried_tomato": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.valleysun.com/our-process/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.denverpost.com/2010/11/17/sun-dried-tomatoes-defy-hip-shooting/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.umamiinfo.com/richfood/": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.umamiinfo.com/richfood/foodstuff/tomato.php": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/sun-dried-tomatoes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/story/how-to-make-chicken-stock": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/chicken-stock": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.bonappetit.com/recipe/homemade-chicken-stock": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Broth": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Dashi": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://en.wikipedia.org/wiki/Potato_cooking": {
+    "ok": true,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.umamiinfo.com/richfood/foodstuff/kombu.php": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
+  },
+  "https://www.johnnyseeds.com/growers-library/vegetables/squash/winter-squash-curing-storage-chart.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-11"
   }
 }

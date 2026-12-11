@@ -128,5 +128,14 @@
       "Preservation and microbial-safety claims need explicit support per the guide; fixing would require rewriting the headline, dek, a body paragraph and the quiz.",
       "The ICARDA source is framed as showing jameed is microbe-hostile, but its abstract highlights health risks (antibiotic residues in 50.65% of samples) and large variation in dry matter (73-92%), which the topic omits."
     ]
+  },
+  "empanadas.recipe": {
+    "date": "2026-12-11",
+    "name": "אמפנדס (מתכון)",
+    "reasons": [
+      "24 ingredients, double the guide's 4-12 limit; cannot be fixed by a small edit, needs a simpler source recipe",
+      "4-hour, two-component recipe relying on masa harina and vodka is not home-cook friendly for the audience",
+      "Hebrew uses the non-word 'פעמו'/'פעימות' for food-processor pulses (steps 1 and 5)"
+    ]
   }
 }

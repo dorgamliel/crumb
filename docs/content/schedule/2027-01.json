@@ -1,0 +1,49 @@
+{
+  "2027-01-01": {
+    "morning": {
+      "title": "בוקר של סקרנות.",
+      "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
+      "topics": [
+        "air-fryer",
+        "millet",
+        "parboiling",
+        "boza",
+        "galette-des-rois",
+        "carob",
+        "sahlab",
+        "hot-chocolate"
+      ],
+      "quiz": "millet"
+    },
+    "afternoon": {
+      "title": "באמצע היום.",
+      "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
+      "topics": [
+        "parsnip",
+        "room-temperature-ingredients",
+        "parchment-paper",
+        "jerusalem-artichoke",
+        "dill",
+        "lubia",
+        "pasta-e-fagioli",
+        "minestrone"
+      ],
+      "quiz": "room-temperature-ingredients"
+    },
+    "evening": {
+      "title": "ערב רגוע.",
+      "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
+      "topics": [
+        "cafe-de-olla",
+        "double-frying",
+        "crispiness",
+        "harira",
+        "lentil-soup",
+        "split-pea-soup",
+        "radicchio",
+        "lettuce"
+      ],
+      "quiz": "cafe-de-olla"
+    }
+  }
+}

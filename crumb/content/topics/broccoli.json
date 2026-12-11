@@ -72,10 +72,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Glucosinolate",
       "supports": "גלוקוזינולטים מכילי גופרית נותנים מרירות אופיינית לירקות מצליבים"
+    },
+    {
+      "title": "Growing broccoli in home gardens",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/vegetables/growing-broccoli",
+      "supports": "קוטפים את הראש כשהוא עוד צפוף, לפני שניצני הפרחים נפתחים"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-11",
   "addedAt": "2026-11-03",
   "keywords": [
     "ברוקוליני",
@@ -96,7 +102,7 @@
       "שום דבר, בכל שיטת בישול הם נשארים"
     ],
     "correct": 0,
-    "explanation": "בישול במים מוריד הרבה מהגלוקוזינולטים, בעוד שאידוי, הקפצה ומיקרוגל כמעט לא משנים את כמותם. מכיוון שהם אחראים לחלק גדול מהמרירות, ברוקולי מבושל במים יוצא בדרך כלל עדין יותר."
+    "explanation": "בישול במים מוריד הרבה מהגלוקוזינולטים, בעוד שאידוי, הקפצה ומיקרוגל כמעט לא משנים את כמותם. מכיוון שהם אחראים לחלק גדול מהמרירות, ברוקולי מבושל במים נוטה לצאת עדין יותר."
   },
   "angles": {
     "compare": {

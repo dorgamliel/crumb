@@ -85,11 +85,6 @@
     "kind": "drinks"
   },
   {
-    "id": "lager",
-    "name": "לאגר",
-    "kind": "drinks"
-  },
-  {
     "id": "teiglach",
     "name": "טייגלך",
     "kind": "baking"
@@ -145,11 +140,6 @@
     "kind": "techniques"
   },
   {
-    "id": "slow-cooker",
-    "name": "סיר בישול איטי",
-    "kind": "techniques"
-  },
-  {
     "id": "oven-thermometer",
     "name": "מדחום תנור",
     "kind": "techniques"
@@ -158,16 +148,6 @@
     "id": "rice-cooker",
     "name": "סיר אורז",
     "kind": "techniques"
-  },
-  {
-    "id": "ajvar",
-    "name": "איוואר",
-    "kind": "dishes"
-  },
-  {
-    "id": "tzatziki",
-    "name": "צזיקי",
-    "kind": "dishes"
   },
   {
     "id": "pan-con-tomate",
@@ -185,16 +165,6 @@
     "kind": "dishes"
   },
   {
-    "id": "chimichurri",
-    "name": "צ׳ימיצ׳ורי",
-    "kind": "dishes"
-  },
-  {
-    "id": "paris-brest",
-    "name": "פריז ברסט",
-    "kind": "baking"
-  },
-  {
     "id": "mochi",
     "name": "מוצ׳י",
     "kind": "baking"
@@ -208,31 +178,6 @@
     "id": "monkey-bread",
     "name": "לחם קופים",
     "kind": "baking"
-  },
-  {
-    "id": "yorkshire-pudding",
-    "name": "יורקשייר פודינג",
-    "kind": "baking"
-  },
-  {
-    "id": "miracle-berry",
-    "name": "פרי הנס",
-    "kind": "science"
-  },
-  {
-    "id": "cold-water-start",
-    "name": "התחלה במים קרים",
-    "kind": "science"
-  },
-  {
-    "id": "tequila",
-    "name": "טקילה",
-    "kind": "drinks"
-  },
-  {
-    "id": "umeshu",
-    "name": "יין שזיפים יפני",
-    "kind": "drinks"
   },
   {
     "id": "bananas",
@@ -250,16 +195,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "romanesco",
-    "name": "רומנסקו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "sun-dried-tomatoes",
-    "name": "עגבניות מיובשות",
-    "kind": "ingredients"
-  },
-  {
     "id": "canned-tomatoes",
     "name": "עגבניות משומרות",
     "kind": "ingredients"
@@ -267,11 +202,6 @@
   {
     "id": "grapes",
     "name": "ענבים",
-    "kind": "ingredients"
-  },
-  {
-    "id": "butternut-squash",
-    "name": "דלעת ערמונים",
     "kind": "ingredients"
   },
   {
@@ -287,11 +217,6 @@
   {
     "id": "massaging-kale",
     "name": "עיסוי קייל",
-    "kind": "techniques"
-  },
-  {
-    "id": "roasting-garlic",
-    "name": "צליית שום שלם",
     "kind": "techniques"
   }
 ]

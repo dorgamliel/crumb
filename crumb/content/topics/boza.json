@@ -6,7 +6,18 @@
   "kind": "drinks",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "boza",
+    "width": 1280,
+    "height": 1920,
+    "alt": "כוסות בוזה סמיכה עם קינמון וגרגרי חומוס קלויים",
+    "credit": {
+      "author": "Чакаровска",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=64450831"
+    }
+  },
   "season": [
     11,
     12,
