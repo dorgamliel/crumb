@@ -90,38 +90,13 @@
     "kind": "baking"
   },
   {
-    "id": "pumpkin-seeds",
-    "name": "גרעיני דלעת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "ice-dilution",
-    "name": "קרח שמדלל משקה",
-    "kind": "science"
-  },
-  {
     "id": "mufleta",
     "name": "מופלטה",
     "kind": "baking"
   },
   {
-    "id": "egg-substitutes",
-    "name": "תחליפי ביצה באפייה",
-    "kind": "baking"
-  },
-  {
     "id": "mojito",
     "name": "מוחיטו",
-    "kind": "drinks"
-  },
-  {
-    "id": "espresso-martini",
-    "name": "אספרסו מרטיני",
-    "kind": "drinks"
-  },
-  {
-    "id": "cold-foam",
-    "name": "קולד פום",
     "kind": "drinks"
   },
   {
@@ -135,24 +110,9 @@
     "kind": "techniques"
   },
   {
-    "id": "garlic-press",
-    "name": "מגרסת שום",
-    "kind": "techniques"
-  },
-  {
     "id": "oven-thermometer",
     "name": "מדחום תנור",
     "kind": "techniques"
-  },
-  {
-    "id": "rice-cooker",
-    "name": "סיר אורז",
-    "kind": "techniques"
-  },
-  {
-    "id": "pan-con-tomate",
-    "name": "פן קון טומטה",
-    "kind": "dishes"
   },
   {
     "id": "bruschetta",
@@ -160,29 +120,9 @@
     "kind": "dishes"
   },
   {
-    "id": "guacamole",
-    "name": "גואקמולה",
-    "kind": "dishes"
-  },
-  {
-    "id": "mochi",
-    "name": "מוצ׳י",
-    "kind": "baking"
-  },
-  {
-    "id": "thumbprint-cookies",
-    "name": "עוגיות טביעת אגודל",
-    "kind": "baking"
-  },
-  {
     "id": "monkey-bread",
     "name": "לחם קופים",
     "kind": "baking"
-  },
-  {
-    "id": "bananas",
-    "name": "בננות",
-    "kind": "ingredients"
   },
   {
     "id": "green-beans",
@@ -190,24 +130,9 @@
     "kind": "ingredients"
   },
   {
-    "id": "peas",
-    "name": "אפונה",
-    "kind": "ingredients"
-  },
-  {
-    "id": "canned-tomatoes",
-    "name": "עגבניות משומרות",
-    "kind": "ingredients"
-  },
-  {
     "id": "grapes",
     "name": "ענבים",
     "kind": "ingredients"
-  },
-  {
-    "id": "bread-knife",
-    "name": "סכין לחם",
-    "kind": "techniques"
   },
   {
     "id": "microplane",
@@ -218,5 +143,290 @@
     "id": "massaging-kale",
     "name": "עיסוי קייל",
     "kind": "techniques"
+  },
+  {
+    "id": "blood-orange",
+    "name": "תפוז דם",
+    "kind": "ingredients"
+  },
+  {
+    "id": "green-garlic",
+    "name": "שום ירוק",
+    "kind": "ingredients"
+  },
+  {
+    "id": "green-chickpeas",
+    "name": "חומוס ירוק",
+    "kind": "ingredients"
+  },
+  {
+    "id": "lime",
+    "name": "ליים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "chives",
+    "name": "עירית",
+    "kind": "ingredients"
+  },
+  {
+    "id": "horseradish",
+    "name": "חזרת",
+    "kind": "ingredients"
+  },
+  {
+    "id": "cherimoya",
+    "name": "אנונה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "bergamot",
+    "name": "ברגמוט",
+    "kind": "ingredients"
+  },
+  {
+    "id": "goat-cheese",
+    "name": "גבינת עיזים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "kneidlach",
+    "name": "קניידלך",
+    "kind": "dishes"
+  },
+  {
+    "id": "mina",
+    "name": "מינה",
+    "kind": "dishes"
+  },
+  {
+    "id": "shepherds-pie",
+    "name": "פאי רועים",
+    "kind": "dishes"
+  },
+  {
+    "id": "bissara",
+    "name": "ביסארה",
+    "kind": "dishes"
+  },
+  {
+    "id": "biryani",
+    "name": "ביריאני",
+    "kind": "dishes"
+  },
+  {
+    "id": "fondue",
+    "name": "פונדו",
+    "kind": "dishes"
+  },
+  {
+    "id": "ash-reshteh",
+    "name": "אש רשטה",
+    "kind": "dishes"
+  },
+  {
+    "id": "imam-bayildi",
+    "name": "אימאם באילדי",
+    "kind": "dishes"
+  },
+  {
+    "id": "sutlach",
+    "name": "סוטלאץ׳",
+    "kind": "dishes"
+  },
+  {
+    "id": "onigiri",
+    "name": "אוניגירי",
+    "kind": "dishes"
+  },
+  {
+    "id": "bean-gas",
+    "name": "קטניות וגזים",
+    "kind": "science"
+  },
+  {
+    "id": "boil-over",
+    "name": "סיר שגולש",
+    "kind": "science"
+  },
+  {
+    "id": "next-day-stew",
+    "name": "תבשיל שטעים יותר למחרת",
+    "kind": "science"
+  },
+  {
+    "id": "cake-doming",
+    "name": "עוגה שמתרוממת באמצע",
+    "kind": "science"
+  },
+  {
+    "id": "skunked-beer",
+    "name": "בירה שנפגעה מאור",
+    "kind": "science"
+  },
+  {
+    "id": "tomatoes-in-fridge",
+    "name": "עגבניות במקרר",
+    "kind": "science"
+  },
+  {
+    "id": "nucleation",
+    "name": "איך נוצרות בועות",
+    "kind": "science"
+  },
+  {
+    "id": "airplane-food-taste",
+    "name": "הטעם של אוכל במטוס",
+    "kind": "science"
+  },
+  {
+    "id": "garlic-breath",
+    "name": "ריח שום מהפה",
+    "kind": "science"
+  },
+  {
+    "id": "wine-and-fish",
+    "name": "יין אדום ודגים",
+    "kind": "science"
+  },
+  {
+    "id": "kvass",
+    "name": "קוואס",
+    "kind": "drinks"
+  },
+  {
+    "id": "mead",
+    "name": "יין דבש",
+    "kind": "drinks"
+  },
+  {
+    "id": "margarita",
+    "name": "מרגריטה",
+    "kind": "drinks"
+  },
+  {
+    "id": "old-fashioned",
+    "name": "אולד פאשנד",
+    "kind": "drinks"
+  },
+  {
+    "id": "cabernet-sauvignon",
+    "name": "קברנה סוביניון",
+    "kind": "drinks"
+  },
+  {
+    "id": "samovar",
+    "name": "סמובר",
+    "kind": "drinks"
+  },
+  {
+    "id": "sugarcane-juice",
+    "name": "מיץ קני סוכר",
+    "kind": "drinks"
+  },
+  {
+    "id": "raspberry-syrup",
+    "name": "מיץ פטל",
+    "kind": "drinks"
+  },
+  {
+    "id": "hafuch",
+    "name": "הפוך",
+    "kind": "drinks"
+  },
+  {
+    "id": "instant-coffee",
+    "name": "קפה נמס",
+    "kind": "drinks"
+  },
+  {
+    "id": "toaster-oven",
+    "name": "טוסטר אובן",
+    "kind": "techniques"
+  },
+  {
+    "id": "electric-kettle",
+    "name": "קומקום חשמלי",
+    "kind": "techniques"
+  },
+  {
+    "id": "shabbat-hot-plate",
+    "name": "פלטת שבת",
+    "kind": "techniques"
+  },
+  {
+    "id": "vegetable-peeler",
+    "name": "קולפן",
+    "kind": "techniques"
+  },
+  {
+    "id": "toasting-rice",
+    "name": "קליית אורז לפני בישול",
+    "kind": "techniques"
+  },
+  {
+    "id": "docking",
+    "name": "ניקוב בצק",
+    "kind": "techniques"
+  },
+  {
+    "id": "salt-crust",
+    "name": "אפייה בקרום מלח",
+    "kind": "techniques"
+  },
+  {
+    "id": "one-pot-pasta",
+    "name": "פסטה בסיר אחד",
+    "kind": "techniques"
+  },
+  {
+    "id": "socca",
+    "name": "סוקה",
+    "kind": "baking"
+  },
+  {
+    "id": "coconut-macaroons",
+    "name": "עוגיות קוקוס",
+    "kind": "baking"
+  },
+  {
+    "id": "fruitcake",
+    "name": "עוגת פירות יבשים",
+    "kind": "baking"
+  },
+  {
+    "id": "taboon",
+    "name": "לחם טאבון",
+    "kind": "baking"
+  },
+  {
+    "id": "bao",
+    "name": "באו",
+    "kind": "baking"
+  },
+  {
+    "id": "opera-cake",
+    "name": "עוגת אופרה",
+    "kind": "baking"
+  },
+  {
+    "id": "tres-leches",
+    "name": "טרס לצ׳ס",
+    "kind": "baking"
+  },
+  {
+    "id": "waffles",
+    "name": "וופלים",
+    "kind": "baking"
+  },
+  {
+    "id": "dabo",
+    "name": "דאבו",
+    "kind": "baking"
+  },
+  {
+    "id": "pide",
+    "name": "פידה",
+    "kind": "baking"
   }
 ]

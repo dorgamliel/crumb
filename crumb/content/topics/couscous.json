@@ -62,6 +62,12 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Ptitim",
       "supports": "פיתוח הפתיתים ב־1953 כתחליף לאורז, דחיסה דרך תבנית וקלייה"
+    },
+    {
+      "title": "Knowledge, know-how and practices pertaining to the production and consumption of couscous",
+      "publisher": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602",
+      "supports": "ההכרה ב־2020 במסורות הקוסקוס של אלג׳יריה, מאוריטניה, מרוקו ותוניסיה; סולת שמגולגלת ביד ומבושלת באדים"
     }
   ],
   "status": "auto-checked",
@@ -81,7 +87,7 @@
     "question": "מה מבדיל קוסקוס מסורתי מפסטה?",
     "options": [
       "קוסקוס עשוי מתירס ופסטה מחיטה",
-      "גרגירי הקוסקוס מגולגלים מסולת ולא נדחסים דרך תבנית",
+      "הקוסקוס מגולגל מסולת ולא נדחס דרך תבנית",
       "קוסקוס לא מכיל עמילן",
       "קוסקוס מבשלים תמיד במים רותחים כמו פסטה"
     ],

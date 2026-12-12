@@ -113,7 +113,7 @@
   },
   "https://en.wikipedia.org/wiki/Gelatin": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Pectin": {
     "ok": true,
@@ -169,7 +169,7 @@
   },
   "https://en.wikipedia.org/wiki/Braising": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Food_browning": {
     "ok": true,
@@ -358,7 +358,7 @@
   },
   "https://en.wikipedia.org/wiki/Cumin": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Turkish_coffee": {
     "ok": true,
@@ -378,7 +378,7 @@
   },
   "https://en.wikipedia.org/wiki/Tempering_(spices)": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Sautéing": {
     "ok": true,
@@ -509,7 +509,7 @@
   },
   "https://en.wikipedia.org/wiki/Coriander": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Flavor": {
     "ok": true,
@@ -541,11 +541,11 @@
   },
   "https://en.wikipedia.org/wiki/Date_palm": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-12"
   },
   "https://he.wikipedia.org/wiki/תמר_מצוי": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Table_olive": {
     "ok": true,
@@ -801,7 +801,7 @@
   },
   "https://en.wikipedia.org/wiki/Collagen": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Agar": {
     "ok": true,
@@ -937,7 +937,7 @@
   },
   "https://en.wikipedia.org/wiki/Pea": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Broccoli": {
     "ok": true,
@@ -1041,11 +1041,11 @@
   },
   "https://en.wikipedia.org/wiki/Couscous": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Ptitim": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Halloumi": {
     "ok": true,
@@ -1328,7 +1328,7 @@
   },
   "https://en.wikipedia.org/wiki/Banana": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Quick_bread": {
     "ok": true,
@@ -2186,7 +2186,7 @@
   },
   "https://en.wikipedia.org/wiki/Coffee_roasting": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Surfactant": {
     "ok": true,
@@ -2634,7 +2634,7 @@
   },
   "https://en.wikipedia.org/wiki/Clove": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Coconut": {
     "ok": true,
@@ -2688,7 +2688,7 @@
   },
   "https://he.wikipedia.org/wiki/ציפורן_(תבלין)": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-12"
   },
   "https://he.wikipedia.org/wiki/קישוא": {
     "ok": true,
@@ -3473,7 +3473,7 @@
   },
   "https://en.wikipedia.org/wiki/Cortado": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Saponin": {
     "ok": true,
@@ -3877,11 +3877,11 @@
   },
   "https://en.wikipedia.org/wiki/Chocolate_milk": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Carrageenan": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-12"
   },
   "https://foodcrumbles.com/science-chocolate-milk-prevent-sedimentation/": {
     "ok": false,
@@ -3936,7 +3936,7 @@
   },
   "https://en.wikipedia.org/wiki/Chili_con_carne": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Pickling": {
     "ok": true,
@@ -3980,7 +3980,7 @@
   },
   "https://en.wikipedia.org/wiki/Chili_powder": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Pistachio_paste": {
     "ok": false,
@@ -4111,7 +4111,7 @@
   },
   "https://en.wikipedia.org/wiki/Garlic_press": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.americastestkitchen.com/articles/1467-the-best-way-to-peel-garlic": {
     "ok": false,
@@ -7274,15 +7274,15 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=1": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=2": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Grape_juice": {
     "ok": true,
@@ -7290,11 +7290,11 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=3": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=4": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.kingarthurbaking.com/blog/2023/02/08/how-to-melt-chocolate": {
     "ok": true,
@@ -10669,7 +10669,7 @@
   },
   "https://en.wikipedia.org/wiki/Pepita": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-12"
   },
   "https://app.ckbk.com/search?q=yogurt%20curdling": {
     "ok": true,
@@ -14070,7 +14070,7 @@
   "https://www.bbcgoodfood.com/recipes/shortcrust-pastry": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-12"
   },
   "https://perfectdailygrind.com/2020/03/what-is-an-americano/": {
     "ok": false,
@@ -14411,7 +14411,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2021/01/21/guide-for-substituting-eggs-best-egg-replacers": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Kasha_varnishkes": {
     "ok": true,
@@ -14476,7 +14476,7 @@
   },
   "https://annex.exploratorium.edu/cooking/icooks/2-1-03article.html": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-12"
   },
   "https://en.wikipedia.org/wiki/Blondie_(confection)": {
     "ok": true,
@@ -18190,7 +18190,7 @@
   },
   "https://www.americastestkitchen.com/articles/6122-how-to-turn-canned-tomatoes-into-the-tomato-iest-soup": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-12"
   },
   "https://fieldreport.caes.uga.edu/publications/C1373/pectin-for-home-food-preservation/": {
     "ok": true,
@@ -19868,7 +19868,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/pastry-cream-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-12"
   },
   "https://www.livescience.com/17046-plate-color-flavor-psychology.html": {
     "ok": true,
@@ -20247,7 +20247,7 @@
   },
   "https://www.americastestkitchen.com/taste-tests/1942": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-12"
   },
   "https://omsi.edu/explore/color-changing-chemistry": {
     "ok": true,
@@ -22119,5 +22119,604 @@
     "ok": false,
     "status": 404,
     "checkedAt": "2026-12-11"
+  },
+  "https://www.bbcgoodfood.com/recipes/tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/ultimate-tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/matzo-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/homemade-matzo-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/tiramisu-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/recipe/tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/recipe/classic-tiramisu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/recipes/6781-tiramisu": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/crackers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/homemade-crackers": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/search?query=matzo": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/recipe/homemade-matzo": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/recipe/matzo": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.epicurious.com/recipes/food/views/homemade-matzo": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/matzo-crackers-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/matzoh-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/homemade-matzoh-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-to-make-homemade-matzah/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/light-and-crisp-olive-oil-crackers-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/crunchy-crackers-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/thin-wheat-crackers-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/basic-shortcrust-pastry": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/sweet-shortcrust-pastry": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Mochi": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=mochi+daifuku+recipe+site%3Akingarthurbaking.com+OR+site%3Aamericastestkitchen.com+OR+site%3Abonappetit.com+OR+site%3Aepicurious.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://he.wikipedia.org/wiki/בננה": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=daifuku+mochi+recipe+site%3Aamericastestkitchen.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=daifuku+mochi+recipe+site%3Abonappetit.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=daifuku+mochi+recipe+site%3Aepicurious.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=daifuku+mochi+recipe+site%3Akingarthurbaking.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/articles/2422-why-dilution-is-key-to-chilling-drinks": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.justonecookbook.com/daifuku/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=mochi+site%3Akingarthurbaking.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=mochi+site%3Aamericastestkitchen.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=mochi+recipe+site%3Abonappetit.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=mochi+site%3Aepicurious.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=thumbprint+cookies+site%3Akingarthurbaking.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=thumbprint+cookies+site%3Aamericastestkitchen.com": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/thumbprint-cookies-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/jam-thumbprints-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/raspberry-thumbprints-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/mochi-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/recipes/daifuku-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Thumbprint_cookie": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Bread_knife": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Canned_tomato": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=canned+tomatoes+whole+vs+diced+calcium+chloride+americastestkitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=bon+appetit+canned+tomatoes+guide+whole+peeled": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://html.duckduckgo.com/html/?q=canned+diced+tomatoes+calcium+chloride+whole+tomatoes+test+kitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=%22Before+You+Reach+for+a+Can+of+Diced+Tomatoes%22": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=americastestkitchen+canned+whole+tomatoes+taste+test": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=bonappetit+best+canned+tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=seriouseats+canned+tomatoes+calcium+chloride+diced": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=Canned+Tomatoes+Explained+Sichynsky": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=food52+diced+tomatoes+calcium+chloride": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=san+marzano+DOP+canned+tomatoes+fake": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=whole+peeled+tomatoes+better+than+diced+why": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.saveur.com/classic-guacamole-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/9627-classic-guacamole": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=diced+tomatoes+calcium+chloride+why+they+never+break+down": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=San+Marzano+tomatoes+DOP+label": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=best+whole+peeled+tomatoes+taste+test": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bing.com/search?q=serrated+bread+knife+review+test+kitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/search?q=canned+tomatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://hort.purdue.edu/newcrop/morton/date.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.tsl.texas.gov/ref/abouttx/symbols.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://flavourjournal.biomedcentral.com/articles/10.1186/2044-7248-1-8": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/canned-tomato-questions-answered": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/all-your-canned-tomato-questions-answered": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/canned-tomatoes-questions-answered": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/canned-tomatoes-faq": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/whole-peeled-tomatoes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/only-canned-tomatoes-you-should-buy": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/canned-tomatoes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.exploratorium.edu/cooking/meat/INT-what-is-meat-collagen.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/articles/shaken-vs-stirred": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/7914-shaken-vs-stirred": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Guacamole": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/CULTURAL/peaharvest.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/San_Marzano_tomato": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Rice_cooker": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://spectrum.ieee.org/toshiba-rice-cooker": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/search?q=bread+knife": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/search?query=bread%20knife": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/best-bread-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/serrated-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/bread-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/best-serrated-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/best-bread-knives": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/gallery/best-bread-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/gallery/best-bread-knives": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/serrated-knife-to-end-all-serrated-knives": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/best-budget-bread-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/mac-serrated-knife": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.justonecookbook.com/wprm_print/daifuku": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://japanesecooking101.com/daifuku-mochi-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/search?q=mochi": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/how-tos/6365-the-truth-about-braising": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10742440/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/recipe/mochi-covered-strawberries": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://baristamagazine.com/misunderstood-coffee-drinks-the-cortado": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bonappetit.com/story/what-is-mochi": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5516072": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/articles/271-how-to-mince-garlic": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3210012": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.aramcoworld.com/articles/2020/spice-migrations-cumin": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.aramcoworld.com/articles/2021/spice-migrations-cloves": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://spices.res.in/products/spices/clove.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/jam-thumbprint-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/jam-drops": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.bbcgoodfood.com/recipes/thumbprint-cookies": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kingarthurbaking.com/blog/2019/12/11/thumbprint-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://spices.res.in/products/spices/cumin.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3210012/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.mako.co.il/food-recipes/recipes_column-soups/Recipe-0766c4c41098161006.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.ynet.co.il/food/article/4186475": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/recipes/14134-pa-amb-tomaquet-catalan-tomato-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/articles/3482-catalonia-s-anytime-snack": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Pa_amb_tomàquet": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://he.wikipedia.org/wiki/אפונה_תרבותית": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://he.wikipedia.org/wiki/אפונת_הגינה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Egg_substitutes": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Egg_substitute": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.kalanit.org.il/אפוני-הבר-של-ישראל-והלבאנט/?print=pdf": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/725/espresso-martini": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://fortune.com/2018/04/17/starbucks-wants-its-new-cold-foam-to-be-the-next-pumpkin-spice-latte": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/how_tos/6454-frothing-extra-foamy-milk": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://sprudge.com/what-is-cold-foam-216265.html": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.gcca.org/commodity/bananas-0": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://saveur.com/story/food/styrian-pumpkin-seeds": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2018-10-18-save-seeds": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://eat-move-save.extension.illinois.edu/eat/recipes/roasted-pumpkin-seeds": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/how-tos/5863-making-bananas-last": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://www.americastestkitchen.com/how-tos/5746-the-best-way-to-ripen-bananas": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
+  },
+  "https://punchdrink.com/articles/how-espresso-martini-became-modern-classic-cocktail-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-12"
   }
 }

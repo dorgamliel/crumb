@@ -67,6 +67,12 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Carrageenan",
       "supports": "קרגינן מופק מאצות אדומות, נקשר לחלבוני מזון ומשמש להסמכה ולייצוב במוצרי חלב ובשוקו"
+    },
+    {
+      "title": "Optimization of Sugar Replacement with Date Syrup in Prebiotic Chocolate Milk Using Response Surface Methodology",
+      "publisher": "Korean Journal for Food Science of Animal Resources, דרך PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5516072",
+      "supports": "חלקיקי קקאו שוקעים בשוקו; קרגינן, בכמות קטנה מאוד, נקשר לקזאין שבחלב, יוצר ג׳ל ומקטין את השקיעה"
     }
   ],
   "status": "auto-checked",
@@ -83,10 +89,10 @@
     "שוקו בשקית"
   ],
   "quiz": {
-    "question": "למה בשוקו קנוי אין בדרך כלל שכבת קקאו בתחתית?",
+    "question": "למה בחלק מסוגי השוקו הקנוי אין שכבת קקאו בתחתית?",
     "options": [
       "כי הקקאו בו מתמוסס לגמרי בחלב",
-      "כי חומר מסמיך יוצר בחלב ג׳ל חלש שמחזיק את חלקיקי הקקאו",
+      "כי חומר מסמיך יוצר בחלב ג׳ל חלש שמחזיק את הקקאו",
       "כי מוסיפים לו הרבה יותר סוכר",
       "כי שומרים אותו קר מאוד, והקור עוצר את השקיעה"
     ],

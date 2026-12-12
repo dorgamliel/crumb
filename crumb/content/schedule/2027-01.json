@@ -7,11 +7,11 @@
         "air-fryer",
         "millet",
         "parboiling",
+        "avgolemono",
         "boza",
-        "galette-des-rois",
-        "carob",
         "sahlab",
-        "hot-chocolate"
+        "hot-chocolate",
+        "carob"
       ],
       "quiz": "millet"
     },
@@ -21,9 +21,9 @@
       "topics": [
         "parsnip",
         "room-temperature-ingredients",
-        "parchment-paper",
-        "jerusalem-artichoke",
-        "dill",
+        "rice-milk",
+        "celeriac",
+        "kohlrabi",
         "lubia",
         "pasta-e-fagioli",
         "minestrone"
@@ -37,13 +37,60 @@
         "cafe-de-olla",
         "double-frying",
         "crispiness",
-        "harira",
-        "lentil-soup",
-        "split-pea-soup",
-        "radicchio",
-        "lettuce"
+        "dill",
+        "clementine",
+        "kumquat",
+        "candied-peel",
+        "orange-cake"
       ],
       "quiz": "cafe-de-olla"
+    }
+  },
+  "2027-01-02": {
+    "morning": {
+      "title": "בוקר בלי למהר.",
+      "subtitle": "קצת קפה, משהו לקרוא, ורעיון לקחת למטבח.",
+      "topics": [
+        "crumble",
+        "syneresis",
+        "enzymatic-browning",
+        "laffa",
+        "pesto",
+        "cardoon",
+        "celeriac",
+        "kohlrabi"
+      ],
+      "quiz": "crumble"
+    },
+    "afternoon": {
+      "title": "רגע לנשום.",
+      "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
+      "topics": [
+        "jerusalem-artichoke",
+        "chili-seeds-myth",
+        "waxy-vs-floury-potatoes",
+        "galette-des-rois",
+        "chamomile-tea",
+        "mushroom-soup",
+        "chestnuts",
+        "cholent"
+      ],
+      "quiz": "jerusalem-artichoke"
+    },
+    "evening": {
+      "title": "ערב רגוע.",
+      "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
+      "topics": [
+        "harira",
+        "copper-bowl-egg-whites",
+        "knife-sharpening",
+        "lentil-soup",
+        "split-pea-soup",
+        "lettuce",
+        "radicchio",
+        "anthocyanins"
+      ],
+      "quiz": "harira"
     }
   }
 }
