@@ -7,11 +7,11 @@
         "air-fryer",
         "millet",
         "parboiling",
-        "avgolemono",
         "boza",
+        "avgolemono",
+        "carob",
         "sahlab",
-        "hot-chocolate",
-        "carob"
+        "hot-chocolate"
       ],
       "quiz": "millet"
     },
@@ -19,29 +19,29 @@
       "title": "באמצע היום.",
       "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
       "topics": [
-        "parsnip",
+        "orange-cake",
         "room-temperature-ingredients",
         "rice-milk",
-        "celeriac",
-        "kohlrabi",
-        "lubia",
-        "pasta-e-fagioli",
-        "minestrone"
+        "candied-peel",
+        "clementine",
+        "kumquat",
+        "grapefruit",
+        "lubia"
       ],
-      "quiz": "room-temperature-ingredients"
+      "quiz": "orange-cake"
     },
     "evening": {
       "title": "ערב רגוע.",
       "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
       "topics": [
         "cafe-de-olla",
+        "spicy-and-dairy",
         "double-frying",
-        "crispiness",
-        "dill",
-        "clementine",
-        "kumquat",
-        "candied-peel",
-        "orange-cake"
+        "strawberries",
+        "celeriac",
+        "kohlrabi",
+        "harira",
+        "lentil-soup"
       ],
       "quiz": "cafe-de-olla"
     }
@@ -53,12 +53,12 @@
       "topics": [
         "crumble",
         "syneresis",
-        "enzymatic-browning",
+        "bench-scraper",
         "laffa",
         "pesto",
-        "cardoon",
-        "celeriac",
-        "kohlrabi"
+        "dill",
+        "jerusalem-artichoke",
+        "galette-des-rois"
       ],
       "quiz": "crumble"
     },
@@ -66,31 +66,78 @@
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
-        "jerusalem-artichoke",
-        "chili-seeds-myth",
-        "waxy-vs-floury-potatoes",
-        "galette-des-rois",
-        "chamomile-tea",
         "mushroom-soup",
+        "crunch-sound",
+        "crispiness",
+        "chamomile-tea",
         "chestnuts",
-        "cholent"
+        "parsnip",
+        "cholent",
+        "radicchio"
       ],
-      "quiz": "jerusalem-artichoke"
+      "quiz": "mushroom-soup"
     },
     "evening": {
       "title": "ערב רגוע.",
       "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
       "topics": [
-        "harira",
+        "borscht",
         "copper-bowl-egg-whites",
-        "knife-sharpening",
-        "lentil-soup",
-        "split-pea-soup",
+        "betalains",
+        "turnips",
         "lettuce",
-        "radicchio",
-        "anthocyanins"
+        "romanesco",
+        "pasta-e-fagioli",
+        "minestrone"
       ],
-      "quiz": "harira"
+      "quiz": "copper-bowl-egg-whites"
+    }
+  },
+  "2027-01-03": {
+    "morning": {
+      "title": "פותחים את המזווה.",
+      "subtitle": "חומרי גלם, טכניקות, וקצת מדע לבוקר.",
+      "topics": [
+        "green-shakshuka",
+        "thixotropy",
+        "xanthan-gum",
+        "sencha",
+        "galette",
+        "galette-des-rois",
+        "bissara",
+        "irish-coffee"
+      ],
+      "quiz": "thixotropy"
+    },
+    "afternoon": {
+      "title": "כמה דקות של אוכל.",
+      "subtitle": "בלי מתכון חובה. רק סקרנות.",
+      "topics": [
+        "mulled-wine-spices",
+        "chili-seeds-myth",
+        "egg-size-in-baking",
+        "hot-toddy",
+        "scoville-scale",
+        "cardoon",
+        "pomelo",
+        "grapefruit"
+      ],
+      "quiz": "mulled-wine-spices"
+    },
+    "evening": {
+      "title": "הערב במטבח.",
+      "subtitle": "מה למדנו היום, ומה אפשר לנסות מחר.",
+      "topics": [
+        "einspanner",
+        "macerating",
+        "jasmine-tea",
+        "strawberries",
+        "anthocyanins",
+        "radicchio",
+        "lettuce",
+        "red-velvet"
+      ],
+      "quiz": "einspanner"
     }
   }
 }

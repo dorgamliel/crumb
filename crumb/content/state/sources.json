@@ -77,7 +77,7 @@
   },
   "https://en.wikipedia.org/wiki/Brining": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Falafel": {
     "ok": true,
@@ -430,7 +430,7 @@
   },
   "https://en.wikipedia.org/wiki/Cookie": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Dolma": {
     "ok": true,
@@ -446,7 +446,7 @@
   },
   "https://en.wikipedia.org/wiki/Chocolate_chip_cookie": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-13"
   },
   "https://www.kingarthurbaking.com/blog/2021/04/26/why-are-my-cookies-spreading": {
     "ok": false,
@@ -479,7 +479,7 @@
   },
   "https://en.wikipedia.org/wiki/Butter": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Baker%27s_yeast": {
     "ok": true,
@@ -659,7 +659,7 @@
   },
   "https://en.wikipedia.org/wiki/Coffee_extraction": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Brewed_coffee": {
     "ok": true,
@@ -772,7 +772,7 @@
   },
   "https://en.wikipedia.org/wiki/Cracker_(food)": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Docking_(dough)": {
     "ok": false,
@@ -875,7 +875,7 @@
   "https://en.wikipedia.org/wiki/Docker_(baking)": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-13"
   },
   "https://www.kingarthurbaking.com/blog/2017/12/26/how-to-score-bread": {
     "ok": false,
@@ -1132,7 +1132,7 @@
   },
   "https://en.wikipedia.org/wiki/Matzah": {
     "ok": true,
-    "checkedAt": "2026-10-22"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Roux": {
     "ok": true,
@@ -1184,7 +1184,7 @@
   },
   "https://en.wikipedia.org/wiki/Lecithin": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Pasta_filata": {
     "ok": true,
@@ -1744,7 +1744,7 @@
   },
   "https://en.wikipedia.org/wiki/Evaporation": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Limonin": {
     "ok": true,
@@ -1756,7 +1756,7 @@
   },
   "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Sieve": {
     "ok": true,
@@ -1772,7 +1772,7 @@
   },
   "https://en.wikipedia.org/wiki/Searing": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Cake_flour": {
     "ok": true,
@@ -1879,7 +1879,7 @@
   },
   "https://en.wikipedia.org/wiki/Vinaigrette": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Salad": {
     "ok": true,
@@ -1969,7 +1969,7 @@
   },
   "https://en.wikipedia.org/wiki/Egg_white": {
     "ok": true,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Culinary_foam": {
     "ok": true,
@@ -2343,7 +2343,7 @@
   },
   "https://en.wikipedia.org/wiki/Decaffeination": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Nut_(food)": {
     "ok": true,
@@ -2548,7 +2548,7 @@
   },
   "https://en.wikipedia.org/wiki/Diffusion": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Marination": {
     "ok": true,
@@ -2614,7 +2614,7 @@
   },
   "https://en.wikipedia.org/wiki/Fick%27s_laws_of_diffusion": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Supercooling": {
     "ok": true,
@@ -2662,7 +2662,7 @@
   },
   "https://en.wikipedia.org/wiki/Blind_baking": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Pie_weights": {
     "ok": false,
@@ -3083,7 +3083,7 @@
   },
   "https://en.wikipedia.org/wiki/Bergamot_orange": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Revani": {
     "ok": true,
@@ -3180,7 +3180,7 @@
   },
   "https://en.wikipedia.org/wiki/Ethylene_as_a_plant_hormone": {
     "ok": true,
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Affogato": {
     "ok": true,
@@ -3546,7 +3546,7 @@
   },
   "https://en.wikipedia.org/wiki/Climacteric_(botany)": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Taboon_bread": {
     "ok": true,
@@ -3554,7 +3554,7 @@
   },
   "https://en.wikipedia.org/wiki/Ripening": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Rolling_pin": {
     "ok": true,
@@ -3680,11 +3680,11 @@
   },
   "https://en.wikipedia.org/wiki/Yolk": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Boiled_egg": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Lahmajun": {
     "ok": true,
@@ -3696,11 +3696,11 @@
   },
   "https://en.wikipedia.org/wiki/Haugh_unit": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Egg_as_food": {
     "ok": true,
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Briouat": {
     "ok": true,
@@ -3873,7 +3873,7 @@
   },
   "https://en.wikipedia.org/wiki/Farinata": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Chocolate_milk": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -6224,7 +6224,7 @@
   },
   "https://forward.com/food/149501/winter-in-israel-means-greens-and-berries/": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-13"
   },
   "https://www.mako.co.il/food-cooking_magazine/Article-fb2e503e82ef951006.htm": {
     "ok": true,
@@ -6314,7 +6314,7 @@
   },
   "https://www.americastestkitchen.com/articles/39-the-problem-with-thick-cut-steaks": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-13"
   },
   "https://physicsworld.com/a/physics-biscuits-and-the-public": {
     "ok": true,
@@ -8466,7 +8466,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/the-history-of-coffee-culture-in-israel/": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-13"
   },
   "https://www.kingarthurbaking.com/recipes/dutch-baby-recipe": {
     "ok": false,
@@ -8552,7 +8552,7 @@
   },
   "https://citrusvariety.ucr.edu/crc2881": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-13"
   },
   "https://ippodotea.com/blogs/ippodo-tea-blog/how-well-do-you-know-your-sencha": {
     "ok": true,
@@ -8754,7 +8754,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/classic-baguettes-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Clementine": {
     "ok": true,
@@ -12214,7 +12214,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -16065,7 +16065,7 @@
   },
   "https://annex.exploratorium.edu/cooking/eggs/eggscience.html": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-13"
   },
   "https://www.kingarthurbaking.com/recipes/baklava-recipe": {
     "ok": false,
@@ -18603,7 +18603,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/cream-puffs-and-eclairs-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-13"
   },
   "https://www.kingarthurbaking.com/recipes/chocolate-eclairs-recipe": {
     "ok": false,
@@ -18744,7 +18744,7 @@
   },
   "https://www.americastestkitchen.com/recipes/13711-homemade-chocolate-cannoli": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-13"
   },
   "https://en.wikipedia.org/wiki/Clear_ice": {
     "ok": true,
@@ -18768,7 +18768,7 @@
   },
   "https://www.americastestkitchen.com/recipes/5951-beef-empanadas": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-13"
   },
   "https://www.americastestkitchen.com/articles/7155-never-serve-bland-potato-salad-again-triple-season-your-spuds": {
     "ok": true,
@@ -20120,12 +20120,12 @@
   "https://www.bbcgoodfood.com/recipes/beef-empanadas": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-13"
   },
   "https://www.bbcgoodfood.com/recipes/empanadas": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-13"
   },
   "https://www.eurekalert.org/news-releases/1058618": {
     "ok": true,
@@ -21783,7 +21783,7 @@
   "https://www.kingarthurbaking.com/recipes/flodni-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-13"
   },
   "https://www.epicurious.com/recipes/food/views/flodni": {
     "ok": false,
@@ -22718,5 +22718,397 @@
   "https://punchdrink.com/articles/how-espresso-martini-became-modern-classic-cocktail-recipe/": {
     "ok": true,
     "checkedAt": "2026-12-12"
+  },
+  "https://en.wikipedia.org/wiki/Boilover": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Pilaf": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Shepherd%27s_pie": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Bissara": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Ash_reshteh": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Socca": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Fruitcake": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/blog/2015/05/17/chilling-cookie-dough": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ליים": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Lime_(fruit)": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.scientificamerican.com/article/how-is-caffeine-removed-t/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.sciencealert.com/a-simple-science-based-trick-really-can-delay-your-pot-from-boiling-over": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.cqu.edu.au/news/1213779/can-a-wooden-spoon-really-stop-a-pot-from-boiling-over": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/articles/why-does-soup-taste-better-the-next-day-ask-paul": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://hort.purdue.edu/newcrop/morton/tahiti_lime.html": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://hort.purdue.edu/newcrop/morton/mexican_lime.html": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://hort.purdue.edu/newcrop/morton/cherimoya.html": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.sciencefocus.com/science/why-does-bolognese-stew-and-curry-taste-better-the-next-day/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bbcgoodfood.com/recipes/chocolate-eclairs": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/recipes/jewish-rye-bread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bonappetit.com/recipe/beef-empanadas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://guide.michelin.com/en/article/features/food-rest-why-certain-dishes-tastes-so-much-better-the-next-day": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.irishtimes.com/life-and-style/food-and-drink/now-we-know-why-do-leftovers-taste-so-good-1.3688160": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://perfectdailygrind.com/2018/11/understanding-coffee-extraction-for-your-perfect-cup/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/articles/1918-4-steps-for-making-the-juiciest-steak": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/7391-how-to-make-mayonnaise": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/how-tos/9899-avoid-old-eggs-when-hard-cooking": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/how-tos/5903-easier-egg-peeling": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ליים_פרסי": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ליים_ארצישראלי": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/168-easy-peel-hard-cooked-eggs": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://html.duckduckgo.com/html/?q=הארץ+אחת+ולתמיד+מה+ההבדל+בין+ליים+ללימון": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://extension.umaine.edu/fruit/harvest-and-storage-of-tree-fruits/the-role-of-ethylene-in-fruit-ripening/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/17529-ash-reshteh-persian-beans-greens-noodle-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/8659-how-to-make-ash-reshteh": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cookscountry/recipes/13928-socca-with-sauteed-onions-and-rosemary": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.sbs.com.au/food/recipe/fava-bean-dip-bissara/o622835fa": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.saveur.com/article/recipes/carne-beef-empanadas": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/articles/1501-is-it-better-to-brine-meat-longer": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/how-tos/5562-marinating-myths": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-empanadas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bonappetit.com/recipe/empanadas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/recipes/empanadas-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bbcgoodfood.com/recipes/argentinian-empanadas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.food.gov.uk/safety-hygiene/chilling": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.food.gov.uk/safety-hygiene/leftovers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/how-to-store-food-and-leftovers/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.gov.uk/government/news/food-safety-leftovers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/07/12/how-to-bake-cake-evenly": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/how-tos/6175-avoid-these-layer-cake-mistakes": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/articles/6276-three-easy-ways-to-zhuzh-up-your-rice-cooks-country": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/recipes/516-simple-rice-pilaf": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/1062-basmati-rice-pilaf-style": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/recipes/everyones-favorite-fruitcake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.kingarthurbaking.com/blog/2015/11/13/favorite-fruitcake": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/אנונה": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.americastestkitchen.com/recipes/shepherds-pie": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://hodmedods.co.uk/blogs/recipes/moroccan-bessara-fava-bean-soup-dip": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-christmas-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Mayonnaise": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Emulsion": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/אנונת_הכלאיים": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://hort.purdue.edu/newcrop/morton/atemoya.html": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.globes.co.il/news/article.aspx?did=614568": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.hidabroot.org/article/1381": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Atemoya": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Cherimoya": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.epicurious.com/expert-advice/why-do-recipes-ask-you-to-dock-the-pie-dough": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.chowhound.com/1786670/what-dock-the-dough-means/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://forward.com/food/145225/israels-autumn-harvest-foods/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.ice.co.il/food/news/article/1133032": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.i24news.tv/he/news/economic/consumption/artc-23334bb1": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ברגמוט": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.italia.it/en/italy/things-to-do/mediterranean-winter-perfumes": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ברגמוט_(הדר)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ברגמוט_(פרי)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/הדר_ברגמוט": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Samovar": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.npr.org/sections/thesalt/2015/05/19/407538236/tea-tuesdays-cold-weather-gogol-and-the-rise-of-the-russian-samovar": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://www.nhpr.org/npr-blogs/2015-05-19/tea-tuesdays-cold-weather-gogol-and-the-rise-of-the-russian-samovar": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/ביסארה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/סמובר": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/בסארה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/פאי_רועים": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/קפה_הפוך": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/אש_רשטה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-13"
+  },
+  "https://he.wikipedia.org/wiki/עוגת_פירות": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://coffeegeek.com/blog/cafes/what-makes-a-coffee-upside-down/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://forward.com/articles/11165/": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://en.wikipedia.org/wiki/Citrus_limettioides": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
+  },
+  "https://citrusvariety.ucr.edu/crc2477": {
+    "ok": true,
+    "checkedAt": "2026-12-13"
   }
 }

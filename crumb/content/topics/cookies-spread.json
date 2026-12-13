@@ -2,7 +2,7 @@
   "id": "cookies-spread",
   "name": "התפשטות עוגיות",
   "headline": "למה העוגיות יצאו שטוחות?",
-  "dek": "שמים בתנור כדורים יפים של בצק ומוציאים דסקיות דקות. ההתפשטות היא לא תקלה מקרית — היא תוצאה של החומרים, של הטמפרטורה ושל הסדר שבו מערבבים.",
+  "dek": "שמים בתנור כדורים יפים של בצק ומוציאים דסקיות דקות. ההתפשטות היא לא תקלה מקרית, אלא תוצאה של החומרים, של הטמפרטורה ושל הסדר שבו מערבבים.",
   "kind": "baking",
   "minutes": 3,
   "image": {
@@ -73,11 +73,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Cookie",
       "supports": "עוגיות מבצק רך מתפשטות ומשתטחות באפייה"
+    },
+    {
+      "title": "Chilling cookie dough: Does it make a difference?",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/blog/2015/05/17/chilling-cookie-dough",
+      "supports": "ניסוי שבו בצק שקורר אפילו 30 דקות התפשט פחות; בקירור השומן מתמצק ונמס מאוחר יותר בתנור, והבצק מתייבש בהדרגה"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-10-18",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-13",
   "keywords": [
     "עוגיות",
     "עוגיות שוקולד צ׳יפס",

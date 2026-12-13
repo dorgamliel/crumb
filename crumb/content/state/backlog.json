@@ -160,11 +160,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "lime",
-    "name": "ליים",
-    "kind": "ingredients"
-  },
-  {
     "id": "chives",
     "name": "עירית",
     "kind": "ingredients"
@@ -172,16 +167,6 @@
   {
     "id": "horseradish",
     "name": "חזרת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "cherimoya",
-    "name": "אנונה",
-    "kind": "ingredients"
-  },
-  {
-    "id": "bergamot",
-    "name": "ברגמוט",
     "kind": "ingredients"
   },
   {
@@ -200,16 +185,6 @@
     "kind": "dishes"
   },
   {
-    "id": "shepherds-pie",
-    "name": "פאי רועים",
-    "kind": "dishes"
-  },
-  {
-    "id": "bissara",
-    "name": "ביסארה",
-    "kind": "dishes"
-  },
-  {
     "id": "biryani",
     "name": "ביריאני",
     "kind": "dishes"
@@ -217,11 +192,6 @@
   {
     "id": "fondue",
     "name": "פונדו",
-    "kind": "dishes"
-  },
-  {
-    "id": "ash-reshteh",
-    "name": "אש רשטה",
     "kind": "dishes"
   },
   {
@@ -242,21 +212,6 @@
   {
     "id": "bean-gas",
     "name": "קטניות וגזים",
-    "kind": "science"
-  },
-  {
-    "id": "boil-over",
-    "name": "סיר שגולש",
-    "kind": "science"
-  },
-  {
-    "id": "next-day-stew",
-    "name": "תבשיל שטעים יותר למחרת",
-    "kind": "science"
-  },
-  {
-    "id": "cake-doming",
-    "name": "עוגה שמתרוממת באמצע",
     "kind": "science"
   },
   {
@@ -315,11 +270,6 @@
     "kind": "drinks"
   },
   {
-    "id": "samovar",
-    "name": "סמובר",
-    "kind": "drinks"
-  },
-  {
     "id": "sugarcane-juice",
     "name": "מיץ קני סוכר",
     "kind": "drinks"
@@ -327,11 +277,6 @@
   {
     "id": "raspberry-syrup",
     "name": "מיץ פטל",
-    "kind": "drinks"
-  },
-  {
-    "id": "hafuch",
-    "name": "הפוך",
     "kind": "drinks"
   },
   {
@@ -360,16 +305,6 @@
     "kind": "techniques"
   },
   {
-    "id": "toasting-rice",
-    "name": "קליית אורז לפני בישול",
-    "kind": "techniques"
-  },
-  {
-    "id": "docking",
-    "name": "ניקוב בצק",
-    "kind": "techniques"
-  },
-  {
     "id": "salt-crust",
     "name": "אפייה בקרום מלח",
     "kind": "techniques"
@@ -380,18 +315,8 @@
     "kind": "techniques"
   },
   {
-    "id": "socca",
-    "name": "סוקה",
-    "kind": "baking"
-  },
-  {
     "id": "coconut-macaroons",
     "name": "עוגיות קוקוס",
-    "kind": "baking"
-  },
-  {
-    "id": "fruitcake",
-    "name": "עוגת פירות יבשים",
     "kind": "baking"
   },
   {

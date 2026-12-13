@@ -94,7 +94,18 @@
       ]
     }
   },
-  "image": null,
+  "image": {
+    "key": "piccolo",
+    "width": 1280,
+    "height": 1280,
+    "alt": "פיקולו לאטה בכוס זכוכית קטנה עם ציור לב בחלב",
+    "credit": {
+      "author": "Bex Walton from London, England",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=129738804"
+    }
+  },
   "status": "auto-checked",
   "origin": "pipeline",
   "addedAt": "2026-11-25",

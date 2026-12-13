@@ -73,11 +73,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Ethylene_as_a_plant_hormone",
       "supports": "הגז הראשון שזוהה כהורמון, תפקידיו בצמח, חריצים בתאנים במצרים העתיקה, מנורות נפט בפלורידה וגילוי 1924, ניסויי גיין בבננות ובתפוח"
+    },
+    {
+      "title": "The Role of Ethylene in Fruit Ripening",
+      "publisher": "University of Maine Cooperative Extension",
+      "url": "https://extension.umaine.edu/fruit/harvest-and-storage-of-tree-fruits/the-role-of-ethylene-in-fruit-ripening/",
+      "supports": "פירות מפיקים אתילן שמתחיל את ההבשלה, ובשלב הקלימקטרי הכמות עולה בחדות ומאיצה אותה; אפרסקים ושזיפים ממשיכים להבשיל אחרי הקטיף; קצב ההבשלה משתנה מזן לזן"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-11-06",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2026-12-13",
   "keywords": [
     "אתילן",
     "הבשלה",
