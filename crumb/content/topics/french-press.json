@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Coffee_preparation",
       "supports": "השריה לעומת חלחול, 4–7 דקות, מיצוי יתר ומרירות כשמשאירים את הקפה בכלי"
+    },
+    {
+      "title": "How to Make Better French Press Coffee",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/how-tos/6700-how-to-make-better-french-press-coffee",
+      "supports": "השריה של קפה טחון גס במים כמעט רותחים, הפרדה בבוכנה, ומיצוי יתר שנותן קפה מר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-14",
   "addedAt": "2026-11-03",
   "keywords": [
     "קפה בכבישה",
@@ -85,7 +91,7 @@
   "quiz": {
     "question": "למה בפרנץ׳ פרס משתמשים בקפה טחון גס?",
     "options": [
-      "כי קפה גס יוצר יותר קצף",
+      "כי קפה טחון גס יוצר שכבת קצף עבה יותר",
       "כי טחינה דקה סותמת את הרשת ומתמצה יותר מדי",
       "כי המים בכלי קרים יותר מבשיטות אחרות",
       "כי הבוכנה טוחנת את הקפה בזמן הלחיצה"

@@ -135,19 +135,9 @@
     "kind": "ingredients"
   },
   {
-    "id": "microplane",
-    "name": "פומפייה דקה",
-    "kind": "techniques"
-  },
-  {
     "id": "massaging-kale",
     "name": "עיסוי קייל",
     "kind": "techniques"
-  },
-  {
-    "id": "blood-orange",
-    "name": "תפוז דם",
-    "kind": "ingredients"
   },
   {
     "id": "green-garlic",
@@ -160,18 +150,8 @@
     "kind": "ingredients"
   },
   {
-    "id": "chives",
-    "name": "עירית",
-    "kind": "ingredients"
-  },
-  {
     "id": "horseradish",
     "name": "חזרת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "goat-cheese",
-    "name": "גבינת עיזים",
     "kind": "ingredients"
   },
   {
@@ -190,39 +170,9 @@
     "kind": "dishes"
   },
   {
-    "id": "fondue",
-    "name": "פונדו",
-    "kind": "dishes"
-  },
-  {
-    "id": "imam-bayildi",
-    "name": "אימאם באילדי",
-    "kind": "dishes"
-  },
-  {
-    "id": "sutlach",
-    "name": "סוטלאץ׳",
-    "kind": "dishes"
-  },
-  {
     "id": "onigiri",
     "name": "אוניגירי",
     "kind": "dishes"
-  },
-  {
-    "id": "bean-gas",
-    "name": "קטניות וגזים",
-    "kind": "science"
-  },
-  {
-    "id": "skunked-beer",
-    "name": "בירה שנפגעה מאור",
-    "kind": "science"
-  },
-  {
-    "id": "tomatoes-in-fridge",
-    "name": "עגבניות במקרר",
-    "kind": "science"
   },
   {
     "id": "nucleation",
@@ -260,11 +210,6 @@
     "kind": "drinks"
   },
   {
-    "id": "old-fashioned",
-    "name": "אולד פאשנד",
-    "kind": "drinks"
-  },
-  {
     "id": "cabernet-sauvignon",
     "name": "קברנה סוביניון",
     "kind": "drinks"
@@ -277,11 +222,6 @@
   {
     "id": "raspberry-syrup",
     "name": "מיץ פטל",
-    "kind": "drinks"
-  },
-  {
-    "id": "instant-coffee",
-    "name": "קפה נמס",
     "kind": "drinks"
   },
   {
@@ -310,11 +250,6 @@
     "kind": "techniques"
   },
   {
-    "id": "one-pot-pasta",
-    "name": "פסטה בסיר אחד",
-    "kind": "techniques"
-  },
-  {
     "id": "coconut-macaroons",
     "name": "עוגיות קוקוס",
     "kind": "baking"
@@ -340,18 +275,8 @@
     "kind": "baking"
   },
   {
-    "id": "waffles",
-    "name": "וופלים",
-    "kind": "baking"
-  },
-  {
     "id": "dabo",
     "name": "דאבו",
-    "kind": "baking"
-  },
-  {
-    "id": "pide",
-    "name": "פידה",
     "kind": "baking"
   }
 ]

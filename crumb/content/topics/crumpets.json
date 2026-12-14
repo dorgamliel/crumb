@@ -6,7 +6,18 @@
   "kind": "baking",
   "column": "מאחורי המנה",
   "minutes": 3,
-  "image": null,
+  "image": {
+    "key": "crumpets",
+    "width": 1280,
+    "height": 1142,
+    "alt": "קראמפטס ביתיים זהובים מצוננים על רשת עגולה",
+    "credit": {
+      "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. .mw-parser-output .responsive-license-cc{clear:both;text-align:center;box-sizing:border-box;width:100%;justify-content:space-around;align-items:center;margin:0.5em auto;color:var(--color-base,#202122);background-color:var(--background-color-neutral-subtle,#f9f9f9);border-width:2px;border-style:solid;border-top-color:var(--border-color-subtle,#e0e0e0);border-right-color:var(--border-color-subtle,#e0e0e0);border-bottom-color:var(--border-color-subtle,#e0e0e0);border-left-color:var(--border-color-subtle,#e0e0e0);border-spacing:8px;display:flex}.mw-parser-output .responsive-license-cc div{margin:4px}.mw-parser-output .rlicense-text div{margin:0.5em auto}@media screen and (max-width:640px){.mw-parser-output .responsive-license-cc{flex-flow:column}.mw-parser-output .rlicense-text{order:1}} This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/w/index.php?curid=86257981"
+    }
+  },
   "body": [
     "בתה של אחר הצהריים בבריטניה, קראמפט קלוי מגיע לצלחת עם חמאה, והחמאה לא נשארת למעלה. היא נוזלת פנימה דרך עשרות חורים קטנים בפני המאפה. קראמפט הוא עיגול בקוטר של כשמונה סנטימטרים ובעובי של כשני סנטימטרים, עשוי מבלילה לא מתוקה של קמח, מים או חלב ושמרים. הצורה המדויקת מגיעה מטבעת מתכת נמוכה שמחזיקה את הבלילה על המחבת.",
     "ההבדל בינו לבין המאפין האנגלי, שנראה כמו בן דוד, הוא בצק מול בלילה. מאפין אנגלי עשוי מבצק שאפשר ללוש, וקראמפט עשוי מבלילה דביקה ונוזלית. היא נאפית לאט על אש בינונית־נמוכה, רוב הזמן מצד אחד בלבד. הבועות שהשמרים ואבקת האפייה מייצרים עולות דרך הבלילה ומתפוצצות למעלה, והפנים מתייבשים סביבן. כך נשארות תעלות שמגיעות עד פני המאפה, ובקינג ארתור מציינים שבגללן אין צורך לפרוס קראמפט לפני שקולים אותו.",
