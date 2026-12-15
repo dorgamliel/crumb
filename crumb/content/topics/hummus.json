@@ -9,7 +9,7 @@
     "key": "hummus",
     "width": 1280,
     "height": 960,
-    "alt": "צלחת חומוס עם גרגירי חומוס ושמן זית",
+    "alt": "קערת חומוס עם גרגרי חומוס, שמן זית ופטרוזיליה",
     "credit": {
       "author": "Ella Olsson from Stockholm, Sweden",
       "source": "Wikimedia Commons",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Chickpea",
       "supports": "החומוס כקטנייה ושימושיו במטבח"
+    },
+    {
+      "title": "For Creamier Hummus, Skin Your Chickpeas",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/how-tos/6634-for-creamier-hummus-skin-your-chickpeas",
+      "supports": "השריית החומוס היבש לילה שלם, סודה לשתייה שיוצרת סביבה בסיסית, מפרקת את הפקטין ומרככת את הקליפות, וחומוס קרמי יותר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-15",
   "addedAt": "2026-10-09",
   "keywords": [
     "חומוס בטחינה",
@@ -85,7 +91,7 @@
     "question": "למה מוסיפים לפעמים סודה לשתייה לבישול של גרגרי חומוס?",
     "options": [
       "כדי שהחומוס יתפח ויהיה אוורירי",
-      "כדי לרכך את הגרגרים ולקצר את הבישול",
+      "כדי לרכך את הגרגרים מהר יותר",
       "כדי לשמור על צבע ירקרק",
       "כדי להוסיף לחומוס טעם חמצמץ"
     ],
@@ -109,7 +115,7 @@
       {
         "amount": 2,
         "unit": "ליטר",
-        "item": "מים, לחצאין להשריה ולבישול"
+        "item": "מים, חצי להשריה וחצי לבישול"
       },
       {
         "amount": 0.125,

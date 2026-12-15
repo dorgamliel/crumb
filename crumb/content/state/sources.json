@@ -1,7 +1,7 @@
 {
   "https://en.wikipedia.org/wiki/Garlic": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Brioche": {
     "ok": true,
@@ -25,7 +25,7 @@
   },
   "https://en.wikipedia.org/wiki/Hummus": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Meringue": {
     "ok": true,
@@ -45,7 +45,7 @@
   },
   "https://en.wikipedia.org/wiki/Chickpea": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Maillard_reaction": {
     "ok": true,
@@ -342,7 +342,7 @@
   },
   "https://en.wikipedia.org/wiki/Ginger": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Mujaddara": {
     "ok": true,
@@ -354,7 +354,7 @@
   },
   "https://en.wikipedia.org/wiki/Ginger_milk_curd": {
     "ok": true,
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Cumin": {
     "ok": true,
@@ -426,7 +426,7 @@
   },
   "https://en.wikipedia.org/wiki/Heat_transfer": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Cookie": {
     "ok": true,
@@ -442,7 +442,7 @@
   },
   "https://en.wikipedia.org/wiki/Convection_oven": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Chocolate_chip_cookie": {
     "ok": true,
@@ -463,7 +463,7 @@
   },
   "https://en.wikipedia.org/wiki/Hot_chocolate": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Steaming": {
     "ok": true,
@@ -789,7 +789,7 @@
   },
   "https://en.wikipedia.org/wiki/Gnocchi": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Fermentation_and_curing_of_olives": {
     "ok": true,
@@ -825,7 +825,7 @@
   },
   "https://en.wikipedia.org/wiki/Potato": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Ratatouille": {
     "ok": true,
@@ -889,7 +889,7 @@
   },
   "https://en.wikipedia.org/wiki/Green_bean": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Bread_scoring": {
     "ok": false,
@@ -1407,11 +1407,11 @@
   },
   "https://en.wikipedia.org/wiki/Kugel": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Yerushalmi_Kugel": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Benzaldehyde": {
     "ok": true,
@@ -1427,7 +1427,7 @@
   },
   "https://en.wikipedia.org/wiki/Hamantash": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Rice_noodles": {
     "ok": true,
@@ -1527,7 +1527,7 @@
   },
   "https://en.wikipedia.org/wiki/Iced_tea": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Cold_brew_tea": {
     "ok": true,
@@ -2146,7 +2146,7 @@
   },
   "https://en.wikipedia.org/wiki/Molasses": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Leidenfrost_effect": {
     "ok": true,
@@ -2174,7 +2174,7 @@
   },
   "https://en.wikipedia.org/wiki/Gingerbread": {
     "ok": true,
-    "checkedAt": "2026-10-29"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Surface_tension": {
     "ok": true,
@@ -2218,7 +2218,7 @@
   },
   "https://en.wikipedia.org/wiki/Lebkuchen": {
     "ok": true,
-    "checkedAt": "2026-10-29"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Ginger_snap": {
     "ok": true,
@@ -2384,11 +2384,11 @@
   },
   "https://en.wikipedia.org/wiki/Specific_heat_capacity": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Table_of_specific_heat_capacities": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Cell_wall": {
     "ok": true,
@@ -2622,7 +2622,7 @@
   },
   "https://en.wikipedia.org/wiki/Nucleation": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Leek": {
     "ok": true,
@@ -2705,15 +2705,15 @@
   },
   "https://en.wikipedia.org/wiki/Hard_candy": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Sugar_glass": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Amorphous_solid": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Smoothie": {
     "ok": true,
@@ -3501,7 +3501,7 @@
   },
   "https://en.wikipedia.org/wiki/Bancha": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-15"
   },
   "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2019-03-04-quinoa": {
     "ok": false,
@@ -3600,7 +3600,7 @@
   },
   "https://en.wikipedia.org/wiki/Gluten": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-15"
   },
   "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/quinoa-may-grain-month": {
     "ok": false,
@@ -3849,7 +3849,7 @@
   },
   "https://en.wikipedia.org/wiki/Hōjicha": {
     "ok": true,
-    "checkedAt": "2026-11-07"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Kukicha": {
     "ok": true,
@@ -4459,7 +4459,7 @@
   },
   "https://en.wikipedia.org/wiki/Khachapuri": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Viennoiserie": {
     "ok": true,
@@ -4480,7 +4480,7 @@
   },
   "https://en.wikipedia.org/wiki/Sulguni": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Imeruli_cheese": {
     "ok": false,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -5092,7 +5092,7 @@
   },
   "https://www.americastestkitchen.com/articles/6932-7-things-to-know-about-your-oven-that-will-make-you-a-better-cook": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/articles/5541-why-your-oven-rack-location-matters": {
     "ok": true,
@@ -6343,7 +6343,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/yerushalmi-kugel-recipe/": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Gazoz": {
     "ok": true,
@@ -6390,7 +6390,7 @@
   },
   "https://www.americastestkitchen.com/recipes/4239-ultimate-hummus": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-15"
   },
   "https://www.saveur.com/article/Recipes/Israeli-Salad": {
     "ok": true,
@@ -6986,7 +6986,7 @@
   },
   "https://www.americastestkitchen.com/articles/5614-what-is-convection-ask-paul": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-15"
   },
   "https://www.myjewishlearning.com/the-nosher/persian-tahdig/": {
     "ok": false,
@@ -7990,19 +7990,19 @@
   },
   "https://www.americastestkitchen.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/sitemap/articles.xml": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/sitemap/how_tos.xml": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/sitemap/reviews.xml": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/sitemap/guides.xml": {
     "ok": false,
@@ -8803,7 +8803,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/hamantaschen-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-15"
   },
   "https://www.myjewishlearning.com/the-nosher/moroccan-cigars/": {
     "ok": false,
@@ -10013,7 +10013,7 @@
   },
   "https://www.americastestkitchen.com/sitemap/recipes.xml": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/how-tos/13319-what-are-dried-barberries": {
     "ok": true,
@@ -11989,7 +11989,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/fast-and-easy-puff-pastry-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-15"
   },
   "https://www.theguardian.com/search?q=pkaila": {
     "ok": false,
@@ -12214,7 +12214,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -13109,7 +13109,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/khachapuri-georgian-cheese-bread-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Ghoriba": {
     "ok": true,
@@ -14764,7 +14764,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/potato-gnocchi-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-15"
   },
   "https://en.wikipedia.org/wiki/Negroni": {
     "ok": true,
@@ -18768,7 +18768,7 @@
   },
   "https://www.americastestkitchen.com/recipes/5951-beef-empanadas": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/articles/7155-never-serve-bland-potato-salad-again-triple-season-your-spuds": {
     "ok": true,
@@ -19892,7 +19892,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/rough-puff-pastry": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-15"
   },
   "https://www.bbcgoodfood.com/howto/guide/how-blind-bake": {
     "ok": false,
@@ -20120,7 +20120,7 @@
   "https://www.bbcgoodfood.com/recipes/beef-empanadas": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://www.bbcgoodfood.com/recipes/empanadas": {
     "ok": false,
@@ -20496,7 +20496,7 @@
   },
   "https://en.wikipedia.org/wiki/Israeli_wine": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-15"
   },
   "https://www.kingarthurbaking.com/recipes/snickerdoodles-recipe": {
     "ok": true,
@@ -22143,7 +22143,7 @@
   "https://www.kingarthurbaking.com/recipes/matzo-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-15"
   },
   "https://www.kingarthurbaking.com/recipes/homemade-matzo-recipe": {
     "ok": false,
@@ -22803,7 +22803,7 @@
   "https://www.bonappetit.com/recipe/beef-empanadas": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://guide.michelin.com/en/article/features/food-rest-why-certain-dishes-tastes-so-much-better-the-next-day": {
     "ok": true,
@@ -22872,7 +22872,7 @@
   },
   "https://www.saveur.com/article/recipes/carne-beef-empanadas": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-15"
   },
   "https://www.americastestkitchen.com/articles/1501-is-it-better-to-brine-meat-longer": {
     "ok": true,
@@ -23705,5 +23705,630 @@
   "https://he.wikipedia.org/wiki/פודינג_אורז": {
     "ok": true,
     "checkedAt": "2026-12-14"
+  },
+  "https://en.wikipedia.org/wiki/Mead": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Monkey_bread": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://toriavey.com/american-cakes-monkey-bread/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/monkey-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/monkey-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-monkey-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/easy-monkey-bread-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Fasolakia": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/6863-mediterranean-braised-green-beans": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/monkey-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Superheating": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/risk-burns-eruptions-hot-water-overheated-microwave-ovens": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/cinnamon-monkey-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/monkey-bread-with-cinnamon-sugar-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.fda.gov/radiation-emitting-products/microwave-ovens/risk-burns-eruptions-hot-water-overheated-microwave-ovens": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.ncbi.nlm.nih.gov/books/NBK92775/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://jwa.org/blog/eating-jewish-aranygaluska-or-hungarian-monkey-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/7017-mediterranean-braised-green-beans": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/1558-the-best-way-to-boil-green-beans": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049668/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866747/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Horseradish": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Diet_Coke_and_Mentos_eruption": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Aranygaluska": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%A0%D7%92%D7%9C%D7%95%D7%A9%D7%A7%D7%94": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/how_tos/6058-keeping-the-kick-in-fresh-horseradish": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://almanac.com/fact/why-does-horseradish-get-hotter-the-more": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/bao-buns": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/blitz-puff-pastry-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/steamed-bao-buns-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Beer_glassware": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/bao-buns-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/blog/2016/12/23/baking-with-molasses": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/steamed-buns-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/search?q=bao": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://extension.umn.edu/vegetables/growing-horseradish": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/char-siu-bao-buns": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://extension.missouri.edu/news/spice-up-your-meals-with-horseradish": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/sticky-pork-belly-bao-buns": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/spicy-pork-bao-buns": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://asbe.org/?p=14449": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/15390-easy-beef-and-cheese-empanadas": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Baozi": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Gua_bao": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Mantou": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/beef-empanadas-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Airline_meal": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://news.cornell.edu/stories/2015/05/noise-affects-taste-tomato-juice-airplane": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://thewoksoflife.com/basic-steamed-buns-mantou/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://thewoksoflife.com/lotus-leaf-buns/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://thewoksoflife.com/gua-bao/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/taste-tests/549-molasses": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbc.com/future/article/20150112-why-in-flight-food-tastes-weird": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/146-soft-and-chewy-molasses-spice-cookies": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/חזרת_(צמח)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Tres_leches_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/recipes/tres-leches-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/tres-leches-cake": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://news.osu.edu/garlic-breath-try-apples-or-lettuce/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/blog/2016/03/14/cookie-chemistry": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/חזרת": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.saveur.com/story/recipes/homemade-matzo": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/חזרת_(מטבל)": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/מרור": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/blog/2024/12/16/light-dark-blackstrap-molasses": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/miso-ramen": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-ramen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/vegan-ramen": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Matzah_ball": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/articles/6785-how-to-make-matzo-ball-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.atlasobscura.com/articles/best-gingerbread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/cookscountry/recipes/8301-matzo-ball-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/100463-tofu-miso-ramen-soup-kit": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.177milkstreet.com/recipes/miso-ramen": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://cooking.nytimes.com/recipes/1022961-miso-and-seaweed-ramen-with-egg": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/?term=Barringer+garlic+breath": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/27649517/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/24592995/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/20722910/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Biryani": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.recipetineats.com/wprm_print/chicken-biryani": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-biryani": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/equipment_reviews/1564-vegetable-peelers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/review/best-vegetable-peelers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/recipes/aromatic-chicken-biryani": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/review/best-peelers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/best-vegetable-peelers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/equipment_reviews/1567-y-peelers": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Rex_peeler": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://html.duckduckgo.com/html/?q=americastestkitchen+vegetable+peeler+review": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Peeler": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.fda.gov/consumers/consumer-updates/7-tips-cleaning-fruits-vegetables": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.sbs.com.au/food/recipe/hyderabadi-style-chicken-biryani/amlq5k12s": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Onigiri": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.justonecookbook.com/onigiri-rice-balls/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://html.duckduckgo.com/html/?q=garlic+breath+apple+lettuce+mint+Ohio+State+Barringer": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bing.com/search?q=garlic+breath+apple+lettuce+mint+Barringer+study": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bing.com/search?q=%22Deodorization+of+garlic+breath%22+apple+lettuce": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Toaster_oven": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.k-state.edu/news/you-asked-it/articles/2017/11/give-dough-a-break-with-autolyse.html": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/טוסטר_אובן": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/12612-potato-gnocchi-with-fontina-sauce": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/recipes/6683-potato-gnocchi-with-browned-butter-and-sage": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-hamantaschen-became-a-purim-staple/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Garlic&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Halitosis&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://forward.com/food/393460/a-history-of-hamantaschen/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbc.co.uk/news/health-11138979": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Garlic_breath&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbc.com/future/article/20161223-how-to-tackle-garlic-breath": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.npr.org/sections/thesalt/2014/06/21/323999613/science-of-stink-blame-sulfur-compounds-for-your-garlic-breath": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.scientificamerican.com/article/shattering-sugar-make-movie-ready-sugar-glass/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://annex.exploratorium.edu/cooking/candy/lolly-pop.html": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Mead&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://annex.exploratorium.edu/cooking/candy/recipe-lollipops.html": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://annex.exploratorium.edu/cooking/candy/hardcrack.html": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.penn.museum/sites/biomoleculararchaeology/?page_id=247": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.penn.museum/sites/Midas/feastremains.shtml": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://annex.exploratorium.edu/cooking/candy/lollipop-story.html": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.energy.gov/energysaver/appliances-and-electronics": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.energy.gov/energysaver/estimating-appliance-and-home-electronic-energy-use": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.energystar.gov/products/commercial_ovens": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.kingarthurbaking.com/search?query=toaster%20oven": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.bbcgoodfood.com/search?q=toaster%20oven": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/2075-air-fryer-toaster-ovens": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/recipes/14507-toaster-oven-oven-fried-chicken": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.npr.org/2011/05/01/135818740/medieval-no-more-mead-enjoys-a-renaissance": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Jiahu&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.penn.museum/press-releases/728-9000-year-history-of-chinese-fermented-beverages-confirmed-by-penn-museum-archaeochemist-and-an-international-team-of-scholars.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.english-heritage.org.uk/about/search-news/mead-resurgence/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Cabernet_Sauvignon": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Cabernet_Sauvignon&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.usgs.gov/special-topics/water-science-school/science/specific-heat-capacity-and-water": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.winespectator.com/webfeature/show/id/Scientists-Unravel-Cabernet-Sauvignon-Genome": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/guides/cook-it-in-cast-iron/cast-iron-what-it-is-and-its-benefits": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://en.wikipedia.org/wiki/Tej": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.smithsonianmag.com/arts-culture/a-brief-history-of-chocolate-21860917/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://he.wikipedia.org/wiki/מיד_(משקה)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/articles/1636-the-truth-about-cooking-with-convection": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/how-tos/13972-should-you-be-using-your-oven-s-convection-setting": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11764797/": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.jstage.jst.go.jp/article/fstr/26/5/26_643/_html/-char/en": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.americastestkitchen.com/how-tos/6634-for-creamier-hummus-skin-your-chickpeas": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://hal.archives-ouvertes.fr/hal-01467376": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
+  },
+  "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic": {
+    "ok": true,
+    "checkedAt": "2026-12-15"
   }
 }

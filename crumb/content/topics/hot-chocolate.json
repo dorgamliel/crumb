@@ -9,7 +9,7 @@
     "key": "hot-chocolate",
     "width": 960,
     "height": 636,
-    "alt": "שוקו חם בכוס זכוכית עם קצפת ואבקת קקאו",
+    "alt": "שתי כוסות זכוכית של שוקו חם עם קצפת ואבקת קקאו, ולידן קוביות שוקולד מריר",
     "credit": {
       "author": "Tim Sullivan",
       "source": "stocksnap",
@@ -61,11 +61,17 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Hot_chocolate",
       "supports": "ההבדל בין קקאו לשוקולד, משקה המאיה, השינויים באירופה, ואן האוטן והגרסאות האזוריות"
+    },
+    {
+      "title": "A Brief History of Chocolate",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/a-brief-history-of-chocolate-21860917/",
+      "supports": "ברוב ההיסטוריה שלו השוקולד היה משקה מר ולא ממותק, באירופה התחילו להמתיק אותו, וב־1828 כימאי הולנדי הוציא חלק מחמאת הקקאו ויצר אבקה"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-10-18",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-15",
   "keywords": [
     "קקאו",
     "שוקולד חם",

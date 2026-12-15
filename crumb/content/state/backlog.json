@@ -120,16 +120,6 @@
     "kind": "dishes"
   },
   {
-    "id": "monkey-bread",
-    "name": "לחם קופים",
-    "kind": "baking"
-  },
-  {
-    "id": "green-beans",
-    "name": "שעועית ירוקה",
-    "kind": "ingredients"
-  },
-  {
     "id": "grapes",
     "name": "ענבים",
     "kind": "ingredients"
@@ -150,44 +140,9 @@
     "kind": "ingredients"
   },
   {
-    "id": "horseradish",
-    "name": "חזרת",
-    "kind": "ingredients"
-  },
-  {
-    "id": "kneidlach",
-    "name": "קניידלך",
-    "kind": "dishes"
-  },
-  {
     "id": "mina",
     "name": "מינה",
     "kind": "dishes"
-  },
-  {
-    "id": "biryani",
-    "name": "ביריאני",
-    "kind": "dishes"
-  },
-  {
-    "id": "onigiri",
-    "name": "אוניגירי",
-    "kind": "dishes"
-  },
-  {
-    "id": "nucleation",
-    "name": "איך נוצרות בועות",
-    "kind": "science"
-  },
-  {
-    "id": "airplane-food-taste",
-    "name": "הטעם של אוכל במטוס",
-    "kind": "science"
-  },
-  {
-    "id": "garlic-breath",
-    "name": "ריח שום מהפה",
-    "kind": "science"
   },
   {
     "id": "wine-and-fish",
@@ -200,18 +155,8 @@
     "kind": "drinks"
   },
   {
-    "id": "mead",
-    "name": "יין דבש",
-    "kind": "drinks"
-  },
-  {
     "id": "margarita",
     "name": "מרגריטה",
-    "kind": "drinks"
-  },
-  {
-    "id": "cabernet-sauvignon",
-    "name": "קברנה סוביניון",
     "kind": "drinks"
   },
   {
@@ -225,11 +170,6 @@
     "kind": "drinks"
   },
   {
-    "id": "toaster-oven",
-    "name": "טוסטר אובן",
-    "kind": "techniques"
-  },
-  {
     "id": "electric-kettle",
     "name": "קומקום חשמלי",
     "kind": "techniques"
@@ -237,11 +177,6 @@
   {
     "id": "shabbat-hot-plate",
     "name": "פלטת שבת",
-    "kind": "techniques"
-  },
-  {
-    "id": "vegetable-peeler",
-    "name": "קולפן",
     "kind": "techniques"
   },
   {
@@ -260,18 +195,8 @@
     "kind": "baking"
   },
   {
-    "id": "bao",
-    "name": "באו",
-    "kind": "baking"
-  },
-  {
     "id": "opera-cake",
     "name": "עוגת אופרה",
-    "kind": "baking"
-  },
-  {
-    "id": "tres-leches",
-    "name": "טרס לצ׳ס",
     "kind": "baking"
   },
   {
