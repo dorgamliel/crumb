@@ -25,11 +25,6 @@
     "kind": "dishes"
   },
   {
-    "id": "egg-float-test",
-    "name": "ביצה שצפה במים",
-    "kind": "science"
-  },
-  {
     "id": "sangria",
     "name": "סנגריה",
     "kind": "drinks"
@@ -47,11 +42,6 @@
   {
     "id": "spatchcock",
     "name": "עוף פתוח כפרפר",
-    "kind": "techniques"
-  },
-  {
-    "id": "kitchen-thermometer",
-    "name": "מדחום מטבח",
     "kind": "techniques"
   },
   {
@@ -115,19 +105,9 @@
     "kind": "techniques"
   },
   {
-    "id": "bruschetta",
-    "name": "ברוסקטה",
-    "kind": "dishes"
-  },
-  {
     "id": "grapes",
     "name": "ענבים",
     "kind": "ingredients"
-  },
-  {
-    "id": "massaging-kale",
-    "name": "עיסוי קייל",
-    "kind": "techniques"
   },
   {
     "id": "green-garlic",
@@ -145,11 +125,6 @@
     "kind": "dishes"
   },
   {
-    "id": "wine-and-fish",
-    "name": "יין אדום ודגים",
-    "kind": "science"
-  },
-  {
     "id": "kvass",
     "name": "קוואס",
     "kind": "drinks"
@@ -162,11 +137,6 @@
   {
     "id": "sugarcane-juice",
     "name": "מיץ קני סוכר",
-    "kind": "drinks"
-  },
-  {
-    "id": "raspberry-syrup",
-    "name": "מיץ פטל",
     "kind": "drinks"
   },
   {
@@ -190,18 +160,313 @@
     "kind": "baking"
   },
   {
-    "id": "taboon",
-    "name": "לחם טאבון",
-    "kind": "baking"
-  },
-  {
-    "id": "opera-cake",
-    "name": "עוגת אופרה",
-    "kind": "baking"
-  },
-  {
     "id": "dabo",
     "name": "דאבו",
     "kind": "baking"
+  },
+  {
+    "id": "watercress",
+    "name": "גרגיר הנחלים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "endive",
+    "name": "עולש",
+    "kind": "ingredients"
+  },
+  {
+    "id": "yuzu",
+    "name": "יוזו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "prunes",
+    "name": "שזיפים מיובשים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "white-pepper",
+    "name": "פלפל לבן",
+    "kind": "ingredients"
+  },
+  {
+    "id": "curry-leaves",
+    "name": "עלי קארי",
+    "kind": "ingredients"
+  },
+  {
+    "id": "farro",
+    "name": "פארו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "panko",
+    "name": "פנקו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "mirin",
+    "name": "מירין",
+    "kind": "ingredients"
+  },
+  {
+    "id": "gochujang",
+    "name": "גוצ׳וג׳אנג",
+    "kind": "ingredients"
+  },
+  {
+    "id": "blue-cheese",
+    "name": "גבינה כחולה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "pecorino",
+    "name": "פקורינו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "cocoa-butter",
+    "name": "חמאת קקאו",
+    "kind": "ingredients"
+  },
+  {
+    "id": "udon",
+    "name": "אודון",
+    "kind": "dishes"
+  },
+  {
+    "id": "pastitsio",
+    "name": "פסטיצ׳ו",
+    "kind": "dishes"
+  },
+  {
+    "id": "pelmeni",
+    "name": "פלמני",
+    "kind": "dishes"
+  },
+  {
+    "id": "khinkali",
+    "name": "חינקלי",
+    "kind": "dishes"
+  },
+  {
+    "id": "pasta-e-ceci",
+    "name": "פסטה עם חומוס",
+    "kind": "dishes"
+  },
+  {
+    "id": "carrot-soup",
+    "name": "מרק גזר",
+    "kind": "dishes"
+  },
+  {
+    "id": "meorav-yerushalmi",
+    "name": "מעורב ירושלמי",
+    "kind": "dishes"
+  },
+  {
+    "id": "osso-buco",
+    "name": "אוסובוקו",
+    "kind": "dishes"
+  },
+  {
+    "id": "pot-au-feu",
+    "name": "פו־טו־פה",
+    "kind": "dishes"
+  },
+  {
+    "id": "tunisian-sandwich",
+    "name": "טוניסאי",
+    "kind": "dishes"
+  },
+  {
+    "id": "french-toast",
+    "name": "פרנץ׳ טוסט",
+    "kind": "dishes"
+  },
+  {
+    "id": "lebkuchen",
+    "name": "לבקוכן",
+    "kind": "baking"
+  },
+  {
+    "id": "molten-chocolate-cake",
+    "name": "סופלה שוקולד",
+    "kind": "baking"
+  },
+  {
+    "id": "pecan-pie",
+    "name": "פאי פקאן",
+    "kind": "baking"
+  },
+  {
+    "id": "cardamom-buns",
+    "name": "לחמניות הל שוודיות",
+    "kind": "baking"
+  },
+  {
+    "id": "fougasse",
+    "name": "פוגאס",
+    "kind": "baking"
+  },
+  {
+    "id": "swiss-roll",
+    "name": "רולדה",
+    "kind": "baking"
+  },
+  {
+    "id": "medovik",
+    "name": "מדוביק",
+    "kind": "baking"
+  },
+  {
+    "id": "zserbo",
+    "name": "זרבו",
+    "kind": "baking"
+  },
+  {
+    "id": "coffee-ring-effect",
+    "name": "טבעת הקפה",
+    "kind": "science"
+  },
+  {
+    "id": "green-ring-yolk",
+    "name": "הטבעת הירוקה בחלמון",
+    "kind": "science"
+  },
+  {
+    "id": "astringency",
+    "name": "עפיצות",
+    "kind": "science"
+  },
+  {
+    "id": "milk-curdling",
+    "name": "למה חלב מתקלקל בקפה",
+    "kind": "science"
+  },
+  {
+    "id": "flour-protein",
+    "name": "חלבון בקמח",
+    "kind": "science"
+  },
+  {
+    "id": "pouring-sound",
+    "name": "הצליל של מים חמים וקרים",
+    "kind": "science"
+  },
+  {
+    "id": "baking-soda-fridge",
+    "name": "סודה לשתייה במקרר",
+    "kind": "science"
+  },
+  {
+    "id": "hot-water-boils-faster",
+    "name": "האם מים חמים רותחים מהר יותר",
+    "kind": "science"
+  },
+  {
+    "id": "spinach-teeth",
+    "name": "שיניים חורקות מתרד",
+    "kind": "science"
+  },
+  {
+    "id": "riesling",
+    "name": "ריזלינג",
+    "kind": "drinks"
+  },
+  {
+    "id": "pinot-noir",
+    "name": "פינו נואר",
+    "kind": "drinks"
+  },
+  {
+    "id": "hard-cider",
+    "name": "סיידר תפוחים מותסס",
+    "kind": "drinks"
+  },
+  {
+    "id": "calvados",
+    "name": "קלבדוס",
+    "kind": "drinks"
+  },
+  {
+    "id": "cognac",
+    "name": "קוניאק",
+    "kind": "drinks"
+  },
+  {
+    "id": "ipa",
+    "name": "בירת איי־פי־איי",
+    "kind": "drinks"
+  },
+  {
+    "id": "sour-beer",
+    "name": "בירה חמוצה",
+    "kind": "drinks"
+  },
+  {
+    "id": "bloody-mary",
+    "name": "בלאדי מרי",
+    "kind": "drinks"
+  },
+  {
+    "id": "manhattan",
+    "name": "מנהטן",
+    "kind": "drinks"
+  },
+  {
+    "id": "spanish-latte",
+    "name": "ספניש לאטה",
+    "kind": "drinks"
+  },
+  {
+    "id": "kitchen-shears",
+    "name": "מספריים למטבח",
+    "kind": "techniques"
+  },
+  {
+    "id": "paring-knife",
+    "name": "סכין קילוף",
+    "kind": "techniques"
+  },
+  {
+    "id": "wooden-spoon",
+    "name": "כף עץ",
+    "kind": "techniques"
+  },
+  {
+    "id": "fish-spatula",
+    "name": "מרית דגים",
+    "kind": "techniques"
+  },
+  {
+    "id": "bread-lame",
+    "name": "סכין חריצה ללחם",
+    "kind": "techniques"
+  },
+  {
+    "id": "bread-machine",
+    "name": "מכונת לחם",
+    "kind": "techniques"
+  },
+  {
+    "id": "dicing-onions",
+    "name": "קיצוץ בצל",
+    "kind": "techniques"
+  },
+  {
+    "id": "resting-meat",
+    "name": "מנוחת בשר",
+    "kind": "techniques"
+  },
+  {
+    "id": "reheating-pizza",
+    "name": "חימום פיצה",
+    "kind": "techniques"
+  },
+  {
+    "id": "shallow-frying",
+    "name": "טיגון רדוד",
+    "kind": "techniques"
   }
 ]

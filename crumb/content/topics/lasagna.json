@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Lasagna",
       "supports": "הגדרה, מקור השם, האזכור מ־1282, המתכון הראשון, עגבניות, גרסאות אזוריות ובצק הפסטה"
+    },
+    {
+      "title": "Lasagne alla Portofino (Pesto Lasagne)",
+      "publisher": "Great Italian Chefs",
+      "url": "https://www.greatitalianchefs.com/recipes/pesto-lasagne-recipe",
+      "supports": "לזניה ליגורית מאזור גנואה בשכבות של פסטה, פסטו ובשמל"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-12-16",
   "addedAt": "2026-10-25",
   "keywords": [
     "לזניה",

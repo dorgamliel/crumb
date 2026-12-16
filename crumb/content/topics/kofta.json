@@ -9,7 +9,7 @@
     "key": "kofta",
     "width": 1280,
     "height": 1282,
-    "alt": "שתי קציצות קבב מוארכות וצלויות בצלחת, לצד עגבנייה, בצל וחציל צלויים",
+    "alt": "שתי קציצות קבב מוארכות וצלויות בצלחת, לצד עגבנייה, בצל וקישוא צלויים",
     "credit": {
       "author": "Daderot",
       "source": "Wikimedia Commons",
@@ -67,10 +67,16 @@
       "publisher": "ויקיפדיה",
       "url": "https://he.wikipedia.org/wiki/קבב",
       "supports": "הקבב בישראל, המילה בתלמוד הבבלי, קבב עיראקי, קבב רומני עם סודה לשתייה"
+    },
+    {
+      "title": "Kufta",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://www.iranicaonline.org/articles/kufta-a-popular-persian-dish",
+      "supports": "קופטה מבשר טלה, בקר או עוף עם אורז ועשבים, קופטה תבריזי בין הגדולות, ומילוי של ביצה קשה ואגוזים בקופטות הגדולות"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-16",
   "addedAt": "2026-11-05",
   "keywords": [
     "קבב",
