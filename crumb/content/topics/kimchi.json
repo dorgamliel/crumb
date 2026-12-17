@@ -2,7 +2,7 @@
   "id": "kimchi",
   "name": "קימצ׳י",
   "headline": "חמוץ בלי טיפת חומץ.",
-  "dek": "קימצ׳י הוא ירק שהומלח ותסס. החמיצות שלו לא מגיעה מבקבוק, אלא מחיידקים שחיו על הכרוב מלכתחילה.",
+  "dek": "החמיצות של קימצ׳י לא מגיעה מבקבוק חומץ, אלא מחיידקים שחיו על הכרוב מלכתחילה. המלח רק מפנה להם את הדרך.",
   "kind": "dishes",
   "minutes": 3,
   "image": {
@@ -62,10 +62,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Kimchi-jjigae",
       "supports": "קימצ׳י ותיק כבסיס לתבשיל"
+    },
+    {
+      "title": "Kimjang, making and sharing kimchi in the Republic of Korea",
+      "publisher": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881",
+      "supports": "קימצ׳י כירקות משומרים שמתובלים בתבלינים ובפירות ים תסוסים, ומקומו הקבוע בארוחה הקוריאנית"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-10-09",
   "keywords": [
     "כרוב סיני",

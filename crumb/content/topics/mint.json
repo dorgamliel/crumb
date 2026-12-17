@@ -68,10 +68,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Spearmint",
       "supports": "קרבון כחומר הריח העיקרי ומעט מנתול בנענע משובלת"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2021: press release",
+      "publisher": "The Nobel Prize (nobelprize.org)",
+      "url": "https://www.nobelprize.org/prizes/medicine/2021/press-release/",
+      "supports": "המנתול שימש לזיהוי קולטן הקור, והקפסאיצין לזיהוי קולטן החום"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-10-18",
   "keywords": [
     "מנטה",

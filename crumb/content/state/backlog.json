@@ -140,11 +140,6 @@
     "kind": "drinks"
   },
   {
-    "id": "electric-kettle",
-    "name": "קומקום חשמלי",
-    "kind": "techniques"
-  },
-  {
     "id": "shabbat-hot-plate",
     "name": "פלטת שבת",
     "kind": "techniques"
@@ -170,23 +165,8 @@
     "kind": "ingredients"
   },
   {
-    "id": "endive",
-    "name": "עולש",
-    "kind": "ingredients"
-  },
-  {
     "id": "yuzu",
     "name": "יוזו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "prunes",
-    "name": "שזיפים מיובשים",
-    "kind": "ingredients"
-  },
-  {
-    "id": "white-pepper",
-    "name": "פלפל לבן",
     "kind": "ingredients"
   },
   {
@@ -240,11 +220,6 @@
     "kind": "dishes"
   },
   {
-    "id": "pelmeni",
-    "name": "פלמני",
-    "kind": "dishes"
-  },
-  {
     "id": "khinkali",
     "name": "חינקלי",
     "kind": "dishes"
@@ -252,11 +227,6 @@
   {
     "id": "pasta-e-ceci",
     "name": "פסטה עם חומוס",
-    "kind": "dishes"
-  },
-  {
-    "id": "carrot-soup",
-    "name": "מרק גזר",
     "kind": "dishes"
   },
   {
@@ -280,16 +250,6 @@
     "kind": "dishes"
   },
   {
-    "id": "french-toast",
-    "name": "פרנץ׳ טוסט",
-    "kind": "dishes"
-  },
-  {
-    "id": "lebkuchen",
-    "name": "לבקוכן",
-    "kind": "baking"
-  },
-  {
     "id": "molten-chocolate-cake",
     "name": "סופלה שוקולד",
     "kind": "baking"
@@ -297,11 +257,6 @@
   {
     "id": "pecan-pie",
     "name": "פאי פקאן",
-    "kind": "baking"
-  },
-  {
-    "id": "cardamom-buns",
-    "name": "לחמניות הל שוודיות",
     "kind": "baking"
   },
   {
@@ -323,21 +278,6 @@
     "id": "zserbo",
     "name": "זרבו",
     "kind": "baking"
-  },
-  {
-    "id": "coffee-ring-effect",
-    "name": "טבעת הקפה",
-    "kind": "science"
-  },
-  {
-    "id": "green-ring-yolk",
-    "name": "הטבעת הירוקה בחלמון",
-    "kind": "science"
-  },
-  {
-    "id": "astringency",
-    "name": "עפיצות",
-    "kind": "science"
   },
   {
     "id": "milk-curdling",
@@ -390,11 +330,6 @@
     "kind": "drinks"
   },
   {
-    "id": "cognac",
-    "name": "קוניאק",
-    "kind": "drinks"
-  },
-  {
     "id": "ipa",
     "name": "בירת איי־פי־איי",
     "kind": "drinks"
@@ -415,18 +350,8 @@
     "kind": "drinks"
   },
   {
-    "id": "spanish-latte",
-    "name": "ספניש לאטה",
-    "kind": "drinks"
-  },
-  {
     "id": "kitchen-shears",
     "name": "מספריים למטבח",
-    "kind": "techniques"
-  },
-  {
-    "id": "paring-knife",
-    "name": "סכין קילוף",
     "kind": "techniques"
   },
   {

@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Maamoul",
       "supports": "סולת וחמאה, מנוחת הבצק, המילויים והתיבול, דפוסי העץ, החגים והקשר לכליצ׳ה ולכעכ"
+    },
+    {
+      "title": "Mahmoul",
+      "publisher": "King Arthur Baking",
+      "url": "https://www.kingarthurbaking.com/recipes/mahmoul-recipe",
+      "supports": "מילוי תמרים בניחוח תפוז, מילויי פיסטוק ואגוזי מלך, לחיצה לדפוס או עיצוב ביד, עוגייה חגיגית במזרח התיכון"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-17",
   "addedAt": "2026-10-26",
   "keywords": [
     "מעמול תמרים",
