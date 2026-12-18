@@ -49,7 +49,7 @@
   },
   "https://en.wikipedia.org/wiki/Maillard_reaction": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Salt": {
     "ok": true,
@@ -267,7 +267,7 @@
   },
   "https://en.wikipedia.org/wiki/Nut_(fruit)": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Roasting": {
     "ok": true,
@@ -442,7 +442,7 @@
   },
   "https://en.wikipedia.org/wiki/Convection_oven": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Chocolate_chip_cookie": {
     "ok": true,
@@ -471,7 +471,7 @@
   },
   "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity": {
     "ok": true,
-    "checkedAt": "2026-10-18"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/blog/2015/04/27/creaming-butter-and-sugar": {
     "ok": true,
@@ -695,7 +695,7 @@
   },
   "https://en.wikipedia.org/wiki/Coffee": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-18"
   },
   "https://pubmed.ncbi.nlm.nih.gov/?term=role+of+dissolved+cations+in+coffee+extraction": {
     "ok": true,
@@ -732,7 +732,7 @@
   },
   "https://en.wikipedia.org/wiki/Pecorino_romano": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Espresso_machine": {
     "ok": true,
@@ -845,7 +845,7 @@
   },
   "https://en.wikipedia.org/wiki/Cocoa_butter": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Chlorophyll": {
     "ok": true,
@@ -1176,7 +1176,7 @@
   },
   "https://en.wikipedia.org/wiki/Mozzarella": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Croissant": {
     "ok": true,
@@ -1188,7 +1188,7 @@
   },
   "https://en.wikipedia.org/wiki/Pasta_filata": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Chocolate_brownie": {
     "ok": true,
@@ -1527,11 +1527,11 @@
   },
   "https://en.wikipedia.org/wiki/Iced_tea": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Cold_brew_tea": {
     "ok": true,
-    "checkedAt": "2026-10-26"
+    "checkedAt": "2026-12-18"
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252450/": {
     "ok": true,
@@ -1641,7 +1641,7 @@
   },
   "https://en.wikipedia.org/wiki/Moussaka": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Clarified_butter": {
     "ok": true,
@@ -2146,7 +2146,7 @@
   },
   "https://en.wikipedia.org/wiki/Molasses": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Leidenfrost_effect": {
     "ok": true,
@@ -2705,7 +2705,7 @@
   },
   "https://en.wikipedia.org/wiki/Hard_candy": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Sugar_glass": {
     "ok": true,
@@ -3015,7 +3015,7 @@
   },
   "https://en.wikipedia.org/wiki/Honey_cake": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Dried_apricot": {
     "ok": true,
@@ -3128,11 +3128,11 @@
   },
   "https://en.wikipedia.org/wiki/Ice_crystal": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Ice": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Ostwald_ripening": {
     "ok": true,
@@ -3558,7 +3558,7 @@
   },
   "https://en.wikipedia.org/wiki/Rolling_pin": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-18"
   },
   "https://www.canr.msu.edu/news/all-fruit-and-vegetables-are-not-created-equal-when-it-comes-to-proper-storage-conditions": {
     "ok": true,
@@ -4076,7 +4076,7 @@
   },
   "https://en.wikipedia.org/wiki/Mustard_(condiment)": {
     "ok": true,
-    "checkedAt": "2026-11-08"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/blog/2024/02/06/desired-dough-temperature": {
     "ok": false,
@@ -4604,7 +4604,7 @@
   },
   "https://www.uoguelph.ca/foodscience/book-page/ice-cream-structure": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Food_physical_chemistry": {
     "ok": true,
@@ -4711,7 +4711,7 @@
   },
   "https://www.uoguelph.ca/foodscience/book-page/ice-cream-storage-and-shelf-life": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-18"
   },
   "https://www.uoguelph.ca/foodscience/book-page/ice-cream-ingredients": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -5092,7 +5092,7 @@
   },
   "https://www.americastestkitchen.com/articles/6932-7-things-to-know-about-your-oven-that-will-make-you-a-better-cook": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/articles/5541-why-your-oven-rack-location-matters": {
     "ok": true,
@@ -5319,7 +5319,7 @@
   },
   "https://www.americastestkitchen.com/recipes/6893-vanilla-ice-cream": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/recipes/vanilla-ice-cream-recipe": {
     "ok": false,
@@ -5352,7 +5352,7 @@
   },
   "https://www.americastestkitchen.com/recipes/17004-vanilla-ice-cream": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/taste_tests/140-baking-powder": {
     "ok": true,
@@ -6586,7 +6586,7 @@
   },
   "https://www.americastestkitchen.com/articles/5116-how-to-make-the-ultimate-ice-cream-cake": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-18"
   },
   "https://www.nobelprize.org/prizes/medicine/2021/press-release/": {
     "ok": true,
@@ -6986,7 +6986,7 @@
   },
   "https://www.americastestkitchen.com/articles/5614-what-is-convection-ask-paul": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/the-nosher/persian-tahdig/": {
     "ok": false,
@@ -7274,15 +7274,15 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=1": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=2": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Grape_juice": {
     "ok": true,
@@ -7290,11 +7290,11 @@
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=3": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/sitemap.xml?page=4": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/blog/2023/02/08/how-to-melt-chocolate": {
     "ok": true,
@@ -7393,7 +7393,7 @@
   },
   "https://www.myjewishlearning.com/sitemap_index.xml": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/post-sitemap.xml": {
     "ok": true,
@@ -7455,19 +7455,19 @@
   },
   "https://www.myjewishlearning.com/recipe-sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/nosher-sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/nosher-sitemap2.xml": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/nosher-sitemap3.xml": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.myjewishlearning.com/the-nosher/you-are-going-to-love-this-israeli-no-bake-chocolate-dessert/": {
     "ok": true,
@@ -7990,19 +7990,19 @@
   },
   "https://www.americastestkitchen.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/sitemap/articles.xml": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/sitemap/how_tos.xml": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/sitemap/reviews.xml": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/sitemap/guides.xml": {
     "ok": false,
@@ -8943,7 +8943,7 @@
   },
   "https://scienceinthecity.stanford.edu/resources/the-science-of-ice-cream": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-12-18"
   },
   "https://van.physics.illinois.edu/qa/listing.php?id=1580": {
     "ok": false,
@@ -9014,7 +9014,7 @@
   },
   "https://en.wikipedia.org/wiki/Cider": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Apple_cider": {
     "ok": true,
@@ -10013,7 +10013,7 @@
   },
   "https://www.americastestkitchen.com/sitemap/recipes.xml": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/how-tos/13319-what-are-dried-barberries": {
     "ok": true,
@@ -10768,7 +10768,7 @@
   },
   "https://en.wikipedia.org/wiki/Curdling": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Salat%C4%83_de_vinete": {
     "ok": true,
@@ -11641,7 +11641,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2024/12/03/cookie-storage-containers": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-18"
   },
   "https://annex.exploratorium.edu/cooking/icooks/12-9-02.html": {
     "ok": true,
@@ -13665,7 +13665,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/moussaka": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-18"
   },
   "https://www.bbcgoodfood.com/recipes/spanish-tortilla": {
     "ok": true,
@@ -13883,11 +13883,11 @@
   },
   "https://www.americastestkitchen.com/recipes/15034-moussaka": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/recipes/5180-layered-eggplant-and-lamb-casserole-moussaka": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-18"
   },
   "https://he.wikipedia.org/w/index.php?title=%D7%9C%D7%97%D7%95%D7%97&action=raw": {
     "ok": true,
@@ -15495,7 +15495,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/gingerbread-men": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Turnip": {
     "ok": true,
@@ -15512,7 +15512,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/gingerbread-cookies-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-18"
   },
   "https://www.loveandlemons.com/fried-rice/": {
     "ok": true,
@@ -17289,7 +17289,7 @@
   },
   "https://www.ynet.co.il/vacation/israeltrips/article/5062158": {
     "ok": true,
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-18"
   },
   "https://pubs.nmsu.edu/_h/H620/index.html": {
     "ok": true,
@@ -18240,7 +18240,7 @@
   },
   "https://www.americastestkitchen.com/how-tos/6404-sugar-a-multitasker-in-baking-and-cooking": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-18"
   },
   "https://www.americastestkitchen.com/cooksillustrated/recipes/68-toasted-orzo-with-peas-and-parmesan": {
     "ok": true,
@@ -18475,7 +18475,7 @@
   },
   "https://www.americastestkitchen.com/how-tos/9260-for-a-clearer-stock-simmer-dont-boil": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-18"
   },
   "https://he.wikipedia.org/wiki/בהרט": {
     "ok": true,
@@ -19892,7 +19892,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/rough-puff-pastry": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.bbcgoodfood.com/howto/guide/how-blind-bake": {
     "ok": false,
@@ -20641,7 +20641,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2026/07/29/how-to-soften-brown-sugar": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-18"
   },
   "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/buckwheat-november-grain-month": {
     "ok": false,
@@ -22234,7 +22234,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/sweet-shortcrust-pastry": {
     "ok": true,
-    "checkedAt": "2026-12-12"
+    "checkedAt": "2026-12-18"
   },
   "https://en.wikipedia.org/wiki/Mochi": {
     "ok": true,
@@ -23991,7 +23991,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2024/12/16/light-dark-blackstrap-molasses": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.bbcgoodfood.com/recipes/miso-ramen": {
     "ok": true,
@@ -24221,7 +24221,7 @@
   },
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214042/": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-18"
   },
   "https://www.energy.gov/energysaver/appliances-and-electronics": {
     "ok": false,
@@ -24610,7 +24610,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/european-style-hearth-bread-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-18"
   },
   "https://www.kingarthurbaking.com/recipes/italian-hearth-bread-recipe": {
     "ok": true,
@@ -25943,5 +25943,1669 @@
     "ok": false,
     "status": 404,
     "checkedAt": "2026-12-17"
+  },
+  "https://en.wikipedia.org/wiki/Yuzu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Mirin": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Pecorino": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Udon": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-victoria-sandwich-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.japantimes.co.jp/life/2018/11/17/food/comforting-udon-noodle-recipe-winter-season/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.maff.go.jp/e/data/publish/attach/pdf/index-191.pdf": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/udon-noodle-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/king-arthurs-original-pound-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/rough-puff-pastry-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/kake-udon/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/kitsune-udon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/kake-udon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Pecorino_Romano": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/kitsune-udon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Sanuki_udon": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://citrusvariety.ucr.edu/citrus/yuzu.html": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/citrus-scented-tart-crust-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Cider_apple": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://extension.psu.edu/cider-apple-varieties": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://cider.wsu.edu/cider-apple-varieties/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://extension.umn.edu/fruit/growing-apples-cider": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.ciderguide.com/cider-apple-classification/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.ciderassociation.org/what-is-cider": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/british-almond-jam-tart-bakewell-tart-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=cider+apples+bittersweet+bittersharp+spitters+tannin+classification&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/12755-classic-tart-crust-reduced-sugar": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/5983-sweet-tart-pastry": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://cropsandsoils.extension.wisc.edu/cider-apples": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bjcp.org/exam-certification/cider-judge-program/cider-exam/7-cider-apples-and-perry-pears/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-single-pie-crust-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.diffordsguide.com/g/1221/manhattan-cocktail/history": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Manhattan_(cocktail)": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.diffordsguide.com/g/1221/manhattan-cocktail": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/1247/manhattan-sweet": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/light-rye-bread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/articles/8443-how-to-make-rustic-bread-primer": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=ice+cream+recrystallization+storage+coarse+icy+texture+large+crystals+grow+small+university": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/16642-rustic-boule": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/udon-noodles-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kikkoman.com/en/cookbook/search/recipe/00006141/index.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www3.nhk.or.jp/nhkworld/en/food/recipes/detail/108.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/miso-udon-noodle-soup": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.japan-guide.com/e/e2036.html": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/recipes/udon_noodle_soup_31218": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=ice+cream+recrystallization+storage+ice+crystal+size&retmax=10": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13866559,13804077,13793417,12894592,13502360,13715510,13676909,13661730,13648899,13634352": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://html.duckduckgo.com/html/?q=kake+udon+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=kake+udon+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22ice+recrystallization%22+%22ice+cream%22+texture+storage+review&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12954641,13543750,10742974,12248517,10563748,7063380,13633558,12441127,10779262,12985152,4726959,6518270": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=kitsune%20udon%20recipe%20dashi%20abura-age": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=bbcgoodfood%20udon%20recipe%20dashi": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=kake%20udon%20noodle%20soup%20recipe%20dashi%20mirin%20soy": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6518270/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4726959/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/search?q=udon": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/udon-noodle-soup/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://arxiv.org/abs/2403.14740": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/kitsune-udon/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://html.duckduckgo.com/html/?q=king+arthur+baking+molasses+hygroscopic+soft+gingerbread": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.epicurious.com/recipes/food/views/kitsune-udon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+molasses+gingerbread+soft+crisp": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/homemade-udon-noodles/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://he.wikipedia.org/wiki/יוזו": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/homemade-udon/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kikkoman.com/en/cookbook/glossary/view.php?id=2": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.japantimes.co.jp/life/2014/05/20/food/why-not-add-a-little-booze/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/sitemap/article-lessons.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/how-tos/5390-sugar-types": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/2047-italian-cheeses-to-know": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/how-tos/6479-getting-to-know-supermarket-italian-cheeses": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=pasta+filata+mozzarella+stretching+fibrous+structure+review&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=8157083,5643830,8466675,13817058,4519475,13651476,8712537,9818948,11770297,13564756,12414376,13297632": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8157083/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/how-to-make-udon-noodles/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11327021/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://arxiv.org/html/2403.14740": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://arxiv.org/pdf/2403.14740": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Minnaert_resonance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.justonecookbook.com/udon-noodles/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/sitemap/pages.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/sitemap/collections.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/2140-mortars-and-pestles": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/taste-tests/2399-must-have-mustards": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Pasta_e_ceci": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://it.wikipedia.org/wiki/Pasta_e_ceci": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/pasta-e-ceci": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/pasta-e-ceci": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.theguardian.com/food/2018/jan/15/pasta-e-ceci-chickpeas-recipe-rachel-roddy": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/taste-tests/2399-must-hav": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/pasta-ceci": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/search?q=pasta%20e%20ceci": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=Raqefet+cave+beer+13000+mortars+Stanford+news": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=Rachel%20Roddy%20pasta%20e%20ceci%20recipe%20Guardian": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=pasta%20e%20ceci%20alla%20romana%20acciughe%20ricetta": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/walnuts": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/almonds": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/nuts": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/pecans": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/tag/toasting": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/11/16/how-to-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/11/17/how-to-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/blog/2019/11/13/toasting-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/brothy-pasta-with-chickpeas": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.greatitalianchefs.com/recipes/pasta-e-ceci-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-to-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.epicurious.com/recipes/food/views/pasta-e-ceci": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/articles/how-to-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/how-tos/how-to-toast-nuts": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q3-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q3-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q2-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q1-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q4-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q3-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q2-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q2-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q1-glossary.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q1-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q4-page.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/glossary/molasses-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/glossary/almond-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/glossary/walnut-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/glossary/hazelnut-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/taste-tests/2651-all-about-honey": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/how-tos/6464-using-agave-nectar-in-place-of-honey-in-baking": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/construction-gingerbread-for-gingerbread-houses-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/articles/5435-what-is-mirin-and-how-should-i-use-it": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.nippon.com/en/articles/-/13946": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=molasses+cookies+moisture+hygroscopic+browning+Maillard&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=12130367,12368166,12385502,12940031,10778573,9632225,11437857,13415063": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/articles/1943-a-love-letter-to-rolling-pins": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/1381-rolling-pins": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=hard+candy+amorphous+glass+sucrose&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.reviewed.com/ovens/features/why-oven-temperatures-are-inexact": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13527172,11214042,13283091,12428044,1363750,12290664,13575709,13696781,8137316,11261650": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=amorphous+sugar+glass+candy+crystallization+review&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13527172,11214042,10303157,13283091,12428044,13575709,9572356,12680667,13763363,13696781": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.jamieoliver.com/recipes/pasta/pasta-e-ceci/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/1638-oven-thermometers": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Pot-au-feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/pot-au-feu": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.giallozafferano.com/recipes/Pasta-and-chickpeas.html": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/12079-pasta-e-ceci-pasta-with-chickpeas": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=cold+brew+tea+cold+water+extraction+catechins+caffeine+bitterness&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13216734,6356489,13360794,12405141,10669957,13450637,10669839,13199766,13513488,12166440": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=iced+tea+cold+brewing+Japan&retmax=10&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=6826389,10669839,4283437,12525287,6723667,8433966,3699047,9932355,12385513,5497633": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kikkoman.com/en/shokuiku/umamikotoba/mirin.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://fr.wikipedia.org/wiki/Pot-au-feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/search?q=pot%20au%20feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/search?q=medovik": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/search?q=pecan%20pie": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/pecan-pie": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/pecan-pie-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-pecan-pie-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Pecan_pie": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Medovik": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/russian-honey-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/medovik-russian-honey-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/russian-honey-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.myjewishlearning.com/the-nosher/russian-honey-cake-medovik/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.myjewishlearning.com/the-nosher/medovik-russian-honey-cake/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q3-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q2-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q1-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2007-Q4-post.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408162/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.saveur.com/article/recipes/medovik/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/recipes/medovik": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=medovik": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bing.com/search?q=%D0%BC%D0%B5%D0%B4%D0%BE%D0%B2%D0%B8%D0%BA": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.myjewishlearning.com/?s=medovik": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-make-iced-tea": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-make-gingerbread": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/best-ever-gingerbread-recipes": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/w/api.php?action=parse&page=Medovik&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.rbth.com/russian_kitchen/2017/03/24/russias-most-irresistible-honey-trap-medovik_726656": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/search?q=honey+cake": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://strathprints.strath.ac.uk/67572/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://beanscenemag.com.au/proteins-with-purpose-why-milk-curdles-and-how-to-avoid-it/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11275249/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/sitemap.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/recipes/potaufeu_70427": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/recipes/pasta_e_ceci_52860": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/recipes/pot_au_feu_with_roast_57289": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/w/api.php?action=parse&page=Pot-au-feu&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://fr.wikipedia.org/w/api.php?action=parse&page=Pot-au-feu&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/w/api.php?action=parse&page=Pecan_pie&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.directoalpaladar.com/ingredientes-y-alimentos/que-a-veces-se-corta-leche-bebida-soja-cafe-que-podemos-hacer-para-evitarlo-1": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://fivesenses.com.au/blogs/news/the-trouble-with-soy": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://ru.wikipedia.org/w/api.php?action=parse&page=%D0%9C%D0%B5%D0%B4%D0%BE%D0%B2%D0%B8%D0%BA&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.pecorinoromano.com/en/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.italymagazine.com/featured-story/pecorino-romano-story-behind-one-italys-oldest-and-most-famous-formaggi": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.nationalgeographic.com/travel/top-10/national-food-dishes/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2026-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2025-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2024-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/old-fashioned-pecan-pie-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kingarthurbaking.com/recipes/lyles-golden-syrup-pecan-pie-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2023-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2022-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.foodtimeline.org/foodpies.html": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2021-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2020-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2019-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2018-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/sitemap.xml?page=2": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/sitemap-recipes.xml": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/search?q=russian+honey+cake": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2017-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2016-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2015-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2014-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2013-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2012-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2011-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2010-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2009-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q4-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q3-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q2-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbcgoodfood.com/sitemaps/2008-Q1-recipe.xml": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/pot-au-feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.saveur.com/article/Recipes/Pot-au-Feu/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.saveur.com/article/recipes/pot-au-feu/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://cuisine.journaldesfemmes.fr/recette/176020-pot-au-feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/food/search?q=pot+au+feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/8335-simple-pot-au-feu": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/recipes/8574-pasta-e-ceci-pasta-with-chickpeas": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.myjewishlearning.com/the-nosher/russian-comfort-food-is-making-a-comeback-in-israel/": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bbc.co.uk/robots.txt": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.epicurious.com/recipes/food/views/medovik-russian-honey-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/medovik": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.bonappetit.com/recipe/honey-cake-medovik": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.epicurious.com/recipes/food/views/russian-honey-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.saveur.com/recipes/medovik-russian-honey-cake/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.theguardian.com/food/2020/jan/18/olia-hercules-medovik-honey-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
+  },
+  "https://he.wikipedia.org/w/api.php?action=parse&page=%D7%9E%D7%93%D7%95%D7%91%D7%99%D7%A7&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://de.wikipedia.org/w/api.php?action=parse&page=Medowik&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://ru.wikipedia.org/w/api.php?action=parse&page=%D0%9C%D0%B5%D0%B4%D0%BE%D0%B2%D0%B8%D0%BA_(%D1%82%D0%BE%D1%80%D1%82)&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://ru.wikipedia.org/wiki/Медовик_(торт)": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.kommersant.ru/doc/4365272": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://www.americastestkitchen.com/how-tos/6548-hot-or-cold-water-for-stock": {
+    "ok": true,
+    "checkedAt": "2026-12-18"
+  },
+  "https://la.wikisource.org/wiki/Sermones_(Horatius)/Liber_I/Satura_VI": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-18"
   }
 }

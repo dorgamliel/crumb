@@ -90,18 +90,8 @@
     "kind": "drinks"
   },
   {
-    "id": "rolling-pin",
-    "name": "מערוך",
-    "kind": "techniques"
-  },
-  {
     "id": "silicone-molds",
     "name": "תבניות סיליקון",
-    "kind": "techniques"
-  },
-  {
-    "id": "oven-thermometer",
-    "name": "מדחום תנור",
     "kind": "techniques"
   },
   {
@@ -165,11 +155,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "yuzu",
-    "name": "יוזו",
-    "kind": "ingredients"
-  },
-  {
     "id": "curry-leaves",
     "name": "עלי קארי",
     "kind": "ingredients"
@@ -185,11 +170,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "mirin",
-    "name": "מירין",
-    "kind": "ingredients"
-  },
-  {
     "id": "gochujang",
     "name": "גוצ׳וג׳אנג",
     "kind": "ingredients"
@@ -200,21 +180,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "pecorino",
-    "name": "פקורינו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "cocoa-butter",
-    "name": "חמאת קקאו",
-    "kind": "ingredients"
-  },
-  {
-    "id": "udon",
-    "name": "אודון",
-    "kind": "dishes"
-  },
-  {
     "id": "pastitsio",
     "name": "פסטיצ׳ו",
     "kind": "dishes"
@@ -222,11 +187,6 @@
   {
     "id": "khinkali",
     "name": "חינקלי",
-    "kind": "dishes"
-  },
-  {
-    "id": "pasta-e-ceci",
-    "name": "פסטה עם חומוס",
     "kind": "dishes"
   },
   {
@@ -240,11 +200,6 @@
     "kind": "dishes"
   },
   {
-    "id": "pot-au-feu",
-    "name": "פו־טו־פה",
-    "kind": "dishes"
-  },
-  {
     "id": "tunisian-sandwich",
     "name": "טוניסאי",
     "kind": "dishes"
@@ -252,11 +207,6 @@
   {
     "id": "molten-chocolate-cake",
     "name": "סופלה שוקולד",
-    "kind": "baking"
-  },
-  {
-    "id": "pecan-pie",
-    "name": "פאי פקאן",
     "kind": "baking"
   },
   {
@@ -270,28 +220,13 @@
     "kind": "baking"
   },
   {
-    "id": "medovik",
-    "name": "מדוביק",
-    "kind": "baking"
-  },
-  {
     "id": "zserbo",
     "name": "זרבו",
     "kind": "baking"
   },
   {
-    "id": "milk-curdling",
-    "name": "למה חלב מתקלקל בקפה",
-    "kind": "science"
-  },
-  {
     "id": "flour-protein",
     "name": "חלבון בקמח",
-    "kind": "science"
-  },
-  {
-    "id": "pouring-sound",
-    "name": "הצליל של מים חמים וקרים",
     "kind": "science"
   },
   {
@@ -320,11 +255,6 @@
     "kind": "drinks"
   },
   {
-    "id": "hard-cider",
-    "name": "סיידר תפוחים מותסס",
-    "kind": "drinks"
-  },
-  {
     "id": "calvados",
     "name": "קלבדוס",
     "kind": "drinks"
@@ -342,11 +272,6 @@
   {
     "id": "bloody-mary",
     "name": "בלאדי מרי",
-    "kind": "drinks"
-  },
-  {
-    "id": "manhattan",
-    "name": "מנהטן",
     "kind": "drinks"
   },
   {

@@ -42,7 +42,7 @@
     {
       "target": "lasagna",
       "kind": "relative",
-      "why": "עוד מאפה של שכבות עם רוטב בשר ובשמל, שכל רכיב בו מבושל לפני האפייה."
+      "why": "עוד מאפה של שכבות עם רוטב בשר ובשמל, שמכינים אותם לפני האפייה."
     },
     {
       "target": "stuffed-vegetables",
@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Moussaka",
       "supports": "מקור השם, המתכון מהמאה ה־13, המתכון של צלמנטס, הגרסאות בטורקיה, במצרים, בלבנון ובבלקן"
+    },
+    {
+      "title": "Moussaka",
+      "publisher": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/recipes/moussaka",
+      "supports": "המוסקה היוונית כמנה בשכבות של חציל ובשר כבש טחון מתחת לבשמל, פרוסות חציל מטוגנות בשמן עד שהן מתרככות, רוטב בשר עם בצל, שום, עגבניות וקינמון שמבשלים בסיר נפרד, ואפייה עד שהחלק העליון משחים"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-18",
   "addedAt": "2026-10-26",
   "keywords": [
     "מוסקה יוונית",

@@ -48,6 +48,9 @@ async function politeFetch(url, { tries = 5 } = {}) {
     if (res && res.status !== 429 && res.status < 500) throw new Error(`${res.status} for ${url}`);
     if (attempt === tries - 1) break; // no point waiting after the last try
     const retryAfter = Number(res?.headers.get("retry-after")) || 0;
+    // A host that asks for more than two minutes (Openverse sends hours when throttled) is
+    // given up on now, so the caller can fall back instead of sleeping through the run.
+    if (retryAfter > 120) break;
     await sleep(Math.max(retryAfter * 1000, 2000 * 2 ** attempt));
   }
   throw new RateLimited(`gave up on ${host} after ${tries} tries`);
