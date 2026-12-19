@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Polenta",
       "supports": "הגדרה, אזורים, גודל טחינה, אטימולוגיה, היסטוריה, זמן ויחס הבישול, פולנטה מהירה וסודה לשתייה"
+    },
+    {
+      "title": "How to cook with polenta",
+      "publisher": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/howto/guide/how-cook-polenta",
+      "supports": "דרגות טחינה מגסה לדקה, בישול מסורתי של עד 50 דקות לפי גודל הטחינה, וערבוב קבוע כדי שהעמילן יתפרק למרקם חלק"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-19",
   "addedAt": "2026-10-21",
   "keywords": [
     "קמח תירס",

@@ -13,7 +13,7 @@
   },
   "https://en.wikipedia.org/wiki/Pita": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Sodium_bicarbonate": {
     "ok": true,
@@ -101,11 +101,11 @@
   },
   "https://en.wikipedia.org/wiki/Syn-Propanethial-S-oxide": {
     "ok": true,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Onion": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Hollandaise_sauce": {
     "ok": true,
@@ -291,7 +291,7 @@
   },
   "https://en.wikipedia.org/wiki/Flour": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Vanilla": {
     "ok": true,
@@ -475,7 +475,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2015/04/27/creaming-butter-and-sugar": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Butter": {
     "ok": true,
@@ -1058,7 +1058,7 @@
   },
   "https://en.wikipedia.org/wiki/Polenta": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Magnesium_in_biology": {
     "ok": true,
@@ -1124,7 +1124,7 @@
   },
   "https://en.wikipedia.org/wiki/Pistachio": {
     "ok": true,
-    "checkedAt": "2026-10-22"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Matzo": {
     "ok": true,
@@ -1244,11 +1244,11 @@
   },
   "https://en.wikipedia.org/wiki/Pine_nut": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Pinus_pinea": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Spice": {
     "ok": true,
@@ -1300,7 +1300,7 @@
   },
   "https://en.wikipedia.org/wiki/Rancidification": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Harissa": {
     "ok": true,
@@ -1378,7 +1378,7 @@
   },
   "https://en.wikipedia.org/wiki/Olive_oil": {
     "ok": true,
-    "checkedAt": "2026-10-24"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Horchata": {
     "ok": true,
@@ -1471,7 +1471,7 @@
   },
   "https://en.wikipedia.org/wiki/Warmed-over_flavor": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Spherification": {
     "ok": true,
@@ -2025,7 +2025,7 @@
   },
   "https://en.wikipedia.org/wiki/Curry_powder": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Salvia_officinalis": {
     "ok": true,
@@ -2363,7 +2363,7 @@
   },
   "https://en.wikipedia.org/wiki/Peanut": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Wine_and_food_matching": {
     "ok": true,
@@ -2495,7 +2495,7 @@
   },
   "https://en.wikipedia.org/wiki/Chiffon_cake": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Mint_julep": {
     "ok": true,
@@ -2512,7 +2512,7 @@
   "https://www.kingarthurbaking.com/recipes/classic-chiffon-cake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wiktionary.org/wiki/julep": {
     "ok": true,
@@ -2939,7 +2939,7 @@
   "https://www.kingarthurbaking.com/recipes/olive-oil-cake-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-19"
   },
   "https://www.kingarthurbaking.com/blog/2020/05/11/baking-with-olive-oil": {
     "ok": false,
@@ -4017,7 +4017,7 @@
   },
   "https://en.wikipedia.org/wiki/Peanut_butter": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Almond_paste": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -6582,7 +6582,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/chiffon-cake-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-19"
   },
   "https://www.americastestkitchen.com/articles/5116-how-to-make-the-ultimate-ice-cream-cake": {
     "ok": true,
@@ -7731,7 +7731,7 @@
   },
   "https://www.americastestkitchen.com/recipes/9648-olive-oil-cake": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-19"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=ouzo+effect+anethole&retmax=15": {
     "ok": true,
@@ -8611,11 +8611,11 @@
   },
   "https://www.americastestkitchen.com/recipes/11188-pita-bread": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-19"
   },
   "https://www.kingarthurbaking.com/recipes/golden-pita-bread-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-19"
   },
   "https://he.wikipedia.org/wiki/ריבת_חלב": {
     "ok": true,
@@ -8665,7 +8665,7 @@
   },
   "https://www.livescience.com/56214-does-salt-make-water-boil-faster.html": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-19"
   },
   "https://he.wikipedia.org/wiki/%D7%97%D7%9E%D7%99%D7%9F": {
     "ok": true,
@@ -9299,7 +9299,7 @@
   },
   "https://www.americastestkitchen.com/cooksillustrated/how_tos/9169-cold-fermentation-and-flavor-in-yeasted-breads": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-19"
   },
   "https://www.myjewishlearning.com/?s=jachnun": {
     "ok": true,
@@ -11080,11 +11080,11 @@
   },
   "https://www.kingarthurbaking.com/recipes/swiss-meringue-buttercream-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-19"
   },
   "https://www.kingarthurbaking.com/blog/2025/06/23/how-to-fix-broken-buttercream": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-19"
   },
   "https://bakerpedia.com/4-reasons-to-bake-with-lecithin/": {
     "ok": true,
@@ -11513,7 +11513,7 @@
   },
   "https://en.wikipedia.org/wiki/Piperine": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-19"
   },
   "https://pubmed.ncbi.nlm.nih.gov/20460725/": {
     "ok": true,
@@ -12214,7 +12214,7 @@
   },
   "https://www.saveur.com/article/Recipes/Flodni-Apple-Walnut-and-Poppy-Seed-Pastry/": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-19"
   },
   "https://en.wikipedia.org/wiki/Mulukhiyah": {
     "ok": true,
@@ -12675,7 +12675,7 @@
   },
   "https://www.americastestkitchen.com/articles/5284-making-your-pasta-water-work-for-you": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-19"
   },
   "https://www.americastestkitchen.com/cooksillustrated/recipes/5030-hearty-minestrone": {
     "ok": true,
@@ -15042,7 +15042,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/chocolate-chip-cookies-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-19"
   },
   "https://www.bbcgoodfood.com/recipes/ultimate-apple-pie": {
     "ok": true,
@@ -17129,7 +17129,7 @@
   },
   "https://www.bbcgoodfood.com/howto/guide/how-cook-pasta": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-19"
   },
   "https://www.americastestkitchen.com/articles/1212-all-about-acid-cooking-s-most-versatile-ingredient": {
     "ok": true,
@@ -18576,7 +18576,7 @@
   "https://www.kingarthurbaking.com/recipes/ciabatta-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-19"
   },
   "https://www.kingarthurbaking.com/recipes/financiers-recipe": {
     "ok": false,
@@ -19476,7 +19476,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/fresh-pasta-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-19"
   },
   "https://www.americastestkitchen.com/articles/fresh-pasta-with-or-without-machine": {
     "ok": false,
@@ -20110,7 +20110,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/pizza-margherita-4-easy-steps": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-19"
   },
   "https://www.bbcgoodfood.com/recipes/cheese-souffle": {
     "ok": false,
@@ -20326,7 +20326,7 @@
   },
   "https://www.aaaai.org/allergist-resources/ask-the-expert/answers/old-ask-the-experts/cashew-pistachio": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-19"
   },
   "https://www.thermofisher.com/allergy/gb/en/allergen-fact-sheets/cashew-nut.html": {
     "ok": true,
@@ -20476,7 +20476,7 @@
   },
   "https://www.americastestkitchen.com/lessons/articles/1355-know-your-pepper": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-19"
   },
   "https://www.thespicehouse.com/products/pink-peppercorns": {
     "ok": true,
@@ -20513,7 +20513,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/cacio-e-pepe": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-19"
   },
   "https://www.bbcgoodfood.com/recipes/easy-paella": {
     "ok": true,
@@ -21283,7 +21283,7 @@
   "https://www.myjewishlearning.com/the-nosher/flodni/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-19"
   },
   "https://html.duckduckgo.com/html/?q=ajvar+recipe": {
     "ok": true,
@@ -21644,7 +21644,7 @@
   },
   "https://www.bing.com/search?q=flodni+recipe": {
     "ok": true,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-19"
   },
   "https://html.duckduckgo.com/html/?q=flodni%20recipe": {
     "ok": true,
@@ -21653,7 +21653,7 @@
   "https://www.jewishfoodsociety.org/recipes/flodni": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-11"
+    "checkedAt": "2026-12-19"
   },
   "https://www.jewishfoodsociety.org/recipes/hungarian-flodni": {
     "ok": false,
@@ -21783,7 +21783,7 @@
   "https://www.kingarthurbaking.com/recipes/flodni-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-19"
   },
   "https://www.epicurious.com/recipes/food/views/flodni": {
     "ok": false,
@@ -24390,7 +24390,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/pain-de-campagne-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-19"
   },
   "https://www.bbcgoodfood.com/recipes/bruschetta": {
     "ok": false,
@@ -25160,7 +25160,7 @@
   },
   "https://www.bonappetit.com/story/white-pepper": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-19"
   },
   "https://www.epicurious.com/ingredients/what-is-white-pepper-article": {
     "ok": false,
@@ -25194,7 +25194,7 @@
   },
   "https://en.wikipedia.org/wiki/Black_pepper": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-19"
   },
   "https://www.kingarthurbaking.com/recipes/spanakopita-recipe": {
     "ok": false,
@@ -25962,7 +25962,7 @@
   },
   "https://www.bbcgoodfood.com/recipes/classic-victoria-sandwich-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "https://www.japantimes.co.jp/life/2018/11/17/food/comforting-udon-noodle-recipe-winter-season/": {
     "ok": true,
@@ -27607,5 +27607,666 @@
     "ok": false,
     "status": 404,
     "checkedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/Ossobuco": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/chocolate-swiss-roll-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/osso-buco": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/recipes/3442-osso-buco": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.theguardian.com/lifeandstyle/wordofmouth/2014/mar/06/how-to-cook-perfect-osso-buco": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Fougasse": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/fougasse-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Khinkali": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/khinkali": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bonappetit.com/recipe/khinkali": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=how+to+use+a+piping+bag+warm+hands+buttercream+bbcgoodfood&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=peanut+peg+pod+develops+underground+extension+university&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=pistachio+shell+split+ripening+UC+ANR&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=bronze+die+pasta+rough+surface+sauce+durum&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Meorav_Yerushalmi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/מעורב_ירושלמי": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Jerusalem_mixed_grill": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://html.duckduckgo.com/html/?q=flodni+recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.saveur.com/article/recipes/khinkali-georgian-dumplings/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.myjewishlearning.com/the-nosher/?s=flodni": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.theguardian.com/food/2019/nov/23/georgian-dumplings-recipe-khinkali": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbc.com/travel/article/20191216-georgias-giant-dumpling-born-from-conquest": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.saveur.com/article/Recipes/georgian-dumplings": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Fougasse_(bread)": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/fougasse-with-olives-and-herbs-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/fougasse": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/fougasse": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbc.co.uk/food/recipes/fougasse_74618": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.saveur.com/meat-filled-khinkali-dumplings-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/recipes/8720-fougasse": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/rustic-olive-flatbread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/olive-and-onion-fougasse-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=flodni+recipe+site%3Amyjewishlearning.com+OR+site%3Atabletmag.com+OR+site%3Anytimes.com": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.saveur.com/gallery/How-to-Shape-Fougasse": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Farro": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/no-knead-crusty-white-bread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/focaccia-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Emmer": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://plants.ces.ncsu.edu/plants/arachis-hypogaea/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://plants.ces.ncsu.edu/plants/pistacia-vera/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://plants.ces.ncsu.edu/plants/pinus-pinea/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/articles/5576-how-to-cook-farro-tips-recipes-cooks-country": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=pine+nuts+rancid+freezer&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=storing+nuts+freezer+rancid+extension&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=pistachio+harvest+split+shell+ucanr&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=pistachio+dyed+red+shells&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=piping+bag+tips+buttercream+hands+warm&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=extra+virgin+olive+oil+storage+light+heat+ucdavis&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=lipid+oxidation+food+review+pmc&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=bronze+die+pasta&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://html.duckduckgo.com/html/?q=bronze+die+pasta+rough+surface+sauce": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/chewy-chocolate-chip-cookies-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/best-chocolate-chip-cookie": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/chocolate-chip-cookies": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/basic-biscuit-dough": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=bronze+die+pasta+surface&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=8909400,9601503,8834582,7996885,13025786,6963495": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=warmed-over+flavor+meat+iron+lipid+oxidation&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=10930712,13806268,6270652,6811465,13665735,2855180": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=oleocanthal+throat+irritation+olive+oil&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=3073417,4357805,3348175,6765396,4139846,6213726": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=extra+virgin+olive+oil+storage+light+oxidation+polyphenols&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=6446106,13609994,6770508,13112324,13346886,10744258": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Blue_cheese": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3073417/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8834582/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6811465/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://cooksillustrated.com/articles/2447-all-about-blue-cheese": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.nealsyarddairy.co.uk/blogs/cheese/how-cheese-turns-blue": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/taste_tests/2199-blue-cheese": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A2%D7%95%D7%A8%D7%91_%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.ynet.co.il/articles/0,7340,L-2918510,00.html": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=warmed-over+flavor+cooked+meat+heme+iron+release&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=2855180,12341592,12860945,7023396,11597297,13806268": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=6811465,8834582,3073417&retmode=json": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://americanpistachios.org/about-american-pistachios/how-pistachios-grow": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Calvados": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Pinot_noir": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://winefolly.com/grapes/pinot-noir/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.scientificamerican.com/article/is-it-true-that-hot-water/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://van.physics.illinois.edu/qa/listing.php?id=1460": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.cdc.gov/lead-prevention/prevention/drinking-water.html": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/articles/5710-resting-meat-is-worth-it-and-we-ve-got-the-data-to-prove-it": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://amazingribs.com/more-technique-and-science/more-cooking-science/science-of-resting-meat/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.hort.purdue.edu/newcrop/morton/pistachio.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=pistachio+shell+splitting+hull&retmax=8&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=11982797,5717713,13017437,8021622,11740597,8747606,10709598,167886&retmode=json": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC11982797/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747606/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=11982797&retmode=json": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/search?query=oil%20cake%20vs%20butter%20cake": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+oil+cake+moist+butter&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=site%3Akingarthurbaking.com+piping+bag&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=site%3Abbcgoodfood.com+piping+bag&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bing.com/search?q=site%3Aamericastestkitchen.com+oil+versus+butter+cake&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.diffordsguide.com/encyclopedia/1168/bws/calvados": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.diffordsguide.com/g/1168/calvados": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-use-piping-bag": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-pipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-make-buttercream": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/search?q=piping+bag": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.diffordsguide.com/encyclopedia/151/bws/calvados": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/orange-chiffon-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-chiffon-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/olive-oil-chiffon-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.myjewishlearning.com/the-nosher/flodni-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.myjewishlearning.com/the-nosher/hungarian-flodni/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/butter-production": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/butter": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=butter+composition+80%25+fat+16%25+water+review&retmax=6&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=10334117,13780372,10130213,12427694,7231202,12506847&retmode=json": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Chocolate_lava_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Molten_chocolate_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bras.fr/en/molten-chocolate": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/molten-chocolate-cakes-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/chocolate-fondant": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/סופלה_שוקולד": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/סופלה": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-cook-polenta": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/neapolitan-style-pizza-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Calvados_%28brandy%29": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/pizza-napoletana-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/04/10/baking-steel-vs-pizza-stone": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/רולדה": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/07/03/protein-in-flour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/learn/resources/flour-guide": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/blog/2017/04/12/bread-flour-vs-all-purpose-flour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/09/25/protein-percentage-in-flour": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/1192-types-of-flour": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/עלי_קארי": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/עוגת_שוקולד_מותך": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/swiss-roll": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-swiss-roll": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Swiss_roll": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbc.co.uk/food/recipes/mary_berrys_swiss_roll_67348": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/jelly-roll-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.kingarthurbaking.com/recipes/basic-jelly-roll-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/recipes/raspberry-swiss-roll": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Curry_tree": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/glossary/curry-leaves": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bonappetit.com/story/curry-leaves": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Curry_tree&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://heritagegarden.uic.edu/curry-leaf-tree-murraya-koenigii": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://hort.purdue.edu/newcrop/parmar/12.html": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-chop-onion": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-to-chop-an-onion": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://news.cornell.edu/stories/2024/10/sharp-knives-and-slow-cuts-reduce-onion-tears": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-19"
+  },
+  "https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://food.ubc.ca/how-to-dice-an-onion/": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Oleocanthal": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Pasta": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Neapolitan_pizza": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
+  },
+  "https://en.wikipedia.org/wiki/Durum": {
+    "ok": true,
+    "checkedAt": "2026-12-19"
   }
 }

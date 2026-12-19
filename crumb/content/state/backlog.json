@@ -155,16 +155,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "curry-leaves",
-    "name": "עלי קארי",
-    "kind": "ingredients"
-  },
-  {
-    "id": "farro",
-    "name": "פארו",
-    "kind": "ingredients"
-  },
-  {
     "id": "panko",
     "name": "פנקו",
     "kind": "ingredients"
@@ -175,28 +165,8 @@
     "kind": "ingredients"
   },
   {
-    "id": "blue-cheese",
-    "name": "גבינה כחולה",
-    "kind": "ingredients"
-  },
-  {
     "id": "pastitsio",
     "name": "פסטיצ׳ו",
-    "kind": "dishes"
-  },
-  {
-    "id": "khinkali",
-    "name": "חינקלי",
-    "kind": "dishes"
-  },
-  {
-    "id": "meorav-yerushalmi",
-    "name": "מעורב ירושלמי",
-    "kind": "dishes"
-  },
-  {
-    "id": "osso-buco",
-    "name": "אוסובוקו",
     "kind": "dishes"
   },
   {
@@ -205,38 +175,13 @@
     "kind": "dishes"
   },
   {
-    "id": "molten-chocolate-cake",
-    "name": "סופלה שוקולד",
-    "kind": "baking"
-  },
-  {
-    "id": "fougasse",
-    "name": "פוגאס",
-    "kind": "baking"
-  },
-  {
-    "id": "swiss-roll",
-    "name": "רולדה",
-    "kind": "baking"
-  },
-  {
     "id": "zserbo",
     "name": "זרבו",
     "kind": "baking"
   },
   {
-    "id": "flour-protein",
-    "name": "חלבון בקמח",
-    "kind": "science"
-  },
-  {
     "id": "baking-soda-fridge",
     "name": "סודה לשתייה במקרר",
-    "kind": "science"
-  },
-  {
-    "id": "hot-water-boils-faster",
-    "name": "האם מים חמים רותחים מהר יותר",
     "kind": "science"
   },
   {
@@ -247,16 +192,6 @@
   {
     "id": "riesling",
     "name": "ריזלינג",
-    "kind": "drinks"
-  },
-  {
-    "id": "pinot-noir",
-    "name": "פינו נואר",
-    "kind": "drinks"
-  },
-  {
-    "id": "calvados",
-    "name": "קלבדוס",
     "kind": "drinks"
   },
   {
@@ -297,16 +232,6 @@
   {
     "id": "bread-machine",
     "name": "מכונת לחם",
-    "kind": "techniques"
-  },
-  {
-    "id": "dicing-onions",
-    "name": "קיצוץ בצל",
-    "kind": "techniques"
-  },
-  {
-    "id": "resting-meat",
-    "name": "מנוחת בשר",
     "kind": "techniques"
   },
   {

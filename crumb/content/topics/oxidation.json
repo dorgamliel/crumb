@@ -51,10 +51,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Warmed-over_flavor",
       "supports": "טעם המחומם בבשר מבושל, תפקיד הברזל וסף הריח של חומרי הריח"
+    },
+    {
+      "title": "Lipid oxidation and its implications to meat quality and human health",
+      "publisher": "Food Science and Biotechnology, דרך PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6811465/",
+      "supports": "החמצן תוקף את הקשרים הכפולים בתגובת שרשרת, ברזל מזרז את החמצון, טעם המחומם בבשר מבושל, נוגדי חמצון והגבלת המגע עם אוויר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-12-19",
   "addedAt": "2026-10-25",
   "keywords": [
     "שמן מעופש",
@@ -70,7 +76,7 @@
       "כי החימום השני שורף את הסוכרים שבבשר",
       "כי ברזל שמשתחרר בבישול מאיץ את חמצון השומנים",
       "כי הבשר מאבד את כל המים שלו במקרר",
-      "כי המלח שבבשר מתפרק בקור"
+      "כי המלח שבבשר מתפרק בקור ומשנה את טעמו"
     ],
     "correct": 1,
     "explanation": "הבישול משחרר ברזל מחלבוני הבשר, והברזל מזרז את התגובה בין החמצן לשומנים. נוצרות מולקולות קטנות עם ריח חזק, שמורגשות בעיקר כשמחממים את הבשר שוב."

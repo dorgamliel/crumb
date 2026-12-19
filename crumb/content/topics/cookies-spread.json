@@ -122,5 +122,70 @@
   "review": {
     "checkedAt": "2026-10-18",
     "notes": "Sources support butter melting 32-35C, flour/milk/eggs/shortening/soda effects, eggs one at a time, 1938 overnight chill per Corriher; photo shows chocolate chip cookies on rack, removed inaccurate 'flat' from alt."
+  },
+  "recipe": {
+    "serves": 10,
+    "minutes": 32,
+    "ingredients": [
+      {
+        "amount": 120,
+        "unit": "גרם",
+        "item": "חמאה רכה"
+      },
+      {
+        "amount": 75,
+        "unit": "גרם",
+        "item": "סוכר חום בהיר"
+      },
+      {
+        "amount": 75,
+        "unit": "גרם",
+        "item": "סוכר דק"
+      },
+      {
+        "amount": 1,
+        "item": "ביצה בינונית"
+      },
+      {
+        "amount": 1,
+        "unit": "כפית",
+        "item": "תמצית וניל"
+      },
+      {
+        "amount": 180,
+        "unit": "גרם",
+        "item": "קמח לבן"
+      },
+      {
+        "amount": 0.5,
+        "unit": "כפית",
+        "item": "סודה לשתייה"
+      },
+      {
+        "amount": 0.25,
+        "unit": "כפית",
+        "item": "מלח"
+      },
+      {
+        "amount": 150,
+        "unit": "גרם",
+        "item": "שוקולד מריר, קצוץ לגושים"
+      }
+    ],
+    "steps": [
+      "חממו תנור ל־180 מעלות, או ל־160 מעלות בטורבו, ורפדו שתי תבניות בנייר אפייה.",
+      "הקציפו את החמאה עם שני סוגי הסוכר כמה דקות, עד שהתערובת בהירה ואוורירית מאוד.",
+      "הוסיפו את הביצה והווניל וטרפו, עד שהם נבלעים והתערובת אחידה.",
+      "ערבבו פנימה את הקמח, הסודה לשתייה, השוקולד והמלח, רק עד שלא נשאר קמח יבש.",
+      "הניחו על התבניות 10 כפות גדושות של בצק, עם הרבה מקום ביניהן, כי בתנור הן מתפשטות.",
+      "אפו 10 עד 12 דקות, עד שהשוליים יציבים והמרכז עדיין רך. העוגיות מתקשות מעט כשהן מתקררות.",
+      "השאירו אותן על התבנית כמה דקות, ואז אכלו חמות או העבירו לרשת לצינון מלא."
+    ],
+    "note": "כל מנה היא עוגייה גדולה. במקור משתמשים בסוכר קנים דק בגוון זהוב. העוגיות נשמרות בקופסה אטומה עד שלושה ימים, ואפשר גם להקפיא אותן.",
+    "source": {
+      "title": "Easy chocolate chip cookies",
+      "publisher": "BBC Good Food",
+      "url": "https://www.bbcgoodfood.com/recipes/chocolate-chip-cookies"
+    }
   }
 }
