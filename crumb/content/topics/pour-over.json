@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Pour-over_coffee",
       "supports": "שלבי חליטת פילטר, הפריחה ופחמן דו־חמצני, קצב המזיגה וערבול, שטיפת הפילטר, נייר מול מתכת, המצאת פילטר הנייר"
+    },
+    {
+      "title": "Filtering principles",
+      "publisher": "Difford's Guide",
+      "url": "https://www.diffordsguide.com/g/1113/coffee/filtering-principles",
+      "supports": "בפריחה הקפה משחרר פחמן דו־חמצני בשכבת בועות, ומחכים כ־45 שניות לפני שממשיכים למזוג בעיגולים; פילטר הנייר נרשם כפטנט בגרמניה ב־1908; נייר לוכד חלק מהשמנים ונותן קפה צלול וקליל, ופילטר בד מעביר יותר שמנים; שוטפים את פילטר הנייר כדי שטעמו לא יעבור לקפה"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-12-20",
   "addedAt": "2026-10-25",
   "keywords": [
     "פור אובר",

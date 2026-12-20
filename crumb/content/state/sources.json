@@ -17,7 +17,7 @@
   },
   "https://en.wikipedia.org/wiki/Sodium_bicarbonate": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Baking_powder": {
     "ok": true,
@@ -623,7 +623,7 @@
   },
   "https://en.wikipedia.org/wiki/Lame_(kitchen_tool)": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Dutch_oven": {
     "ok": true,
@@ -829,7 +829,7 @@
   },
   "https://en.wikipedia.org/wiki/Ratatouille": {
     "ok": true,
-    "checkedAt": "2026-10-20"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Lemonade": {
     "ok": true,
@@ -949,7 +949,7 @@
   },
   "https://fr.wikipedia.org/wiki/Grigne": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-20"
   },
   "https://www.kingarthurbaking.com/blog/2017/10/20/bread-scoring-patterns-techniques": {
     "ok": false,
@@ -966,7 +966,7 @@
   },
   "https://en.wikipedia.org/wiki/Spinach": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Cheesecake": {
     "ok": true,
@@ -1033,7 +1033,7 @@
   },
   "https://en.wikipedia.org/wiki/Pesto": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Common_fig": {
     "ok": true,
@@ -1292,7 +1292,7 @@
   },
   "https://en.wikipedia.org/wiki/Walnut": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Muhammara": {
     "ok": true,
@@ -1300,7 +1300,7 @@
   },
   "https://en.wikipedia.org/wiki/Rancidification": {
     "ok": true,
-    "checkedAt": "2026-12-19"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Harissa": {
     "ok": true,
@@ -1447,7 +1447,7 @@
   },
   "https://en.wikipedia.org/wiki/Pour-over_coffee": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Baklava": {
     "ok": true,
@@ -2146,7 +2146,7 @@
   },
   "https://en.wikipedia.org/wiki/Molasses": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Leidenfrost_effect": {
     "ok": true,
@@ -2174,7 +2174,7 @@
   },
   "https://en.wikipedia.org/wiki/Gingerbread": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Surface_tension": {
     "ok": true,
@@ -2218,7 +2218,7 @@
   },
   "https://en.wikipedia.org/wiki/Lebkuchen": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Ginger_snap": {
     "ok": true,
@@ -2288,7 +2288,7 @@
   },
   "https://en.wikipedia.org/wiki/Israeli_couscous": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Biga_(bread)": {
     "ok": false,
@@ -2441,7 +2441,7 @@
   },
   "https://en.wikipedia.org/wiki/Fregula": {
     "ok": true,
-    "checkedAt": "2026-10-30"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Crust_(baking)": {
     "ok": true,
@@ -2585,15 +2585,15 @@
   },
   "https://en.wikipedia.org/wiki/Oxalic_acid": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Calcium_oxalate": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Oxalate": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-20"
   },
   "https://he.wikipedia.org/wiki/תרד_תרבותי": {
     "ok": false,
@@ -2705,11 +2705,11 @@
   },
   "https://en.wikipedia.org/wiki/Hard_candy": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Sugar_glass": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Amorphous_solid": {
     "ok": true,
@@ -3270,7 +3270,7 @@
   },
   "https://en.wikipedia.org/wiki/Whole-wheat_flour": {
     "ok": true,
-    "checkedAt": "2026-11-29"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Linseed_oil": {
     "ok": true,
@@ -4431,7 +4431,7 @@
   },
   "https://en.wikipedia.org/wiki/Mortar_and_pestle": {
     "ok": true,
-    "checkedAt": "2026-11-09"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Aioli": {
     "ok": true,
@@ -4691,15 +4691,15 @@
   },
   "https://en.wikipedia.org/wiki/Plum": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Epicuticular_wax": {
     "ok": true,
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Prune": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Breakfast_cereal": {
     "ok": true,
@@ -7990,19 +7990,19 @@
   },
   "https://www.americastestkitchen.com/sitemap.xml": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/sitemap/articles.xml": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/sitemap/how_tos.xml": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/sitemap/reviews.xml": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/sitemap/guides.xml": {
     "ok": false,
@@ -8445,7 +8445,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/israeli-couscous-pilaf/": {
     "ok": true,
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/articles/how-to-flambe-safely": {
     "ok": false,
@@ -10057,7 +10057,7 @@
   },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014R0251": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-20"
   },
   "https://www.bonappetit.com/recipe/kuku-sabzi": {
     "ok": true,
@@ -12422,7 +12422,7 @@
   },
   "https://en.wikipedia.org/wiki/Loquat": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-20"
   },
   "https://www.bbcgoodfood.com/recipes/basic-omelette": {
     "ok": true,
@@ -12978,7 +12978,7 @@
   },
   "https://www.jewishfoodsociety.org/recipes/fricasse-tunisian-tuna-sandwich": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-20"
   },
   "https://ottolenghi.co.uk/pages/recipes/fricassee-tuna-melt": {
     "ok": true,
@@ -12986,7 +12986,7 @@
   },
   "https://www.ynet.co.il/articles/0,7340,L-4672212,00.html": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Fricassee": {
     "ok": true,
@@ -14572,7 +14572,7 @@
   },
   "https://en.wikipedia.org/wiki/Opuntia_ficus-indica": {
     "ok": true,
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-20"
   },
   "https://en.wikipedia.org/wiki/Gyokuro": {
     "ok": true,
@@ -15512,7 +15512,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/gingerbread-cookies-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.loveandlemons.com/fried-rice/": {
     "ok": true,
@@ -18740,7 +18740,7 @@
   },
   "https://www.americastestkitchen.com/articles/2105-how-to-make-financiers": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/recipes/13711-homemade-chocolate-cannoli": {
     "ok": true,
@@ -19864,7 +19864,7 @@
   },
   "https://en.wikipedia.org/wiki/Canelé": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-20"
   },
   "https://www.kingarthurbaking.com/recipes/pastry-cream-recipe": {
     "ok": true,
@@ -19876,7 +19876,7 @@
   },
   "https://www.saveur.com/how-to-make-canele": {
     "ok": true,
-    "checkedAt": "2026-12-08"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/how-tos/9704-cracking-the-cocoa-nib": {
     "ok": true,
@@ -23854,7 +23854,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2016/12/23/baking-with-molasses": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-20"
   },
   "https://www.kingarthurbaking.com/recipes/steamed-buns-recipe": {
     "ok": false,
@@ -23889,7 +23889,7 @@
   },
   "https://asbe.org/?p=14449": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-20"
   },
   "https://www.americastestkitchen.com/recipes/15390-easy-beef-and-cheese-empanadas": {
     "ok": true,
@@ -23991,7 +23991,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2024/12/16/light-dark-blackstrap-molasses": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-20"
   },
   "https://www.bbcgoodfood.com/recipes/miso-ramen": {
     "ok": true,
@@ -24187,7 +24187,7 @@
   },
   "https://www.scientificamerican.com/article/shattering-sugar-make-movie-ready-sugar-glass/": {
     "ok": true,
-    "checkedAt": "2026-12-15"
+    "checkedAt": "2026-12-20"
   },
   "https://annex.exploratorium.edu/cooking/candy/lolly-pop.html": {
     "ok": true,
@@ -27763,7 +27763,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/no-knead-crusty-white-bread-recipe": {
     "ok": true,
-    "checkedAt": "2026-12-19"
+    "checkedAt": "2026-12-20"
   },
   "https://www.kingarthurbaking.com/recipes/focaccia-recipe": {
     "ok": true,
@@ -28268,5 +28268,602 @@
   "https://en.wikipedia.org/wiki/Durum": {
     "ok": true,
     "checkedAt": "2026-12-19"
+  },
+  "https://he.wikipedia.org/wiki/צבר_מצוי": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://hort.purdue.edu/newcrop/morton/loquat.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Mufleta": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/מופלטה": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Lychee": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Matzah_brei": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/blog/2017/10/26/scoring-bread": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Teiglach": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Sangria": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/api.php?action=parse&page=%D7%A6%D7%91%D7%A8_%D7%9E%D7%A6%D7%95%D7%99&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.walla.co.il/news/israel/1701593": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.globes.co.il/news/article.aspx?did=1001194418": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/blog/2024/05/30/scoring-bread-dough": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/how-tos/13818-decorative-and-functional-bread-scoring": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/blog/2026/01/28/sourdough-designs": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/recipe/moroccan-mufleta-recipe/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/the-nosher/moroccan-mufleta-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/recipe/moroccan-mufleta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/שסק_יפני": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/שסק": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Charoset": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/חרוסת": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/פריקסה": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/כריך_טוניסאי": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/פריקסה_תוניסאי": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/ליצ׳י": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://hort.purdue.edu/newcrop/morton/lychee.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.nationalgeographic.com/travel/article/deconstructing-ratatouille": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://europeancenter.tufts.edu/?p=3197": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/ליצ'י": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.diffordsguide.com/g/1113/coffee/filtering-principles": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.diffordsguide.com/encyclopedia/1071/bws/filtering-coffee-the-techniques": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/1348-mortars-and-pestles": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.177milkstreet.com/2020/02/mortars-and-pestles": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/the-nosher/tunisias-iconic-tuna-sandwich-has-an-incredible-jewish-story/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.jpost.com/food-recipes/article-701310": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/api.php?action=parse&page=%D7%97%D7%A8%D7%95%D7%A1%D7%AA&prop=externallinks&format=json": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/charoset": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/recipe/charoset": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.epicurious.com/recipes/food/views/charoset": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://jta.org/?p=1843193": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/recipes/charoset-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.nippon.com/en/articles/-/13321": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kikkoman.com/en/foodforum/the-japanese-table/32-4.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-white-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/ליצי": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://bakerpedia.com/ingredients/molasses/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Spinach_teeth": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/the-nosher/the-one-trick-you-need-for-the-best-matzah-brei/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/the-nosher/what-is-matzah-brei/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.sciencefocus.com/science/why-does-spinach-make-my-teeth-feel-funny": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/recipe/matzo-brei": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/ashkenazi-charoset": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/sephardi-charoset": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/recipe/apple-walnut-charoset": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Mojito": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://iba-world.com/iba-cocktail/mojito/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.popsci.com/why-does-spinach-make-my-teeth-feel-weird/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/1392/mojito": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/mojito-cocktails": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-mojito": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://carnegiemuseums.org/magazine-archive/1997/novdec/dept5.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.canada.ca/en/health-canada/services/home-garden-safety/safe-use-cookware.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.canada.ca/en/health-canada/services/household-products/safe-use-cookware.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://dejong.ucdavis.edu/sites/g/files/dgvnsk8456/files/files/page/178%20Prune%20Variety%20chapter1%20%282%29Doyle.pdf": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.canada.ca/en/health-canada/services/home-safety/safe-use-cookware.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://ucanr.edu/node/103417": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://fps.ucdavis.edu/treedetails.cfm?v=670": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://extension.oregonstate.edu/food/preservation/preserving-plums-prunes": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/recipe/teiglach/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://jwa.org/blog/eating-jewish-teiglach-ashkenazic-honey-dough-balls": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/recipe/teiglach-2/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.myjewishlearning.com/the-nosher/teiglach/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://toriavey.com/teiglach/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://apps.chhs.colostate.edu/preservesmart/produce/drying/plumsprunes": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/produce-spotlight/plums": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://leitesculinaria.com/99521/recipes-jim-laheys-no-knead-bread.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/recipes/soft-white-dinner-rolls-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.ift.org/food-technology-magazine/prunes-no-longer-a-laughing-matter": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-bread-rolls": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/bread-rolls": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Rosé": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://winefolly.com/deep-dive/how-is-rose-wine-made/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.vinsdeprovence.com/en": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.177milkstreet.com/stories/fregola-easiest-homemade-pasta": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kosher.com/recipe/teiglach-5389": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://winefolly.com/tips/how-is-rose-wine-made/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.ynetnews.com/culture/article/b1ojef00kt": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/רוזה_(יין)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Silicone": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/List_of_thermal_conductivities": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/review/best-silicone-bakeware": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/whole-grains-facts.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-sandwich-bread-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.ynet.co.il/articles/mobile/0,7340,L-4198322,00.html": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.tue.nl/en/news-and-events/news-overview/01-08-2019-the-glass-phase-a-physics-mystery": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://news.uchicago.edu/article/2016/07/12/uchicago-leads-simons-foundation-collaboration-study-physics-glass": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.mako.co.il/food-recipes/recipes_column-cakes/Recipe-696c78409e1df11004.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/recipes/king-arthur-bakerys-vegan-muffins-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/wiki/יין_רוזה": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/recipes/12064-vegan-blueberry-muffins": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Teiglach&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://winefolly.com/deep-dive/why-saignee-is-like-no-other-rose/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://winefolly.com/review/why-saignee-is-like-no-other-rose/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://winefolly.com/tips/why-saignee-is-like-no-other-rose/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/index.php?title=%D7%99%D7%99%D7%9F_%D7%A8%D7%95%D7%96%D7%94&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%95%D7%A4%D7%9C%D7%98%D7%94&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/index.php?title=%D7%A4%D7%A8%D7%99%D7%A7%D7%A1%D7%94_%D7%AA%D7%95%D7%A0%D7%99%D7%A1%D7%90%D7%99&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.ynet.co.il/food/alcoholandnightlife/article/r1hco0sdzx": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9563931/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://jwa.org/blog/eating-jewish-teiglach": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Kitchen_scissors": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://bnjc.co.uk/rosh-hashanah-recipe-teiglach/": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/spatchcock-chicken": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-spatchcock-chicken": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.kingarthurbaking.com/recipes/pain-depi-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Tinto_de_verano": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bbcgoodfood.com/recipes/sangria": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Arm_%26_Hammer": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Spatchcock": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Sodium_bicarbonate&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/w/index.php?title=Arm_%26_Hammer&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.cooksillustrated.com/how_tos/5510-baking-soda-as-odor-absorber": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/how_tos/5510-baking-soda-as-odor-absorber": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Pizza_al_taglio": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/story/kitchen-shears": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/story/best-kitchen-shears": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/story/kitchen-shears-uses": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.bonappetit.com/story/kitchen-shears-underutilized-tool": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.epicurious.com/shopping/best-kitchen-shears-review": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.epicurious.com/expert-advice/why-you-should-use-kitchen-shears-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Trimethylamine": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://he.wikipedia.org/w/index.php?title=%D7%AA%D7%A8%D7%93&action=raw": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/robots.txt": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/how-tos/5868-spinach-and-chalky-residue": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://www.americastestkitchen.com/how-tos/14087-12-different-ways-to-use-your-kitchen-shears": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://eureka.org.il/item/88376/%D7%9E%D7%94%D7%95-%D7%9B%D7%A8%D7%99%D7%9A-%D7%94%D7%A4%D7%A8%D7%99%D7%A7%D7%A1%D7%94": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Scissors": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Ramen": {
+    "ok": true,
+    "checkedAt": "2026-12-20"
   }
 }

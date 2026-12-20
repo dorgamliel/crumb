@@ -194,7 +194,7 @@
       "topics": [
         "kitchri",
         "freezer-burn",
-        "ice-crystals",
+        "freezing-bread",
         "chard",
         "potato-kugel",
         "kashkaval",
@@ -224,12 +224,12 @@
       "topics": [
         "split-pea-soup",
         "cooking-alcohol",
-        "flambe",
+        "retrogradation",
         "lentil-soup",
         "harira",
+        "bread-staling",
         "cardoon",
-        "or-mandarin",
-        "clementine"
+        "or-mandarin"
       ],
       "quiz": "cooking-alcohol"
     }
@@ -303,7 +303,7 @@
       "topics": [
         "celeriac",
         "enzymatic-browning",
-        "cafe-bombon",
+        "sonic-seasoning",
         "kohlrabi",
         "mushroom-soup",
         "cardoon",
@@ -348,16 +348,16 @@
       "title": "הפסקה עם טעם.",
       "subtitle": "כמה דקות פנויות? יש מה לגלות.",
       "topics": [
-        "victoria-sponge",
-        "yuzu",
-        "cake-doming",
         "bergamot",
+        "yuzu",
+        "plating",
+        "french-onion-soup",
         "kumquat",
-        "buttercream",
+        "vichyssoise",
         "hot-chocolate",
         "sahlab"
       ],
-      "quiz": "victoria-sponge"
+      "quiz": "bergamot"
     },
     "evening": {
       "title": "הערב במטבח.",
@@ -381,13 +381,13 @@
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
         "speculoos",
-        "spice-grinder",
-        "baharat",
+        "collagen",
+        "tenderizing-enzymes",
         "rosemary",
         "lupini",
         "palmiers",
-        "french-onion-soup",
-        "vichyssoise"
+        "kiwi",
+        "pumpkin-soup"
       ],
       "quiz": "speculoos"
     },
@@ -410,16 +410,63 @@
       "title": "משהו טוב לסוף היום.",
       "subtitle": "לקרוא בנחת. אולי גם לקבל רעיון למחר.",
       "topics": [
-        "pumpkin-soup",
+        "einspanner",
         "latent-heat",
-        "toasting-rice",
-        "butternut-squash",
-        "carrot-soup",
+        "cafe-bombon",
+        "irish-coffee",
         "arugula",
         "kale",
+        "brussels-sprouts",
         "massaging-kale"
       ],
       "quiz": "latent-heat"
+    }
+  },
+  "2027-01-10": {
+    "morning": {
+      "title": "בוקר של סקרנות.",
+      "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
+      "topics": [
+        "alfajores",
+        "chicory-coffee",
+        "rice-milk",
+        "naan",
+        "caponata",
+        "pu-erh",
+        "fricassee",
+        "grape-leaves"
+      ],
+      "quiz": "chicory-coffee"
+    },
+    "afternoon": {
+      "title": "באמצע היום.",
+      "subtitle": "עצירה קצרה עם משהו טעים לחשוב עליו.",
+      "topics": [
+        "amaretti",
+        "sheet-pan",
+        "spice-grinder",
+        "mastic",
+        "sahlab",
+        "boza",
+        "hot-chocolate",
+        "jerusalem-artichoke"
+      ],
+      "quiz": "amaretti"
+    },
+    "evening": {
+      "title": "לסיים בטעם טוב.",
+      "subtitle": "קריאה איטית ורעיון אחד ששווה לשמור.",
+      "topics": [
+        "grapefruit",
+        "tequila",
+        "clear-ice",
+        "candied-peel",
+        "clementine",
+        "orange-cake",
+        "or-mandarin",
+        "florentines"
+      ],
+      "quiz": "grapefruit"
     }
   }
 }

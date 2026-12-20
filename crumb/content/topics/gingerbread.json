@@ -63,9 +63,9 @@
     },
     {
       "title": "Molasses",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Molasses",
-      "supports": "מולסה מגבירה את משיכת הלחות ומשחימה בתגובת מייאר"
+      "publisher": "BAKERpedia",
+      "url": "https://bakerpedia.com/ingredients/molasses/",
+      "supports": "מולסה, הסירופ הכהה שנשאר אחרי הוצאת הסוכר, שומרת על לחות ועל רכות במאפים, נותנת צבע חום כהה ומשתתפת בתגובת מייאר, ומשמשת בעוגיות ג׳ינג׳ר"
     },
     {
       "title": "Lebkuchen",
@@ -75,7 +75,7 @@
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-20",
   "addedAt": "2026-10-29",
   "keywords": [
     "ג׳ינג׳רברד",

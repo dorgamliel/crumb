@@ -1,37 +1,7 @@
 [
   {
-    "id": "prickly-pear",
-    "name": "צבר",
-    "kind": "ingredients"
-  },
-  {
-    "id": "loquat",
-    "name": "שסק",
-    "kind": "ingredients"
-  },
-  {
     "id": "fava-beans",
     "name": "פול ירוק",
-    "kind": "ingredients"
-  },
-  {
-    "id": "haroset",
-    "name": "חרוסת",
-    "kind": "dishes"
-  },
-  {
-    "id": "matzah-brei",
-    "name": "מצה בריי",
-    "kind": "dishes"
-  },
-  {
-    "id": "sangria",
-    "name": "סנגריה",
-    "kind": "drinks"
-  },
-  {
-    "id": "lychee",
-    "name": "ליצ׳י",
     "kind": "ingredients"
   },
   {
@@ -68,31 +38,6 @@
     "id": "etrog",
     "name": "אתרוג",
     "kind": "ingredients"
-  },
-  {
-    "id": "rose-wine",
-    "name": "יין רוזה",
-    "kind": "drinks"
-  },
-  {
-    "id": "teiglach",
-    "name": "טייגלך",
-    "kind": "baking"
-  },
-  {
-    "id": "mufleta",
-    "name": "מופלטה",
-    "kind": "baking"
-  },
-  {
-    "id": "mojito",
-    "name": "מוחיטו",
-    "kind": "drinks"
-  },
-  {
-    "id": "silicone-molds",
-    "name": "תבניות סיליקון",
-    "kind": "techniques"
   },
   {
     "id": "grapes",
@@ -170,24 +115,9 @@
     "kind": "dishes"
   },
   {
-    "id": "tunisian-sandwich",
-    "name": "טוניסאי",
-    "kind": "dishes"
-  },
-  {
     "id": "zserbo",
     "name": "זרבו",
     "kind": "baking"
-  },
-  {
-    "id": "baking-soda-fridge",
-    "name": "סודה לשתייה במקרר",
-    "kind": "science"
-  },
-  {
-    "id": "spinach-teeth",
-    "name": "שיניים חורקות מתרד",
-    "kind": "science"
   },
   {
     "id": "riesling",
@@ -208,11 +138,6 @@
     "id": "bloody-mary",
     "name": "בלאדי מרי",
     "kind": "drinks"
-  },
-  {
-    "id": "kitchen-shears",
-    "name": "מספריים למטבח",
-    "kind": "techniques"
   },
   {
     "id": "wooden-spoon",
