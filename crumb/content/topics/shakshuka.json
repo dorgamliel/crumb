@@ -56,10 +56,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Shakshouka",
       "supports": "הרכב המנה, מקור השם, ההשערות על מקורה והגרסאות השונות"
+    },
+    {
+      "title": "Shakshuka",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs",
+      "supports": "רוטב העגבניות והפלפלים מתבשל עד שהוא מסמיך לפני שמוסיפים את הביצים, ומכסה על המחבת מבשל את הביצים גם מלמעלה ולא רק מלמטה"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-21",
   "addedAt": "2026-10-09",
   "keywords": [
     "ביצים ברוטב עגבניות",

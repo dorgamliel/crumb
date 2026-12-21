@@ -42,7 +42,7 @@
     {
       "target": "zaatar",
       "kind": "relative",
-      "why": "הסומק הוא חלק מתערובת הזעתר ונותן לה את החמיצות ואת הצבע."
+      "why": "הסומק הוא חלק מתערובת הזעתר ונותן לה את החמיצות."
     },
     {
       "target": "lemon",
@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Sumac",
       "supports": "המין המשמש כתבלין, משפחת הצמח, מקור השם, חומצה מאלית, טאנינים ושימושים במטבח"
+    },
+    {
+      "title": "Sour Powders: Like Vinegar in Powdered Form",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/articles/6830-sour-powders-like-vinegar-in-powdered-form",
+      "supports": "הסומק שנמכר כתבלין מגיע בעיקר מאוג הבורסקאים, שפירותיו האדומים מיובשים ונטחנים לאבקה חמצמצה; הוא רכיב מרכזי בזעתר ומתאים על חומוס ועל בשר צלוי"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-21",
   "addedAt": "2026-10-09",
   "keywords": [
     "סומאק",

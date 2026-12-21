@@ -133,7 +133,7 @@
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Edible_mushroom": {
     "ok": true,
@@ -223,7 +223,7 @@
   },
   "https://en.wikipedia.org/wiki/Za%27atar": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Zest_(ingredient)": {
     "ok": true,
@@ -247,7 +247,7 @@
   },
   "https://en.wikipedia.org/wiki/Sumac": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Fudge": {
     "ok": true,
@@ -283,7 +283,7 @@
   },
   "https://en.wikipedia.org/wiki/Saffron": {
     "ok": true,
-    "checkedAt": "2026-10-09"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Almond": {
     "ok": true,
@@ -853,7 +853,7 @@
   },
   "https://en.wikipedia.org/wiki/Date_honey": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Pheophytin": {
     "ok": true,
@@ -870,7 +870,7 @@
   },
   "https://he.wikipedia.org/wiki/סילאן": {
     "ok": true,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Docker_(baking)": {
     "ok": false,
@@ -1144,7 +1144,7 @@
   },
   "https://en.wikipedia.org/wiki/Shawarma": {
     "ok": true,
-    "checkedAt": "2026-11-12"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Vinegar": {
     "ok": true,
@@ -1164,7 +1164,7 @@
   },
   "https://en.wikipedia.org/wiki/Rugelach": {
     "ok": true,
-    "checkedAt": "2026-12-09"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Moka_pot": {
     "ok": true,
@@ -1172,7 +1172,7 @@
   },
   "https://he.wikipedia.org/wiki/רוגלך": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Mozzarella": {
     "ok": true,
@@ -1220,7 +1220,7 @@
   },
   "https://en.wikipedia.org/wiki/Salep": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Meat_tenderness": {
     "ok": true,
@@ -1810,7 +1810,7 @@
   },
   "https://en.wikipedia.org/wiki/Turmeric": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-21"
   },
   "https://he.wikipedia.org/wiki/כורכום_ארוך": {
     "ok": false,
@@ -1819,7 +1819,7 @@
   },
   "https://he.wikipedia.org/wiki/כורכום": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Powdered_sugar": {
     "ok": true,
@@ -1969,7 +1969,7 @@
   },
   "https://en.wikipedia.org/wiki/Egg_white": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Culinary_foam": {
     "ok": true,
@@ -2973,7 +2973,7 @@
   },
   "https://en.wikipedia.org/wiki/Vicia_faba": {
     "ok": true,
-    "checkedAt": "2026-11-19"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Torta_de_aceite": {
     "ok": false,
@@ -3099,7 +3099,7 @@
   },
   "https://en.wikipedia.org/wiki/Whisk": {
     "ok": true,
-    "checkedAt": "2026-11-03"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Chicory": {
     "ok": true,
@@ -3562,7 +3562,7 @@
   },
   "https://www.canr.msu.edu/news/all-fruit-and-vegetables-are-not-created-equal-when-it-comes-to-proper-storage-conditions": {
     "ok": true,
-    "checkedAt": "2026-11-06"
+    "checkedAt": "2026-12-21"
   },
   "https://www.kingarthurbaking.com/blog/2018/11/20/how-to-roll-out-pie-crust": {
     "ok": false,
@@ -4919,7 +4919,7 @@
   },
   "https://food.unl.edu/safe-cooking-temperatures/": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-21"
   },
   "https://he.wikipedia.org/wiki/מנגל": {
     "ok": true,
@@ -4935,7 +4935,7 @@
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-21"
   },
   "https://www.kingarthurbaking.com/recipes/naturally-leavened-brioche-style-kugelhopf-recipe": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-19"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -5223,7 +5223,7 @@
   },
   "https://hgic.clemson.edu/factsheet/basil/": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-21"
   },
   "https://www.kingarthurbaking.com/recipes/olive-oil-sufganiyot-hanukkah-jelly-doughnuts-recipe": {
     "ok": true,
@@ -6135,7 +6135,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/rugelach-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-13"
+    "checkedAt": "2026-12-21"
   },
   "https://www.kingarthurbaking.com/recipes/chocolate-rugelach-recipe": {
     "ok": false,
@@ -18105,10 +18105,6 @@
     "status": 404,
     "checkedAt": "2026-12-06"
   },
-  "https://www.nature.com/articles/308667a0": {
-    "ok": true,
-    "checkedAt": "2026-12-06"
-  },
   "https://en.wikipedia.org/wiki/Ovotransferrin": {
     "ok": true,
     "checkedAt": "2026-12-06"
@@ -18256,7 +18252,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2017/04/26/reduce-sugar-in-cake": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-21"
   },
   "https://www.kingarthurbaking.com/blog/2017/03/15/reduce-sugar-in-cookies-and-bars": {
     "ok": true,
@@ -22819,7 +22815,7 @@
   },
   "https://www.americastestkitchen.com/articles/1918-4-steps-for-making-the-juiciest-steak": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-21"
   },
   "https://www.americastestkitchen.com/cooksillustrated/articles/7391-how-to-make-mayonnaise": {
     "ok": true,
@@ -28783,7 +28779,7 @@
   },
   "https://en.wikipedia.org/wiki/Spatchcock": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-21"
   },
   "https://en.wikipedia.org/w/index.php?title=Sodium_bicarbonate&action=raw": {
     "ok": true,
@@ -28865,5 +28861,341 @@
   "https://en.wikipedia.org/wiki/Ramen": {
     "ok": true,
     "checkedAt": "2026-12-20"
+  },
+  "https://en.wikipedia.org/wiki/Jujube": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/sephardic-matzah-spinach-pie-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Mina_(food)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/this-versatile-sephardi-matzah-pie-is-a-passover-essential/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Mina_(pie)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/מינה_(מאכל)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/how-to-make-dabo-the-festive-ethiopian-jewish-bread/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://jewishfoodsociety.org/stories/an-ethiopian-bread-finds-a-home-on-an-israeli-kibbutz": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/recipes/6407-foolproof-hollandaise-sauce": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://medlineplus.gov/ency/article/000528.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.bbcgoodfood.com/recipes/panzanella": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/cookscountry/how-tos/6261-skinning-fava-beans": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.bbcgoodfood.com/recipes/kimchi-stew": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://aggie-horticulture.tamu.edu/fruit-nut/fact-sheets/jujube/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.kingarthurbaking.com/recipes/our-bakerys-coconut-macaroons-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://citrusvariety.ucr.edu/crc3891": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Macaroon": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133869": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.bonappetit.com/recipe/kimchi-jjigae": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/why-do-we-eat-coconut-macaroons-on-passover/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.atlasobscura.com/articles/coconut-macaroons-passover": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Kvass": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.rbth.com/russian-kitchen/334126-brief-history-drink-kvass": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/קוואס": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://iba-world.com/iba-cocktail/margarita/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Margarita": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9576986": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Sigd": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.kingarthurbaking.com/recipes/old-fashioned-apple-cake-with-brown-sugar-frosting-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/articles/1264-north-african-style-poached-eggs": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://jwa.org/blog/eating-jewish-rugelach": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.nationalgeographic.com/travel/article/what-is-turkish-doner-kebab": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://sarooibos.co.za/frequently-asked-questions/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/why-this-israeli-ingredient-is-showing-up-everywhere/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://ojs.openagrar.de/index.php/JABFQ/article/view/2173/2559": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Sugarcane_juice": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.myjewishlearning.com/the-nosher/iraqi-haroset-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Chilling_injury": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Cold-induced_sweetening": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Morus_(plant)": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://ucanr.edu/blog/under-solano-sun/article/very-berry-mulberry": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Reverse_searing": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Cutting_board": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.extension.arizona.edu/publication/cutting-boards-plastic-versus-wood": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://ucanr.edu/sites/MFPOC/Food_Safety/Cutting_Boards_-_Food_Safety": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://winnebago.extension.wisc.edu/2020/06/08/how-safe-is-your-cutting-board": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://news.ncsu.edu/2014/09/cutting-boards-food-safety/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/recipes/14225-skillet-roasted-butterflied-chicken": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/articles/how-to-butterfly-a-chicken-to-roast-it-over-the-rest-of-the-meal": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/פול_(צמח)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/תות_(צמח)": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/שיזף": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/how-tos/5651-making-the-most-of-saffron": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.nationalgeographic.com/travel/article/how-to-use-saffron": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.177milkstreet.com/stories/the-best-roast-chicken-is-a-flat-one": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.177milkstreet.com/stories/spatchcocking": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.177milkstreet.com/recipes/lemon-sumac-roasted-spatchcocked-chicken": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://he.wikipedia.org/wiki/אתרוג": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.atlasobscura.com/articles/what-is-rose-water": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://archive.aramcoworld.com/issue/200505/the.world.s.first.soft.drink.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://amazingribs.com/tips_and_technique/cooking_temperatures_and_reverse_sear.html": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://depts.washington.edu/hortlib/pal/sahleb-and-other-edible-orchids": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.fao.org/4/ae075e/ae075e14.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.scmp.com/magazines/post-magazine/article/1805112/salep-made-orchid-tubers-packed-nutrition": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://link.springer.com/article/10.1007/s10531-022-02367-z": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.ynet.co.il/articles/mobile/0,7340,L-4053611,00.html": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.calcalist.co.il/articles/0,7340,L-3715170,00.html": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.nationalgeographic.com/science/article/rose-water-health-benefits-science": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.americastestkitchen.com/articles/6830-sour-powders-like-vinegar-in-powdered-form": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://ottolenghi.co.uk/pages/foodipedia/sumac": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.popsci.com/beat-egg-whites-in-copper-bowl/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://pubs.nmsu.edu/_h/H330/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10514919/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.food.gov.uk/safety-hygiene/acrylamide": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.fda.gov/food/chemical-contaminants-food/acrylamide-and-diet-food-storage-and-food-preparation": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://cot.food.gov.uk/sites/default/files/2020-10/May%20reserved%20minutes%20for%20WRAP%20study%20on%20potatoes%20and%20acrylamide%20-%20TOX%202020%2027.pdf": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.gov.uk/government/publications/acrylamide/acrylamide": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10930719/": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://agris.fao.org/search/en/records/65de48aa0f3e94b9e5ccf4ed": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://en.wikipedia.org/wiki/Citron": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
+  },
+  "https://chemedx.org/node/5242": {
+    "ok": true,
+    "checkedAt": "2026-12-21"
   }
 }

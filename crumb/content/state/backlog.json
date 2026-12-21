@@ -1,42 +1,7 @@
 [
   {
-    "id": "fava-beans",
-    "name": "פול ירוק",
-    "kind": "ingredients"
-  },
-  {
-    "id": "reverse-sear",
-    "name": "צריבה הפוכה",
-    "kind": "techniques"
-  },
-  {
-    "id": "spatchcock",
-    "name": "עוף פתוח כפרפר",
-    "kind": "techniques"
-  },
-  {
-    "id": "cutting-board",
-    "name": "קרש חיתוך",
-    "kind": "techniques"
-  },
-  {
-    "id": "jujube",
-    "name": "שיזף",
-    "kind": "ingredients"
-  },
-  {
-    "id": "mulberries",
-    "name": "תותי עץ",
-    "kind": "ingredients"
-  },
-  {
     "id": "green-almonds",
     "name": "שקדים ירוקים",
-    "kind": "ingredients"
-  },
-  {
-    "id": "etrog",
-    "name": "אתרוג",
     "kind": "ingredients"
   },
   {
@@ -55,26 +20,6 @@
     "kind": "ingredients"
   },
   {
-    "id": "mina",
-    "name": "מינה",
-    "kind": "dishes"
-  },
-  {
-    "id": "kvass",
-    "name": "קוואס",
-    "kind": "drinks"
-  },
-  {
-    "id": "margarita",
-    "name": "מרגריטה",
-    "kind": "drinks"
-  },
-  {
-    "id": "sugarcane-juice",
-    "name": "מיץ קני סוכר",
-    "kind": "drinks"
-  },
-  {
     "id": "shabbat-hot-plate",
     "name": "פלטת שבת",
     "kind": "techniques"
@@ -83,16 +28,6 @@
     "id": "salt-crust",
     "name": "אפייה בקרום מלח",
     "kind": "techniques"
-  },
-  {
-    "id": "coconut-macaroons",
-    "name": "עוגיות קוקוס",
-    "kind": "baking"
-  },
-  {
-    "id": "dabo",
-    "name": "דאבו",
-    "kind": "baking"
   },
   {
     "id": "watercress",
@@ -168,5 +103,325 @@
     "id": "shallow-frying",
     "name": "טיגון רדוד",
     "kind": "techniques"
+  },
+  {
+    "id": "peaches",
+    "name": "אפרסקים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "sesame-oil",
+    "name": "שמן שומשום",
+    "kind": "ingredients"
+  },
+  {
+    "id": "asafoetida",
+    "name": "חילתית",
+    "kind": "ingredients"
+  },
+  {
+    "id": "basmati-rice",
+    "name": "אורז בסמטי",
+    "kind": "ingredients"
+  },
+  {
+    "id": "potato-starch",
+    "name": "קמח תפוחי אדמה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "coconut-milk",
+    "name": "חלב קוקוס",
+    "kind": "ingredients"
+  },
+  {
+    "id": "condensed-milk",
+    "name": "חלב מרוכז ממותק",
+    "kind": "ingredients"
+  },
+  {
+    "id": "sour-cream",
+    "name": "שמנת חמוצה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "bulgarian-cheese",
+    "name": "גבינה בולגרית",
+    "kind": "ingredients"
+  },
+  {
+    "id": "black-beans",
+    "name": "שעועית שחורה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "wasabi",
+    "name": "וסאבי",
+    "kind": "ingredients"
+  },
+  {
+    "id": "napa-cabbage",
+    "name": "כרוב סיני",
+    "kind": "ingredients"
+  },
+  {
+    "id": "dried-fruit",
+    "name": "פירות יבשים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "grape-molasses",
+    "name": "דבש ענבים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "chicken-paprikash",
+    "name": "פפריקש עוף",
+    "kind": "dishes"
+  },
+  {
+    "id": "muhammara",
+    "name": "מוחמרה",
+    "kind": "dishes"
+  },
+  {
+    "id": "arancini",
+    "name": "ארנצ׳יני",
+    "kind": "dishes"
+  },
+  {
+    "id": "palak-paneer",
+    "name": "פאלאק פניר",
+    "kind": "dishes"
+  },
+  {
+    "id": "patatas-bravas",
+    "name": "פטטאס בראבס",
+    "kind": "dishes"
+  },
+  {
+    "id": "gozleme",
+    "name": "גוזלמה",
+    "kind": "dishes"
+  },
+  {
+    "id": "plov",
+    "name": "פלוב",
+    "kind": "dishes"
+  },
+  {
+    "id": "hilbeh",
+    "name": "חילבה",
+    "kind": "dishes"
+  },
+  {
+    "id": "sholeh-zard",
+    "name": "שולה זרד",
+    "kind": "dishes"
+  },
+  {
+    "id": "egg-salad",
+    "name": "סלט ביצים",
+    "kind": "dishes"
+  },
+  {
+    "id": "hasselback-potatoes",
+    "name": "תפוחי אדמה אקורדיון",
+    "kind": "dishes"
+  },
+  {
+    "id": "apple-cake",
+    "name": "עוגת תפוחים",
+    "kind": "baking"
+  },
+  {
+    "id": "stroopwafel",
+    "name": "סטרופוופל",
+    "kind": "baking"
+  },
+  {
+    "id": "simit",
+    "name": "סימיט",
+    "kind": "baking"
+  },
+  {
+    "id": "msemen",
+    "name": "מסמן",
+    "kind": "baking"
+  },
+  {
+    "id": "poppy-seed-cake",
+    "name": "עוגת פרג",
+    "kind": "baking"
+  },
+  {
+    "id": "peanut-butter-cookies",
+    "name": "עוגיות חמאת בוטנים",
+    "kind": "baking"
+  },
+  {
+    "id": "upside-down-cake",
+    "name": "עוגה הפוכה",
+    "kind": "baking"
+  },
+  {
+    "id": "lemon-curd",
+    "name": "קרם לימון",
+    "kind": "baking"
+  },
+  {
+    "id": "crinkle-cookies",
+    "name": "עוגיות שוקולד סדוקות",
+    "kind": "baking"
+  },
+  {
+    "id": "biga",
+    "name": "ביגה",
+    "kind": "baking"
+  },
+  {
+    "id": "martini",
+    "name": "מרטיני",
+    "kind": "drinks"
+  },
+  {
+    "id": "daiquiri",
+    "name": "דאיקירי",
+    "kind": "drinks"
+  },
+  {
+    "id": "caipirinha",
+    "name": "קייפיריניה",
+    "kind": "drinks"
+  },
+  {
+    "id": "mezcal",
+    "name": "מסקל",
+    "kind": "drinks"
+  },
+  {
+    "id": "grappa",
+    "name": "גראפה",
+    "kind": "drinks"
+  },
+  {
+    "id": "chardonnay",
+    "name": "שרדונה",
+    "kind": "drinks"
+  },
+  {
+    "id": "syrah",
+    "name": "שירז",
+    "kind": "drinks"
+  },
+  {
+    "id": "licorice-drink",
+    "name": "משקה סוס",
+    "kind": "drinks"
+  },
+  {
+    "id": "qishr",
+    "name": "קישר",
+    "kind": "drinks"
+  },
+  {
+    "id": "shandy",
+    "name": "שנדי",
+    "kind": "drinks"
+  },
+  {
+    "id": "decanting",
+    "name": "אוורור יין",
+    "kind": "drinks"
+  },
+  {
+    "id": "velveting",
+    "name": "ולווטינג",
+    "kind": "techniques"
+  },
+  {
+    "id": "pilaf-method",
+    "name": "שיטת הפילאף",
+    "kind": "techniques"
+  },
+  {
+    "id": "mounting-butter",
+    "name": "העשרת רוטב בחמאה קרה",
+    "kind": "techniques"
+  },
+  {
+    "id": "nappe",
+    "name": "רוטב שמצפה את גב הכף",
+    "kind": "techniques"
+  },
+  {
+    "id": "brunoise",
+    "name": "ברונואז",
+    "kind": "techniques"
+  },
+  {
+    "id": "storing-herbs",
+    "name": "שמירת עשבי תיבול",
+    "kind": "techniques"
+  },
+  {
+    "id": "honing-steel",
+    "name": "מוט השחזה",
+    "kind": "techniques"
+  },
+  {
+    "id": "cooling-rack",
+    "name": "רשת צינון",
+    "kind": "techniques"
+  },
+  {
+    "id": "chefs-knife",
+    "name": "סכין שף",
+    "kind": "techniques"
+  },
+  {
+    "id": "tongs",
+    "name": "מלקחיים",
+    "kind": "techniques"
+  },
+  {
+    "id": "fat-taste",
+    "name": "טעם השומן",
+    "kind": "science"
+  },
+  {
+    "id": "alkaline-noodles",
+    "name": "אטריות אלקליות",
+    "kind": "science"
+  },
+  {
+    "id": "tea-scum",
+    "name": "הקרום שעל התה",
+    "kind": "science"
+  },
+  {
+    "id": "rennet",
+    "name": "רנט",
+    "kind": "science"
+  },
+  {
+    "id": "thermal-shock",
+    "name": "הלם תרמי",
+    "kind": "science"
+  },
+  {
+    "id": "moisture-migration",
+    "name": "נדידת לחות",
+    "kind": "science"
+  },
+  {
+    "id": "pizza-mouth-burn",
+    "name": "כוויית פיצה",
+    "kind": "science"
+  },
+  {
+    "id": "rehydration",
+    "name": "השריית מזון מיובש",
+    "kind": "science"
   }
 ]

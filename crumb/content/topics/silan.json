@@ -9,7 +9,7 @@
     "key": "silan",
     "width": 1280,
     "height": 960,
-    "alt": "קערה קטנה עם סילאן כהה וסמיך",
+    "alt": "קערה קטנה עם סילאן כהה",
     "credit": {
       "author": "w:en:User:Hakeem.gadi",
       "source": "Wikimedia Commons",
@@ -67,10 +67,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Date_honey",
       "supports": "הכד מירושלים, יוסף בן מתתיהו, קומראן, טחינה עם סילאן ושימושים במנות מלוחות"
+    },
+    {
+      "title": "Iraqi Haroset Recipe",
+      "publisher": "The Nosher (My Jewish Learning)",
+      "url": "https://www.myjewishlearning.com/the-nosher/iraqi-haroset-recipe/",
+      "supports": "חרוסת של סילאן ואגוזים במטבח של יהודי עיראק, ממרח של טחינה עם סילאן, והעצה לקרוא את התווית ולבחור סילאן שעשוי מתמרים בלבד, בלי תוספת סוכר"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-21",
   "addedAt": "2026-10-21",
   "keywords": [
     "דבש תמרים",
