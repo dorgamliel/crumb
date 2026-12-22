@@ -57,10 +57,10 @@
   ],
   "sources": [
     {
-      "title": "Chiffon cake",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Chiffon_cake",
-      "supports": "עוגות שמן לחות ולא מתקשות כמו עוגות חמאה, אבל בלי טעם החמאה"
+      "title": "How Different Fats Stand up in Cakes",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/lessons/articles/2366-how-different-fats-stand-up-in-cakes",
+      "supports": "שמן לא מוקצף ומאוורר כמו חמאה, שומן מצפה את חלבוני הקמח ומחליש את רשת הגלוטן, שמן נשאר נוזלי בקור ונותן פירור רך יותר, חמאה נותנת טעם עשיר, ושמן זית מוסיף לעוגה טעם משלו"
     },
     {
       "title": "Butter",
@@ -76,7 +76,7 @@
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-22",
   "addedAt": "2026-11-02",
   "keywords": [
     "שמן זית",
@@ -90,7 +90,7 @@
     "question": "למה בעוגת שמן זית לא מתחילים בהקצפה של השומן עם הסוכר?",
     "options": [
       "השמן ממיס את הסוכר ומונע ממנו להמתיק",
-      "שמן נוזלי לא מחזיק בועות אוויר כמו חמאה מוצקה",
+      "שמן נוזלי לא מחזיק בועות אוויר",
       "ההקצפה מחממת את השמן עד נקודת העשן",
       "בשמן זית כבר יש אוויר מהכבישה"
     ],

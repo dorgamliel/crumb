@@ -9,7 +9,7 @@
     "key": "souffle",
     "width": 1280,
     "height": 851,
-    "alt": "שני סופלה גבינה תפוחים ושחומים בכלי אפייה לבנים",
+    "alt": "שני סופלה תפוחים ושחומים בכלי אפייה לבנים",
     "credit": {
       "author": "Pierre-alain dorange",
       "source": "Wikimedia Commons",
@@ -69,14 +69,14 @@
       "supports": "הגשה מיידית בתבנית, ״סופלה שוקולד״ במסעדות בישראל כעוגה עם קמח"
     },
     {
-      "title": "Leavening agent",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Leavening_agent",
-      "supports": "אוויר ואדים שמתרחבים בחום ומתפיחים תערובת עד שהיא מתקשה"
+      "title": "Soufflés: The Original Molecular Gastronomy?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/souffles-the-original-molecular-gastronomy-104704476/",
+      "supports": "חלבוני החלבון שעוטפים את בועות האוויר בהקצפה, התפיחה בתנור מהתרחבות הגז בחום ומהפיכת חלק מהמים לאדים, והשקיעה אחרי היציאה מהתנור"
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-28",
+  "updatedAt": "2026-12-22",
   "addedAt": "2026-10-28",
   "keywords": [
     "תפיחה",
@@ -91,7 +91,7 @@
     "question": "למה סופלה שוקע זמן קצר אחרי שהוא יוצא מהתנור?",
     "options": [
       "הסוכר בבסיס נמס ומכביד עליו",
-      "האוויר שבתוכו מתקרר ומתכווץ, והאדים חוזרים להיות מים",
+      "האוויר מתכווץ בקור והאדים מתעבים למים",
       "חלבוני הביצה ממשיכים להתקרש ונעשים כבדים",
       "האוויר בחדר נכנס לבועות ומפוצץ אותן"
     ],

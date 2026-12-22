@@ -57,10 +57,10 @@
   ],
   "sources": [
     {
-      "title": "Sabich",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Sabich",
-      "supports": "הרכיבים, ארוחת השבת העיראקית, הקיוסק ברמת גן וגרסאות השם"
+      "title": "'People don’t believe my story': How Israel’s beloved sabich was born",
+      "publisher": "Ynetnews",
+      "url": "https://www.ynetnews.com/food/article/b1slrd7mfl",
+      "supports": "ארוחת השבת של יהודי עיראק שהוגשה בצלחת לצד לאפה, הקיוסק של סביח ורינה חלבי ברחוב עוזיאל ברמת גן ב־1961, נהגי האוטובוס, הרכיבים בפיתה, השם על שם סביח חלבי והגרסאות האחרות של השם"
     },
     {
       "title": "Haminados",
@@ -76,7 +76,7 @@
     }
   ],
   "status": "auto-checked",
-  "updatedAt": "2026-10-17",
+  "updatedAt": "2026-12-22",
   "addedAt": "2026-10-17",
   "keywords": [
     "סביח",
