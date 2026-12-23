@@ -9,7 +9,7 @@
     "key": "seasoning-salads",
     "width": 1280,
     "height": 850,
-    "alt": "שמן זית נמזג לחרדל בקערה תוך כדי טריפה",
+    "alt": "שמן זית נמזג על חרדל בכלי נירוסטה שבתוכו מטרפה",
     "credit": {
       "author": "jeffreyw",
       "source": "Wikimedia Commons",
@@ -64,15 +64,15 @@
       "supports": "יחס שלושה לאחד, מלח ופלפל, שאלוט ועשבי תיבול, חומץ או לימון, ורוטב השומשום בסין וביפן"
     },
     {
-      "title": "Osmosis",
-      "publisher": "Wikipedia (באנגלית)",
-      "url": "https://en.wikipedia.org/wiki/Osmosis",
-      "supports": "מלח שמושך מים מתאים, ופרוסת תפוח אדמה שמתכווצת במי מלח"
+      "title": "Make a Potato Shrink with Saltwater",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/make-a-potato-shrink-with-saltwater/",
+      "supports": "מלח מושך מים מתאי צמח באוסמוזה, ורצועות תפוח אדמה במי מלח שמתכווצות ומאבדות מהקשיחות, יותר ככל שהמלח מרוכז"
     }
   ],
   "status": "auto-checked",
   "addedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-23",
   "keywords": [
     "סלט",
     "רוטב לסלט",

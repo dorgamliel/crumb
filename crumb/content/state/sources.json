@@ -471,7 +471,7 @@
   },
   "https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity": {
     "ok": true,
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-23"
   },
   "https://www.kingarthurbaking.com/blog/2015/04/27/creaming-butter-and-sugar": {
     "ok": true,
@@ -623,7 +623,7 @@
   },
   "https://en.wikipedia.org/wiki/Lame_(kitchen_tool)": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Dutch_oven": {
     "ok": true,
@@ -679,7 +679,7 @@
   },
   "https://sca.coffee/research/coffee-standards": {
     "ok": true,
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Pressure_cooking": {
     "ok": true,
@@ -954,7 +954,7 @@
   "https://www.kingarthurbaking.com/blog/2017/10/20/bread-scoring-patterns-techniques": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-10-21"
+    "checkedAt": "2026-12-23"
   },
   "https://he.wikipedia.org/wiki/כלורופיל": {
     "ok": true,
@@ -1200,15 +1200,15 @@
   },
   "https://en.wikipedia.org/wiki/Muhallebi": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Bromelain": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Papain": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Actinidain": {
     "ok": true,
@@ -1232,7 +1232,7 @@
   },
   "https://en.wikipedia.org/wiki/Rose_water": {
     "ok": true,
-    "checkedAt": "2026-10-23"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Etymology_of_tea": {
     "ok": true,
@@ -1280,7 +1280,7 @@
   },
   "https://en.wikipedia.org/wiki/Strained_yogurt": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Macaronage": {
     "ok": true,
@@ -1883,7 +1883,7 @@
   },
   "https://en.wikipedia.org/wiki/Salad": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Salad_dressing": {
     "ok": true,
@@ -2331,7 +2331,7 @@
   },
   "https://en.wikipedia.org/wiki/Yogurt": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Mate_(drink)": {
     "ok": true,
@@ -2469,7 +2469,7 @@
   },
   "https://en.wikipedia.org/wiki/Aroma_compound": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Odor": {
     "ok": true,
@@ -2556,7 +2556,7 @@
   },
   "https://sarooibos.co.za/": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Panna_cotta": {
     "ok": true,
@@ -2606,7 +2606,7 @@
   },
   "https://en.wikipedia.org/wiki/Volatility_(chemistry)": {
     "ok": true,
-    "checkedAt": "2026-10-31"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Carvone": {
     "ok": true,
@@ -2642,7 +2642,7 @@
   },
   "https://en.wikipedia.org/wiki/Coconut_milk": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Buckwheat": {
     "ok": true,
@@ -2836,7 +2836,7 @@
   },
   "https://en.wikipedia.org/wiki/Potato_starch": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Cake_decorating": {
     "ok": true,
@@ -4817,7 +4817,7 @@
   },
   "https://app.ckbk.com/reference/food00011c11s001e007se003se002/heavy-cream-resists-curdling": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-23"
   },
   "https://annex.exploratorium.edu/cooking/icooks/06-16-03.html": {
     "ok": true,
@@ -6974,7 +6974,7 @@
   },
   "https://www.americastestkitchen.com/articles/8108-coconut-cream-vs-coconut-milk": {
     "ok": true,
-    "checkedAt": "2026-11-15"
+    "checkedAt": "2026-12-23"
   },
   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6255029/": {
     "ok": true,
@@ -8210,11 +8210,11 @@
   },
   "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-23"
   },
   "https://www.nfpa.org/education-and-research/home-fire-safety/cooking": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Cast_iron": {
     "ok": true,
@@ -9827,7 +9827,7 @@
   },
   "https://www.israel21c.org/for-the-love-of-the-cheese/": {
     "ok": true,
-    "checkedAt": "2026-11-20"
+    "checkedAt": "2026-12-23"
   },
   "https://www.saveur.com/recipes/salabat/": {
     "ok": false,
@@ -11405,7 +11405,7 @@
   },
   "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-23"
   },
   "https://en.wikipedia.org/wiki/Immersion_blender": {
     "ok": true,
@@ -16656,7 +16656,7 @@
   },
   "https://en.wikipedia.org/wiki/Tomato": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-23"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=tomato+peeling+mechanism+thermal+skin+review&retmax=10": {
     "ok": true,
@@ -18895,7 +18895,7 @@
   },
   "https://www.americastestkitchen.com/articles/8301-gluten-free-flours-and-starches": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-23"
   },
   "https://www.saveur.com/wp-json/wp/v2/posts?search=avgolemono&_fields=link": {
     "ok": false,
@@ -20809,7 +20809,7 @@
   },
   "https://www.myjewishlearning.com/the-nosher/the-israeli-cheese-guide/": {
     "ok": true,
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-23"
   },
   "https://www.kingarthurbaking.com/blog/2021/01/27/room-temperature-ingredients": {
     "ok": false,
@@ -22765,7 +22765,7 @@
   },
   "https://www.cqu.edu.au/news/1213779/can-a-wooden-spoon-really-stop-a-pot-from-boiling-over": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-23"
   },
   "https://www.americastestkitchen.com/articles/why-does-soup-taste-better-the-next-day-ask-paul": {
     "ok": false,
@@ -22919,7 +22919,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html": {
     "ok": true,
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "https://www.kingarthurbaking.com/blog/2018/07/12/how-to-bake-cake-evenly": {
     "ok": true,
@@ -23017,7 +23017,7 @@
   },
   "https://www.ice.co.il/food/news/article/1133032": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-23"
   },
   "https://www.i24news.tv/he/news/economic/consumption/artc-23334bb1": {
     "ok": true,
@@ -28316,11 +28316,11 @@
   },
   "https://www.kingarthurbaking.com/blog/2024/05/30/scoring-bread-dough": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-23"
   },
   "https://www.americastestkitchen.com/how-tos/13818-decorative-and-functional-bread-scoring": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-23"
   },
   "https://www.kingarthurbaking.com/blog/2026/01/28/sourdough-designs": {
     "ok": true,
@@ -28537,7 +28537,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/household-products/safe-use-cookware.html": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-23"
   },
   "https://dejong.ucdavis.edu/sites/g/files/dgvnsk8456/files/files/page/178%20Prune%20Variety%20chapter1%20%282%29Doyle.pdf": {
     "ok": true,
@@ -28656,7 +28656,7 @@
   },
   "https://en.wikipedia.org/wiki/List_of_thermal_conductivities": {
     "ok": true,
-    "checkedAt": "2026-12-20"
+    "checkedAt": "2026-12-23"
   },
   "https://www.bbcgoodfood.com/review/best-silicone-bakeware": {
     "ok": false,
@@ -29106,7 +29106,7 @@
   },
   "https://www.atlasobscura.com/articles/what-is-rose-water": {
     "ok": true,
-    "checkedAt": "2026-12-21"
+    "checkedAt": "2026-12-23"
   },
   "https://archive.aramcoworld.com/issue/200505/the.world.s.first.soft.drink.htm": {
     "ok": true,
@@ -29942,5 +29942,570 @@
   "https://en.m.wikipedia.org/wiki/Chocolate_tempering": {
     "ok": true,
     "checkedAt": "2026-12-22"
+  },
+  "https://en.wikipedia.org/wiki/Asafoetida": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://sarooibos.co.za/about-rooibos/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.smithsonianmag.com/travel/rooibos-tea-south-africa-180969146/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://sarooibos.co.za/history-of-rooibos/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://sarooibos.co.za/rooibos-history/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://sarooibos.co.za/faq/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Wooden_spoon": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Spatula": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Bread_machine": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=wooden+spoon+why+chefs+use+heat+conduct+nonstick+test+kitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=fish+spatula+best+all-purpose+spatula": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3586833/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://html.duckduckgo.com/html/?q=fish+spatula+serious+eats": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/1460-fish-spatulas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/fish-spatula": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/glossary/rose-water-glossary": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/glossary/rosewater-glossary": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/glossary/rosewater": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://bbg.org/news/rose_water": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Shallow_frying": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Sesame_oil": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Basmati": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Peach": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.scientificamerican.com/article/make-a-potato-shrink-with-saltwater/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www2.nau.edu/lrm22/lessons/osmosis/osmosis.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/1162-keeping-spices-fresher-longer": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.ndsu.edu/agriculture/extension/publications/spice-it": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/fish-spatulas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sciencelearn.org.nz/resources/1945-fruit-enzymes-tenderise-meat": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/how-to-reheat-pizza": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sciencelearn.org.nz/resources/1946-fruit-enzyme-uses": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-reheat-pizza": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-to-reheat-pizza": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/03/03/how-to-reheat-pizza": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/ingredients/potato-starch": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=site%3Abonappetit.com+reheat+leftover+pizza+skillet": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/blog/2022/03/14/potato-starch": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bobsredmill.com/potato-starch.html": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.ynet.co.il/food/article/potato-starch": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://html.duckduckgo.com/html/?q=potato+starch+passover+baking": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=potato+starch+vs+cornstarch+king+arthur": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22potato+starch%22+passover+sponge+cake+kingarthurbaking": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22potato+starch%22+thickener+boil+extension+edu": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22potato+starch%22+%22cornstarch%22+difference+thicken": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-shallow-fry": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22reheat+pizza%22+cold+oven+foil+275+americas+test+kitchen": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.epicurious.com/expert-advice/best-way-to-reheat-pizza-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/best-way-to-reheat-pizza": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.tasteofhome.com/article/how-to-reheat-pizza/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/articles/7599-how-to-shallow-fry": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/how-tos/5894-sesame-oil-plain-vs-toasted": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sbs.com.au/food/article/what-is-asafoetida/piet8nqry": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Sour_cream": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Sirene": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Kitniyot": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://science.howstuffworks.com/innovation/edible-innovations/pineapple-enzyme-tenderize-steak.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://oukosher.org/passover/guidelines/kitniyot-list/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.starch.dk/isi/starch/tm5www-potato.asp": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sciencelearn.org.nz/resources/1944-fruit-enzyme-uses": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/wooden-spoon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/wooden-spoons": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/story/how-to-care-for-wooden-spoons": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/1085-wooden-spoons": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.epicurious.com/expert-advice/how-to-clean-wooden-spoons-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://he.wikipedia.org/wiki/%D7%90%D7%A4%D7%A8%D7%A1%D7%A7": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/search?q=wooden%20spoon": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%9C%D7%AA%D7%99%D7%AA": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=americastestkitchen.com+equipment-reviews+best+wooden+spoons": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://extension.umd.edu/resource/what-chilling-injury-peaches-what-causes-it-and-how-can-you-manage-it-fs-1141": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.maariv.co.il/food/food-recipes/article-1348815": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Sweetened_condensed_milk": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Gail_Borden": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.120": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-131/subpart-B/section-131.160": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/condensed-and-evaporated-milk": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/sweetened-condensed-milk": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/cultured-dairy-products": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.uoguelph.ca/foodscience/book-page/sour-cream": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://dairyprocessinghandbook.tetrapak.com/chapter/condensed-milk": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://dairyprocessinghandbook.tetrapak.com/chapter/fermented-milk-products": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8164538/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://agris.fao.org/search/es/records/647240e708fd68d546002b96": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://hbr.org/2007/07/the-knowledge-creating-company": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/learn/guides/bread-machine": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/04/08/bread-machine-tips": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=king+arthur+baking+blog+bread+machine+dough+cycle+tips": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://he.wikipedia.org/wiki/גבינה_בולגרית": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://extension.usu.edu/preserve-the-harvest/research/bread-machine-tips": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=bulgarian+cheese+israel+brined+tnuva+history&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/recipes/bread-machine": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/recipes/collections/bread-machine": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/learn/resources/bread-machine-tips": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/review/best-bread-makers": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22%D7%92%D7%91%D7%99%D7%A0%D7%94+%D7%91%D7%95%D7%9C%D7%92%D7%A8%D7%99%D7%AA%22+%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=%22bulgarian+cheese%22+israel+breakfast+brine&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://he.wikipedia.org/wiki/%D7%97%D7%9C%D7%AA%D7%99%D7%AA": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bing.com/search?q=sirene+bulgarian+white+brined+cheese+production+brine+salt+review&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=bulgarian+white+brined+cheese&retmax=15": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=white+brined+cheese+review+salt+ripening&retmax=15": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=13853413,13781413,13606762,13515080,13512861,13512161,13421919,13167866,13118699,13093315,12841026,12808867,12566971,12512351,12471494": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Fish_slice": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512861/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512161/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/recipes/no-churn-vanilla-ice-cream": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-vanilla-ice-cream": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.kingarthurbaking.com/recipes/no-churn-ice-cream-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://he.wikipedia.org/wiki/עמילן_תפוחי_אדמה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.vam.ac.uk/articles/serving-up-silver-slices": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sciencelearn.org.nz/resources/1843-enzyme-action": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.eatright.org/food/food-groups/fruits/all-about-pineapple": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Rendang": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/recipes/thai-green-chicken-curry": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bbcgoodfood.com/recipes/beef-rendang": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.americastestkitchen.com/recipes/14097-beef-rendang": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/recipe/beef-rendang": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.wikipedia.org/wiki/Thai_curry": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sciencefriday.com/educational-resources/fluid-physics-experiment/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://centaur.reading.ac.uk/13108/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.chm.bris.ac.uk/motm/carvone/carvoneh.htm": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.chm.bris.ac.uk/motm/carvone/carvone.htm": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.sca.coffee/heritage-coffee-standards": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://sca.coffee/research/protocols-best-practices": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.baristamagazine.com/something-in-the-water-how-water-chemistry-affects-the-taste-of-coffee/": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.tea.co.uk/white-tea": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.tea.co.uk/tea-types": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.teausa.com/14655/white-tea": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-23"
+  },
+  "https://www.scmp.com/magazines/post-magazine/article/1283305/yum-cha": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://uaf.edu/ces/publications/database/food/making-yogurt.php": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.m.wikipedia.org/wiki/Rooibos": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.m.wikipedia.org/wiki/Vinaigrette": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
+  },
+  "https://en.m.wikipedia.org/wiki/Spice": {
+    "ok": true,
+    "checkedAt": "2026-12-23"
   }
 }
