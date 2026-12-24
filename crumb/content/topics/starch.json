@@ -26,7 +26,7 @@
     "קירור = רטרוגרדציה",
     "מערבבים עמילן במים קרים לפני שמוסיפים לחום"
   ],
-  "takeaway": "כדי להסמיך רוטב בלי גושים, ערבבו כפית עמילן תירס בכף מים קרים, והוסיפו לרוטב רותח תוך ערבוב. תוך דקה תראו את ההבדל.",
+  "takeaway": "כדי להסמיך רוטב בלי גושים, ערבבו כפית עמילן תירס בכף מים קרים, והוסיפו לרוטב רותח תוך ערבוב. כשהרוטב מסמיך, הנמיכו את האש, כי בישול ממושך מפרק את ההסמכה.",
   "related": [
     {
       "target": "tangzhong",
@@ -61,10 +61,16 @@
       "publisher": "Wikipedia (באנגלית)",
       "url": "https://en.wikipedia.org/wiki/Retrogradation_%28starch%29",
       "supports": "רטרוגרדציה והתיישנות"
+    },
+    {
+      "title": "Getting to Know: Thickeners",
+      "publisher": "America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/how-tos/9126-getting-to-know-thickeners",
+      "supports": "מערבבים עמילן תירס בנוזל קר לפני שמוסיפים אותו לנוזל חם, כדי שלא ייווצרו גושים, ורוטב שהוסמך בעמילן תירס נעשה עכור"
     }
   ],
   "status": "source-linked",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-24",
   "keywords": [
     "ג׳לטיניזציה",
     "רטרוגרדציה",

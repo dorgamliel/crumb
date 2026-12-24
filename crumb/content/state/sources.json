@@ -121,7 +121,7 @@
   },
   "https://en.wikipedia.org/wiki/Honey": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Tea": {
     "ok": true,
@@ -133,7 +133,7 @@
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety": {
     "ok": true,
-    "checkedAt": "2026-12-21"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Edible_mushroom": {
     "ok": true,
@@ -1296,7 +1296,7 @@
   },
   "https://en.wikipedia.org/wiki/Muhammara": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Rancidification": {
     "ok": true,
@@ -1340,7 +1340,7 @@
   },
   "https://en.wikipedia.org/wiki/Non-Newtonian_fluid": {
     "ok": true,
-    "checkedAt": "2026-11-17"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Fat_crystal": {
     "ok": false,
@@ -3368,7 +3368,7 @@
   },
   "https://en.wikipedia.org/wiki/Paneer": {
     "ok": true,
-    "checkedAt": "2026-11-14"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Fondue": {
     "ok": true,
@@ -4960,7 +4960,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html": {
     "ok": true,
-    "checkedAt": "2026-12-21"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Ethanol": {
     "ok": true,
@@ -15774,7 +15774,7 @@
   },
   "https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires/": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-24"
   },
   "https://www.americastestkitchen.com/recipes/8885-korean-fried-chicken-wings": {
     "ok": true,
@@ -18285,7 +18285,7 @@
   },
   "https://opentextbc.ca/ingredients/chapter/partially-dried-fruits": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-24"
   },
   "https://food.unl.edu/recipe/baharat-middle-eastern-spice-blend/": {
     "ok": true,
@@ -29363,7 +29363,7 @@
   },
   "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures-chart.html": {
     "ok": true,
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-24"
   },
   "https://html.duckduckgo.com/html/?q=shabbat+hot+plate+plata+blech+food": {
     "ok": true,
@@ -30066,7 +30066,7 @@
   },
   "https://www.sciencelearn.org.nz/resources/1945-fruit-enzymes-tenderise-meat": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-24"
   },
   "https://www.bonappetit.com/story/how-to-reheat-pizza": {
     "ok": false,
@@ -30183,7 +30183,7 @@
   },
   "https://science.howstuffworks.com/innovation/edible-innovations/pineapple-enzyme-tenderize-steak.htm": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-24"
   },
   "https://oukosher.org/passover/guidelines/kitniyot-list/": {
     "ok": true,
@@ -30413,7 +30413,7 @@
   },
   "https://www.eatright.org/food/food-groups/fruits/all-about-pineapple": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-24"
   },
   "https://en.wikipedia.org/wiki/Rendang": {
     "ok": true,
@@ -30462,7 +30462,7 @@
   "https://www.sca.coffee/heritage-coffee-standards": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-24"
   },
   "https://sca.coffee/research/protocols-best-practices": {
     "ok": false,
@@ -30507,5 +30507,354 @@
   "https://en.m.wikipedia.org/wiki/Spice": {
     "ok": true,
     "checkedAt": "2026-12-23"
+  },
+  "https://www.bonappetit.com/recipe/muhammara": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/gozleme": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sbs.com.au/food/recipe/gozleme/xk2tw5h8m": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/gozleme": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sbs.com.au/food/recipe/gozleme/beepn243j": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sbs.com.au/food/recipe/uzbek-plov/6wbgjgopn": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sbs.com.au/food/article/this-persian-saffron-rice-pudding-is-gold/a4wad0jqf": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.myjewishlearning.com/the-nosher/hilbeh-recipe/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.jewishfoodsociety.org/recipes/hilbeh-fenugreek-dip-with-dill-and-scallions": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sca.coffee/research/coffee-standards": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/what-tagine": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/12/13/osmotolerant-yeast": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Sholezard": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156643": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.finedininglovers.com/explore/article/how-use-tagine": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/G%C3%B6zleme": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Hulbah": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.nationalgeographic.com/culture/article/wasabi-more-than-just-a-hot-sushi-condiment": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.sbs.com.au/food/article/wasabis-herbal-heat-is-for-more-than-just-sushi/hlfnioxp3": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4554654": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/articles/word-of-the-week-retrogradation": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/how-tos/9126-getting-to-know-thickeners": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/articles/how-to-thicken-sauces-with-cornstarch": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.jewishfoodsociety.org/stories/a-fourth-generation-bukharian-plov-simmers-in-haifa": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/627-classic-egg-salad": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.myjewishlearning.com/the-nosher/8-essential-jewish-bhukarian-dishes/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://sca.coffee/sca-news/2025/11/13/optimal-water-quality-for-the-coffee-championsnbsp": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://sca.coffee/sca-news/specialty-coffees-deserve-the-right-water": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-paprikash": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/palak-paneer": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/patatas-bravas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/arancini": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/muhammara": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.jewishfoodsociety.org/recipes/bukharian-plov-rice-pilaf-with-chicken": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/chicken-paprikash": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/patatas-bravas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/arancini": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/palak-paneer": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bonappetit.com/recipe/saag-paneer": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/arancini-balls": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/easy-patatas-bravas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/patatas-bravas-0": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/spinach-paneer": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bbcgoodfood.com/recipes/saag-paneer": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.ktb.gov.tr/EN-98870/grape-molasse-halva.html": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/grape-molasses/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.thenationalnews.com/lifestyle/food/how-grapes-are-turned-into-traditional-arabic-sweets-in-the-west-bank-in-pictures-1.905519": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://link.springer.com/article/10.1007/s44187-024-00111-w": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://sca.coffee/sca-news/news-from-our-partners/water-and-the-taste-of-coffee": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://sca.coffee/sca-news/news-from-our-partners/water-and-the-taste-of-coffee-ay9gh": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Viscosity": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.canr.msu.edu/news/black-beans-and-rice-history-and-fun-facts": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/1502-should-you-cook-dried-beans-in-their-soaking-liquid": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/1773-black-bean-soup": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/05/10/guide-to-baking-with-yeast": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.k-state.edu/news/you-asked-it/articles/2019/05/what-is-osmotolerant-yeast.html": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.kingarthurbaking.com/learn/resources/yeast": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/18298732/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/muhammara": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/patatas-bravas": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/arancini": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/chicken-paprikash": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/palak-paneer": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/recipes/saag-paneer": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.kitchenstories.com/en/recipes/how-to-pipe-buttercream-flowers": {
+    "ok": false,
+    "status": 410,
+    "checkedAt": "2026-12-24"
+  },
+  "https://wilton.com/baking-inspiration/how-to-make-buttercream-flowers/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/08/17/best-cake-frosting-hot-weather": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.ars.usda.gov/research/project/?accnNo=434573": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.cooksillustrated.com/how_tos/5834-getting-the-best-zest": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/equipment-reviews/689-rasp-graters": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Chicken_paprikash": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://hgic.clemson.edu/factsheet/cabbage-chinese-cabbage/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.americastestkitchen.com/cooksillustrated/articles/6794-sichuan-napa-cabbage-stir-fry-suan-la-bai-cai": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/backerzeugnisse/gugelhupf.html": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://www.myjewishlearning.com/article/eating-fruit-on-tu-bishvat/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://forward.com/life/124391/tradition-and-economics-of-a-dried-fruit-tu-b-sh/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://hgic.clemson.edu/factsheet/drying-fruits/": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Arancini": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Patatas_bravas": {
+    "ok": true,
+    "checkedAt": "2026-12-24"
   }
 }
