@@ -1,80 +1,5 @@
 [
   {
-    "id": "hasselback-potatoes",
-    "name": "תפוחי אדמה אקורדיון",
-    "kind": "dishes"
-  },
-  {
-    "id": "apple-cake",
-    "name": "עוגת תפוחים",
-    "kind": "baking"
-  },
-  {
-    "id": "stroopwafel",
-    "name": "סטרופוופל",
-    "kind": "baking"
-  },
-  {
-    "id": "simit",
-    "name": "סימיט",
-    "kind": "baking"
-  },
-  {
-    "id": "msemen",
-    "name": "מסמן",
-    "kind": "baking"
-  },
-  {
-    "id": "poppy-seed-cake",
-    "name": "עוגת פרג",
-    "kind": "baking"
-  },
-  {
-    "id": "peanut-butter-cookies",
-    "name": "עוגיות חמאת בוטנים",
-    "kind": "baking"
-  },
-  {
-    "id": "upside-down-cake",
-    "name": "עוגה הפוכה",
-    "kind": "baking"
-  },
-  {
-    "id": "lemon-curd",
-    "name": "קרם לימון",
-    "kind": "baking"
-  },
-  {
-    "id": "crinkle-cookies",
-    "name": "עוגיות שוקולד סדוקות",
-    "kind": "baking"
-  },
-  {
-    "id": "biga",
-    "name": "ביגה",
-    "kind": "baking"
-  },
-  {
-    "id": "martini",
-    "name": "מרטיני",
-    "kind": "drinks"
-  },
-  {
-    "id": "daiquiri",
-    "name": "דאיקירי",
-    "kind": "drinks"
-  },
-  {
-    "id": "caipirinha",
-    "name": "קייפיריניה",
-    "kind": "drinks"
-  },
-  {
-    "id": "mezcal",
-    "name": "מסקל",
-    "kind": "drinks"
-  },
-  {
     "id": "grappa",
     "name": "גראפה",
     "kind": "drinks"
@@ -198,5 +123,215 @@
     "id": "rehydration",
     "name": "השריית מזון מיובש",
     "kind": "science"
+  },
+  {
+    "id": "terroir",
+    "name": "טרואר",
+    "kind": "science"
+  },
+  {
+    "id": "koji",
+    "name": "קוג׳י",
+    "kind": "ingredients"
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "מאפו טופו",
+    "kind": "dishes"
+  },
+  {
+    "id": "canneles",
+    "name": "קאנלה",
+    "kind": "baking"
+  },
+  {
+    "id": "cava",
+    "name": "קאווה",
+    "kind": "drinks"
+  },
+  {
+    "id": "stretch-and-fold",
+    "name": "מתיחה וקיפול",
+    "kind": "techniques"
+  },
+  {
+    "id": "mung-beans",
+    "name": "שעועית מונג",
+    "kind": "ingredients"
+  },
+  {
+    "id": "pad-see-ew",
+    "name": "פאד סי יו",
+    "kind": "dishes"
+  },
+  {
+    "id": "profiteroles",
+    "name": "פרופיטרול",
+    "kind": "baking"
+  },
+  {
+    "id": "pisco",
+    "name": "פיסקו",
+    "kind": "drinks"
+  },
+  {
+    "id": "sprouting",
+    "name": "הנבטה",
+    "kind": "techniques"
+  },
+  {
+    "id": "amaranth",
+    "name": "אמרנט",
+    "kind": "ingredients"
+  },
+  {
+    "id": "risi-e-bisi",
+    "name": "ריזי א ביזי",
+    "kind": "dishes"
+  },
+  {
+    "id": "beignets",
+    "name": "בנייה",
+    "kind": "baking"
+  },
+  {
+    "id": "merlot",
+    "name": "מרלו",
+    "kind": "drinks"
+  },
+  {
+    "id": "jicama",
+    "name": "חיקמה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "laksa",
+    "name": "לקסה",
+    "kind": "dishes"
+  },
+  {
+    "id": "malbec",
+    "name": "מלבק",
+    "kind": "drinks"
+  },
+  {
+    "id": "lotus-root",
+    "name": "שורש לוטוס",
+    "kind": "ingredients"
+  },
+  {
+    "id": "khao-soi",
+    "name": "קאו סוי",
+    "kind": "dishes"
+  },
+  {
+    "id": "sauvignon-blanc",
+    "name": "סוביניון בלאן",
+    "kind": "drinks"
+  },
+  {
+    "id": "water-chestnut",
+    "name": "ערמוני מים",
+    "kind": "ingredients"
+  },
+  {
+    "id": "tamales",
+    "name": "טמאלס",
+    "kind": "dishes"
+  },
+  {
+    "id": "moscow-mule",
+    "name": "מוסקו מיול",
+    "kind": "drinks"
+  },
+  {
+    "id": "sorghum",
+    "name": "דורה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "chilaquiles",
+    "name": "צ׳ילאקילס",
+    "kind": "dishes"
+  },
+  {
+    "id": "pina-colada",
+    "name": "פינה קולדה",
+    "kind": "drinks"
+  },
+  {
+    "id": "dragon-fruit",
+    "name": "פיטאיה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "feijoada",
+    "name": "פיז׳ואדה",
+    "kind": "dishes"
+  },
+  {
+    "id": "whisky-sour",
+    "name": "וויסקי סאואר",
+    "kind": "drinks"
+  },
+  {
+    "id": "feijoa",
+    "name": "פיג׳ואה",
+    "kind": "ingredients"
+  },
+  {
+    "id": "jollof-rice",
+    "name": "אורז ג׳ולוף",
+    "kind": "dishes"
+  },
+  {
+    "id": "pastis",
+    "name": "פסטיס",
+    "kind": "drinks"
+  },
+  {
+    "id": "galangal",
+    "name": "גלנגל",
+    "kind": "ingredients"
+  },
+  {
+    "id": "absinthe",
+    "name": "אבסינת",
+    "kind": "drinks"
+  },
+  {
+    "id": "lemongrass",
+    "name": "למון גראס",
+    "kind": "ingredients"
+  },
+  {
+    "id": "soju",
+    "name": "סוג׳ו",
+    "kind": "drinks"
+  },
+  {
+    "id": "kaffir-lime",
+    "name": "ליים כפיר",
+    "kind": "ingredients"
+  },
+  {
+    "id": "baijiu",
+    "name": "באייג׳יו",
+    "kind": "drinks"
+  },
+  {
+    "id": "pandan",
+    "name": "פנדן",
+    "kind": "ingredients"
+  },
+  {
+    "id": "doenjang",
+    "name": "דואנג׳אנג",
+    "kind": "ingredients"
+  },
+  {
+    "id": "katsuobushi",
+    "name": "קצואובושי",
+    "kind": "ingredients"
   }
 ]

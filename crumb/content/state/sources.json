@@ -227,7 +227,7 @@
   },
   "https://en.wikipedia.org/wiki/Zest_(ingredient)": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Capsaicin": {
     "ok": true,
@@ -659,11 +659,11 @@
   },
   "https://en.wikipedia.org/wiki/Coffee_extraction": {
     "ok": true,
-    "checkedAt": "2026-12-13"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Brewed_coffee": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Pomegranate": {
     "ok": true,
@@ -671,7 +671,7 @@
   },
   "https://en.wikipedia.org/wiki/Hard_water": {
     "ok": true,
-    "checkedAt": "2026-11-25"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Boiling-point_elevation": {
     "ok": true,
@@ -1204,19 +1204,19 @@
   },
   "https://en.wikipedia.org/wiki/Bromelain": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Papain": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Actinidain": {
     "ok": true,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Starch_gelatinization": {
     "ok": true,
-    "checkedAt": "2026-12-17"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Salep": {
     "ok": true,
@@ -1479,11 +1479,11 @@
   },
   "https://en.wikipedia.org/wiki/Zester": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Oleo_saccharum": {
     "ok": true,
-    "checkedAt": "2026-10-25"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Alginic_acid": {
     "ok": true,
@@ -1760,7 +1760,7 @@
   },
   "https://en.wikipedia.org/wiki/Sieve": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Flour_sifter": {
     "ok": true,
@@ -1823,11 +1823,11 @@
   },
   "https://en.wikipedia.org/wiki/Powdered_sugar": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Bolting_cloth": {
     "ok": true,
-    "checkedAt": "2026-10-27"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Cup_(unit)": {
     "ok": true,
@@ -2767,7 +2767,7 @@
   },
   "https://en.wikipedia.org/wiki/Pastry_bag": {
     "ok": true,
-    "checkedAt": "2026-11-01"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Cornmeal": {
     "ok": true,
@@ -2802,7 +2802,7 @@
   },
   "https://en.wikipedia.org/wiki/Buttercream": {
     "ok": true,
-    "checkedAt": "2026-11-22"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Glazed_carrots": {
     "ok": true,
@@ -2900,7 +2900,7 @@
   },
   "https://en.wikipedia.org/wiki/Tea_processing": {
     "ok": true,
-    "checkedAt": "2026-11-24"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Coconut_water": {
     "ok": true,
@@ -3212,7 +3212,7 @@
   },
   "https://en.wikipedia.org/wiki/White_tea": {
     "ok": true,
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Bibimbap": {
     "ok": true,
@@ -3220,7 +3220,7 @@
   },
   "https://en.wikipedia.org/wiki/Baihao_Yinzhen": {
     "ok": true,
-    "checkedAt": "2026-11-04"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Nurungji": {
     "ok": true,
@@ -3302,7 +3302,7 @@
   },
   "https://en.wikipedia.org/wiki/Fruit_curd": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Turkish_tea": {
     "ok": true,
@@ -10271,7 +10271,7 @@
   },
   "https://www.kingarthurbaking.com/recipes/polish-babka-recipe": {
     "ok": true,
-    "checkedAt": "2026-11-21"
+    "checkedAt": "2026-12-25"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=24401030&rettype=abstract&retmode=text": {
     "ok": true,
@@ -13935,7 +13935,7 @@
   },
   "https://en.wikipedia.org/wiki/Poppy_seed_paste": {
     "ok": true,
-    "checkedAt": "2026-11-27"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/w/index.php?title=Lahoh&action=raw": {
     "ok": true,
@@ -15786,7 +15786,7 @@
   },
   "https://www.mcgill.ca/oss/article/general-science-you-asked/why-cant-i-use-fresh-pineapple-make-jell-o": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Spelt": {
     "ok": true,
@@ -18724,7 +18724,7 @@
   },
   "https://www.kingarthurbaking.com/pro/reference/preferment": {
     "ok": true,
-    "checkedAt": "2026-12-07"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Ice_cube": {
     "ok": true,
@@ -22466,7 +22466,7 @@
   },
   "https://www.americastestkitchen.com/cooksillustrated/articles/7914-shaken-vs-stirred": {
     "ok": true,
-    "checkedAt": "2026-12-14"
+    "checkedAt": "2026-12-25"
   },
   "https://en.wikipedia.org/wiki/Guacamole": {
     "ok": true,
@@ -24396,7 +24396,7 @@
   "https://www.kingarthurbaking.com/recipes/rustic-italian-bread-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-25"
   },
   "https://www.kingarthurbaking.com/recipes/french-country-bread-recipe": {
     "ok": false,
@@ -24425,7 +24425,7 @@
   "https://www.kingarthurbaking.com/recipes/italian-bread-recipe": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-25"
   },
   "https://www.kingarthurbaking.com/recipes/rustic-loaf-recipe": {
     "ok": false,
@@ -30066,7 +30066,7 @@
   },
   "https://www.sciencelearn.org.nz/resources/1945-fruit-enzymes-tenderise-meat": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://www.bonappetit.com/story/how-to-reheat-pizza": {
     "ok": false,
@@ -30462,7 +30462,7 @@
   "https://www.sca.coffee/heritage-coffee-standards": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://sca.coffee/research/protocols-best-practices": {
     "ok": false,
@@ -30548,7 +30548,7 @@
   },
   "https://www.sca.coffee/research/coffee-standards": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://www.bbcgoodfood.com/howto/guide/what-tagine": {
     "ok": false,
@@ -30599,7 +30599,7 @@
   },
   "https://www.americastestkitchen.com/how-tos/9126-getting-to-know-thickeners": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://www.americastestkitchen.com/articles/how-to-thicken-sauces-with-cornstarch": {
     "ok": false,
@@ -30625,7 +30625,7 @@
   },
   "https://sca.coffee/sca-news/specialty-coffees-deserve-the-right-water": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://www.bbcgoodfood.com/recipes/chicken-paprikash": {
     "ok": true,
@@ -30731,7 +30731,7 @@
   },
   "https://sca.coffee/sca-news/news-from-our-partners/water-and-the-taste-of-coffee-ay9gh": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_%28Physical_and_Theoretical_Chemistry%29/Physical_Properties_of_Matter/States_of_Matter/Properties_of_Liquids/Viscosity": {
     "ok": true,
@@ -30755,7 +30755,7 @@
   },
   "https://www.k-state.edu/news/you-asked-it/articles/2019/05/what-is-osmotolerant-yeast.html": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "https://www.kingarthurbaking.com/learn/resources/yeast": {
     "ok": false,
@@ -30856,5 +30856,451 @@
   "https://en.wikipedia.org/wiki/Patatas_bravas": {
     "ok": true,
     "checkedAt": "2026-12-24"
+  },
+  "https://en.wikipedia.org/wiki/Martini_(cocktail)": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Hasselback_potatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Apple_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/03/04/how-to-zest-citrus": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-zest-lemon": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.americastestkitchen.com/articles/oleo-saccharum": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2025/04/16/how-to-zest-a-lemon": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.saveur.com/how-to-make-oleo-saccharum": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Poppy_seed_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Peanut_butter_cookie": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2024/06/24/why-sift-flour": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.americastestkitchen.com/articles/your-guide-to-piping-like-a-pro": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Upside-down_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/2261-your-guide-to-piping-like-a-pro?classId=1586": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://wilton.com/how-to-prepare-a-decorating-bag/wltech-7846/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Crinkle_cookie": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-curd-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/chocolate-crinkles-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/peanut-butter-cookies-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/pineapple-upside-down-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bakerpedia.com/processes/biga/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/12/03/how-to-get-crinkliest-crinkle-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/classic-peanut-butter-cookies-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/poppy-seed-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2020/12/04/crinkle-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/pane-italiano-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/herb-bread-with-biga-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.americastestkitchen.com/recipes/5-rustic-italian-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://iba-world.com/iba-cocktail/daiquiri/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://iba-world.com/iba-cocktail/caipirinha/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://iba-world.com/iba-cocktail/dry-martini/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A2%D7%95%D7%92%D7%AA_%D7%A4%D7%A8%D7%92": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.myjewishlearning.com/the-nosher/poppy-seed-cake/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/lemon-poppy-seed-cake-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bonappetit.com/recipe/poppy-seed-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/poppy-seed-bundt-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.myjewishlearning.com/recipe/poppy-seed-cake/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/lemon-poppy-seed-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC10907646": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://phys.org/news/2014-06-science-coffee.html": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2018/12/03/sweet-breads": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/hasselback-potatoes": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/jewish-apple-cake-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/stroopwafels-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/simit-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/recipes/food/views/poppy-seed-cake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://smittenkitchen.com/2008/09/moms-apple-cake/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Daiquiri": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/dorset-apple-traybake": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/simit": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.diffordsguide.com/g/1102/daiquiri-cocktail/history": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bonappetit.com/recipe/chocolate-crinkle-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bonappetit.com/recipe/chocolate-crinkles": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bonappetit.com/recipe/simit": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/recipes/food/views/chocolate-crinkle-cookies": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2022/12/12/how-to-get-the-crinkliest-crinkle-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.saveur.com/article/recipes/simit-turkish-sesame-bread-rings/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bonappetit.com/recipe/msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.saveur.com/article/recipes/msemen/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/recipes/msemen-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.theguardian.com/food/2020/jan/18/how-to-make-simit-turkish-bread-rings-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Mohnkuchen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407123": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1735183/full": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbc.co.uk/food/search?q=simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbc.co.uk/food/search?q=msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.177milkstreet.com/search?q=simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.177milkstreet.com/search?q=msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/search?query=simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/search?q=msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/search?q=simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/search?q=msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/search?q=simit": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/recipes/simit-bread": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/recipes/food/views/mlaoui": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Caipirinha": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.diffordsguide.com/encyclopedia/1232/cocktails/caipirinhas-styles-flavours-and-how-to-make": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Retrogradation_%28starch%29": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/recipes/food/views/msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.177milkstreet.com/recipes/msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.177milkstreet.com/recipes/moroccan-flatbreads": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://cooking.nytimes.com/search?q=msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.epicurious.com/expert-advice/for-the-flakiest-flatbreads-laminate-your-dough-article": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/search?q=moroccan%20flatbread": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/posts?search=msemen&_fields=link,title": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.myjewishlearning.com/wp-json/wp/v2/posts?search=mimouna&_fields=link,title": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Mezcal": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.floridamuseum.ufl.edu/science/scientists-uncover-the-unexpected-identity-of-mezcal-worms/": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Cacha%C3%A7a": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Jewish_apple_cake": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.kingarthurbaking.com/blog/2021/12/07/crinkle-cookies": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://nl.wikipedia.org/wiki/Stroopwafel": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.saveur.com/search/?q=msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.bbcgoodfood.com/search?q=moroccan%20pancakes": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.theguardian.com/food/msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://www.tasteofhome.com/search/?search=msemen": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Msemen": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
+  },
+  "https://en.wikipedia.org/wiki/Pekmez": {
+    "ok": true,
+    "checkedAt": "2026-12-25"
   }
 }
