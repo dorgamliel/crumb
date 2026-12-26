@@ -137,5 +137,40 @@
       "4-hour, two-component recipe relying on masa harina and vodka is not home-cook friendly for the audience",
       "Hebrew uses the non-word 'פעמו'/'פעימות' for food-processor pulses (steps 1 and 5)"
     ]
+  },
+  "honing-steel": {
+    "date": "2026-12-26",
+    "name": "מוט השחזה",
+    "reasons": [
+      "Duplicate of the existing topic knife-sharpening; removed from the backlog at planning."
+    ]
+  },
+  "pilaf-method": {
+    "date": "2026-12-26",
+    "name": "שיטת הפילאף",
+    "reasons": [
+      "Duplicate of the existing topic toasting-rice; removed from the backlog at planning."
+    ]
+  },
+  "mounting-butter": {
+    "date": "2026-12-26",
+    "name": "העשרת רוטב בחמאה קרה",
+    "reasons": [
+      "Duplicate of the existing topic pan-sauce; removed from the backlog at planning."
+    ]
+  },
+  "fat-taste": {
+    "date": "2026-12-26",
+    "name": "טעם השומן",
+    "reasons": [
+      "Duplicate of the existing topic fat-and-flavor; removed from the backlog at planning."
+    ]
+  },
+  "canneles": {
+    "date": "2026-12-26",
+    "name": "קאנלה",
+    "reasons": [
+      "Duplicate of the existing topic canele; removed from the backlog at planning."
+    ]
   }
 }

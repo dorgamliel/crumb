@@ -1227,13 +1227,13 @@
       "subtitle": "קצת קפה, משהו לקרוא, ורעיון לקחת למטבח.",
       "topics": [
         "mozzarella",
-        "msemen",
-        "stroopwafel",
+        "mapo-tofu",
+        "nappe",
         "khachapuri",
         "english-muffins",
-        "baba-ganoush",
+        "yeast",
         "dough-temperature",
-        "lemongrass-tea"
+        "yeast-cake"
       ],
       "quiz": "mozzarella"
     },
@@ -1241,16 +1241,16 @@
       "title": "כמה דקות של אוכל.",
       "subtitle": "בלי מתכון חובה. רק סקרנות.",
       "topics": [
-        "peanuts",
-        "peanut-butter-cookies",
-        "martini",
-        "tahini",
+        "cascara",
+        "msemen",
+        "qishr",
         "tapioca",
+        "buckwheat",
         "sparkling-water",
-        "ginger-ale",
+        "avocado",
         "angel-food-cake"
       ],
-      "quiz": "peanuts"
+      "quiz": "cascara"
     },
     "evening": {
       "title": "הערב במטבח.",
@@ -1259,10 +1259,10 @@
         "sfenj",
         "simit",
         "grape-molasses",
-        "yeast",
         "churros",
         "lactose",
-        "avocado",
+        "lemongrass-tea",
+        "ginger-ale",
         "hazelnuts"
       ],
       "quiz": "sfenj"
@@ -1274,45 +1274,45 @@
       "subtitle": "כמה דקות, כמה תשובות, ואולי שאלה חדשה.",
       "topics": [
         "espresso-tonic",
-        "gozleme",
-        "pide",
+        "martini",
+        "alkaline-noodles",
         "bitterness",
         "rubbing-in",
-        "cascara",
         "mortar-and-pestle",
-        "humidity-and-baking"
+        "humidity-and-baking",
+        "moroccan-cigars"
       ],
-      "quiz": "gozleme"
+      "quiz": "martini"
     },
     "afternoon": {
       "title": "פינה שקטה בצהריים.",
       "subtitle": "משהו לקרוא, ואולי משהו לנסות הערב.",
       "topics": [
-        "frying",
-        "arancini",
-        "retrogradation",
-        "moroccan-cigars",
+        "peanuts",
+        "peanut-butter-cookies",
+        "velveting",
+        "tahini",
         "soda-bread",
         "scoring-bread",
-        "mille-feuille",
+        "baba-ganoush",
         "fat-and-flavor"
       ],
-      "quiz": "frying"
+      "quiz": "peanuts"
     },
     "evening": {
       "title": "משהו טוב לסוף היום.",
       "subtitle": "לקרוא בנחת. אולי גם לקבל רעיון למחר.",
       "topics": [
+        "mille-feuille",
+        "stroopwafel",
+        "grappa",
         "sweating-vegetables",
-        "egg-salad",
-        "mezcal",
         "dutch-baby",
         "pho",
         "chicken-soup",
-        "buckwheat",
-        "pressure-cooking"
+        "roast-chicken"
       ],
-      "quiz": "sweating-vegetables"
+      "quiz": "stroopwafel"
     }
   },
   "2026-12-29": {
@@ -1320,16 +1320,16 @@
       "title": "בוקר טוב, מטבח.",
       "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
       "topics": [
-        "pomegranate-molasses",
-        "muhammara",
-        "black-beans",
         "induction-cooking",
+        "gozleme",
+        "tea-scum",
         "cooling-cakes",
         "pain-au-chocolat",
         "en-papillote",
-        "poaching"
+        "poaching",
+        "salmon"
       ],
-      "quiz": "pomegranate-molasses"
+      "quiz": "induction-cooking"
     },
     "afternoon": {
       "title": "צהריים במטבח.",
@@ -1337,7 +1337,7 @@
       "topics": [
         "fattoush",
         "chicken-paprikash",
-        "palak-paneer",
+        "storing-herbs",
         "cream",
         "egg-cream",
         "cashews",
@@ -1350,16 +1350,16 @@
       "title": "אחרי ארוחת הערב.",
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
-        "yeast-cake",
-        "bialy",
-        "cold-retard",
-        "roast-chicken",
+        "frying",
+        "arancini",
+        "chardonnay",
+        "mafrum",
         "sea-bream",
-        "salmon",
         "egg-wash",
-        "mansaf"
+        "mansaf",
+        "date-paste"
       ],
-      "quiz": "yeast-cake"
+      "quiz": "frying"
     }
   },
   "2026-12-30": {
@@ -1369,12 +1369,12 @@
       "topics": [
         "oatmeal-cookies",
         "ghraybeh",
-        "carbon-steel-pan",
+        "rennet",
         "risotto-milanese",
         "meatballs",
+        "pressure-cooking",
         "israeli-salad",
-        "knife-skills",
-        "seasoning-salads"
+        "knife-skills"
       ],
       "quiz": "ghraybeh"
     },
@@ -1382,16 +1382,16 @@
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
-        "pastilla",
+        "pomegranate-molasses",
         "taboon",
-        "microwave-cooking",
+        "decanting",
+        "pastilla",
         "herbal-infusions",
-        "water-for-coffee",
-        "frangipane",
-        "schug",
-        "blanching"
+        "seasoning-salads",
+        "lentil-salad",
+        "water-for-coffee"
       ],
-      "quiz": "pastilla"
+      "quiz": "pomegranate-molasses"
     },
     "evening": {
       "title": "ערב רגוע.",
@@ -1401,9 +1401,9 @@
         "reducing-sugar",
         "creaming",
         "anchovies",
-        "lentil-salad",
         "searing",
         "tamarind-drink",
+        "blanching",
         "fat-in-dough"
       ],
       "quiz": "tahini-cookies"
@@ -1414,16 +1414,16 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
+        "frangipane",
+        "pide",
+        "syrah",
+        "schug",
         "tahdig",
-        "blondies",
-        "plate-color",
-        "date-paste",
-        "mafrum",
         "grape-juice",
         "halva",
         "pie-crust-lattice"
       ],
-      "quiz": "blondies"
+      "quiz": "frangipane"
     },
     "afternoon": {
       "title": "הפסקת צהריים מתוקה.",
@@ -1431,7 +1431,7 @@
       "topics": [
         "arayes",
         "french-toast",
-        "cruciferous-aroma",
+        "cooling-rack",
         "msabbaha",
         "ganache",
         "chocolate-balls",
@@ -1445,7 +1445,7 @@
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
         "borscht",
-        "imam-bayildi",
+        "blondies",
         "docking",
         "cardoon",
         "turnips",
@@ -1453,7 +1453,7 @@
         "einspanner",
         "irish-coffee"
       ],
-      "quiz": "imam-bayildi"
+      "quiz": "blondies"
     }
   }
 }

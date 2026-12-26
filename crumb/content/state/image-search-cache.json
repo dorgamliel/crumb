@@ -90371,5 +90371,96 @@
       "width": 4032,
       "height": 3024
     }
-  ]
+  ],
+  "apple cake slice": [
+    {
+      "id": "commons-88494704",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "title": "Apple cake with vanilla ice cream 2",
+      "creator": "W.carter",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_2.jpg",
+      "width": 4333,
+      "height": 2888
+    },
+    {
+      "id": "commons-98636537",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Goat_cheese_and_apple_king_cake%2C_New_Orleans_2021_-_Slice.jpg",
+      "title": "Goat cheese and apple king cake, New Orleans 2021 - Slice",
+      "creator": "Infrogmation of New Orleans",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Goat_cheese_and_apple_king_cake,_New_Orleans_2021_-_Slice.jpg",
+      "width": 4314,
+      "height": 3404
+    },
+    {
+      "id": "commons-120533695",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Apple_crumb_cake_-_Apfelstreuselkuchen_being_prepared.png",
+      "title": "Apple crumb cake - Apfelstreuselkuchen being prepared",
+      "creator": "WhatamIdoing",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Apple_crumb_cake_-_Apfelstreuselkuchen_being_prepared.png",
+      "width": 1896,
+      "height": 1386
+    },
+    {
+      "id": "commons-98636538",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Goat_cheese_and_apple_king_cake%2C_New_Orleans_2021_-_Slices_Gone.jpg",
+      "title": "Goat cheese and apple king cake, New Orleans 2021 - Slices Gone",
+      "creator": "Infrogmation of New Orleans",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Goat_cheese_and_apple_king_cake,_New_Orleans_2021_-_Slices_Gone.jpg",
+      "width": 3888,
+      "height": 5184
+    },
+    {
+      "id": "commons-34996867",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Birthday_cake_%2814376265084%29.jpg",
+      "title": "Birthday cake (14376265084)",
+      "creator": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Birthday_cake_(14376265084).jpg",
+      "width": 4608,
+      "height": 3456
+    },
+    {
+      "id": "commons-101322529",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Apple_Olive_Oil_Cake_%289150093989%29.jpg",
+      "title": "Apple Olive Oil Cake (9150093989)",
+      "creator": "Charles Haynes",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Apple_Olive_Oil_Cake_(9150093989).jpg",
+      "width": 1024,
+      "height": 683
+    },
+    {
+      "id": "commons-88494705",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Apple_cake_with_vanilla_ice_cream_1.jpg",
+      "title": "Apple cake with vanilla ice cream 1",
+      "creator": "W.carter",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Apple_cake_with_vanilla_ice_cream_1.jpg",
+      "width": 4762,
+      "height": 2679
+    },
+    {
+      "id": "commons-10230401",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Vegan_Apple_Torte..jpg",
+      "title": "Vegan Apple Torte.",
+      "creator": "Brisbane Falling",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Vegan_Apple_Torte..jpg",
+      "width": 1632,
+      "height": 1224
+    }
+  ],
+  "arancini": []
 }

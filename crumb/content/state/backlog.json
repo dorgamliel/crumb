@@ -1,77 +1,7 @@
 [
   {
-    "id": "grappa",
-    "name": "גראפה",
-    "kind": "drinks"
-  },
-  {
-    "id": "chardonnay",
-    "name": "שרדונה",
-    "kind": "drinks"
-  },
-  {
-    "id": "syrah",
-    "name": "שירז",
-    "kind": "drinks"
-  },
-  {
-    "id": "licorice-drink",
-    "name": "משקה סוס",
-    "kind": "drinks"
-  },
-  {
-    "id": "qishr",
-    "name": "קישר",
-    "kind": "drinks"
-  },
-  {
-    "id": "shandy",
-    "name": "שנדי",
-    "kind": "drinks"
-  },
-  {
-    "id": "decanting",
-    "name": "אוורור יין",
-    "kind": "drinks"
-  },
-  {
-    "id": "velveting",
-    "name": "ולווטינג",
-    "kind": "techniques"
-  },
-  {
-    "id": "pilaf-method",
-    "name": "שיטת הפילאף",
-    "kind": "techniques"
-  },
-  {
-    "id": "mounting-butter",
-    "name": "העשרת רוטב בחמאה קרה",
-    "kind": "techniques"
-  },
-  {
-    "id": "nappe",
-    "name": "רוטב שמצפה את גב הכף",
-    "kind": "techniques"
-  },
-  {
     "id": "brunoise",
     "name": "ברונואז",
-    "kind": "techniques"
-  },
-  {
-    "id": "storing-herbs",
-    "name": "שמירת עשבי תיבול",
-    "kind": "techniques"
-  },
-  {
-    "id": "honing-steel",
-    "name": "מוט השחזה",
-    "kind": "techniques"
-  },
-  {
-    "id": "cooling-rack",
-    "name": "רשת צינון",
     "kind": "techniques"
   },
   {
@@ -83,26 +13,6 @@
     "id": "tongs",
     "name": "מלקחיים",
     "kind": "techniques"
-  },
-  {
-    "id": "fat-taste",
-    "name": "טעם השומן",
-    "kind": "science"
-  },
-  {
-    "id": "alkaline-noodles",
-    "name": "אטריות אלקליות",
-    "kind": "science"
-  },
-  {
-    "id": "tea-scum",
-    "name": "הקרום שעל התה",
-    "kind": "science"
-  },
-  {
-    "id": "rennet",
-    "name": "רנט",
-    "kind": "science"
   },
   {
     "id": "thermal-shock",
@@ -133,16 +43,6 @@
     "id": "koji",
     "name": "קוג׳י",
     "kind": "ingredients"
-  },
-  {
-    "id": "mapo-tofu",
-    "name": "מאפו טופו",
-    "kind": "dishes"
-  },
-  {
-    "id": "canneles",
-    "name": "קאנלה",
-    "kind": "baking"
   },
   {
     "id": "cava",
