@@ -172,5 +172,26 @@
     "reasons": [
       "Duplicate of the existing topic canele; removed from the backlog at planning."
     ]
+  },
+  "brunoise": {
+    "date": "2026-12-27",
+    "name": "ברונואז",
+    "reasons": [
+      "Duplicate of the existing topics julienne and knife-skills (brunoise is diced julienne); removed from the backlog at planning."
+    ]
+  },
+  "profiteroles": {
+    "date": "2026-12-27",
+    "name": "פרופיטרול",
+    "reasons": [
+      "Duplicate of the existing topic choux-pastry; removed from the backlog at planning."
+    ]
+  },
+  "sprouting": {
+    "date": "2026-12-27",
+    "name": "הנבטה",
+    "reasons": [
+      "Home sprouting is food-safety-sensitive (raw sprouts and bacterial growth); removed from the backlog at planning."
+    ]
   }
 }

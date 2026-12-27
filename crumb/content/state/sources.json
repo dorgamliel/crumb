@@ -2041,7 +2041,7 @@
   },
   "https://en.wikipedia.org/wiki/Chef%27s_knife": {
     "ok": true,
-    "checkedAt": "2026-10-28"
+    "checkedAt": "2026-12-27"
   },
   "https://en.wikipedia.org/wiki/Chiffonade": {
     "ok": true,
@@ -11727,7 +11727,7 @@
   },
   "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food": {
     "ok": true,
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-27"
   },
   "https://en.wikipedia.org/wiki/Spanakopita": {
     "ok": true,
@@ -13566,11 +13566,11 @@
   },
   "https://en.wikipedia.org/wiki/Koji_(food)": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-27"
   },
   "https://en.wikipedia.org/wiki/Aspergillus_oryzae": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-27"
   },
   "https://japansake.or.jp/sake/en/basic/": {
     "ok": true,
@@ -13593,7 +13593,7 @@
   },
   "https://japansake.or.jp/sake/en/basic/how-is-sake-made/": {
     "ok": true,
-    "checkedAt": "2026-11-26"
+    "checkedAt": "2026-12-27"
   },
   "https://japansake.or.jp/sake/en/basic/what-is-sake/": {
     "ok": true,
@@ -15067,7 +15067,7 @@
   },
   "https://en.wikipedia.org/wiki/Baking_stone": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-27"
   },
   "https://he.wikipedia.org/wiki/קרופניק_(מרק)": {
     "ok": true,
@@ -15212,7 +15212,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2026/07/17/pizza-steel-vs-stone": {
     "ok": true,
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-27"
   },
   "https://www.bbcgoodfood.com/recipes/roasted-brussels-sprouts": {
     "ok": false,
@@ -16718,7 +16718,7 @@
   },
   "https://www.theguardian.com/food/2019/jul/21/ignore-the-champagne-snobs-charmat-method-fizz-is-charming": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-27"
   },
   "https://en.wikipedia.org/wiki/Burr_mill": {
     "ok": true,
@@ -16851,7 +16851,7 @@
   },
   "https://www.justonecookbook.com/vegan-shiitake-kombu-dashi/": {
     "ok": true,
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-27"
   },
   "https://webarchive.library.unt.edu/eot2008/20090115223609/http://www.foodsci.uoguelph.ca/dairyedu/chem.html": {
     "ok": true,
@@ -18285,7 +18285,7 @@
   },
   "https://opentextbc.ca/ingredients/chapter/partially-dried-fruits": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-27"
   },
   "https://food.unl.edu/recipe/baharat-middle-eastern-spice-blend/": {
     "ok": true,
@@ -18366,7 +18366,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2015/09/15/keep-baking-crispy": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-27"
   },
   "https://www.kingarthurbaking.com/blog/2020/07/08/the-best-way-to-store-yeast-bread": {
     "ok": true,
@@ -18378,7 +18378,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2018/03/29/glass-or-metal-or-stoneware": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-27"
   },
   "https://pubmed.ncbi.nlm.nih.gov/19640953/": {
     "ok": true,
@@ -18390,7 +18390,7 @@
   },
   "https://www.pyrexhome.com/pages/product-warranties-safety-and-usage": {
     "ok": true,
-    "checkedAt": "2026-12-06"
+    "checkedAt": "2026-12-27"
   },
   "https://en.wikipedia.org/wiki/Food_processor": {
     "ok": true,
@@ -31680,7 +31680,7 @@
   },
   "https://www.kingarthurbaking.com/blog/2023/11/06/prevent-pie-soggy-bottom": {
     "ok": true,
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-27"
   },
   "https://www.kingarthurbaking.com/blog/2022/05/10/how-to-avoid-a-soggy-bottom-bake-your-pies-on-pizza-steel-stone": {
     "ok": true,
@@ -31815,5 +31815,282 @@
   "https://www.nccih.nih.gov/health/licorice-root": {
     "ok": true,
     "checkedAt": "2026-12-26"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2575883/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Thermal_shock": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Borosilicate_glass": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.bonappetit.com/story/what-is-koji": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.consumerreports.org/cro/magazine/2011/01/glass-bakeware-that-shatters/index.htm": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.lodgecastiron.com/blog/thermal-shock": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/articles/4532-why-glass-baking-dishes-shatter": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://thewoksoflife.com/pad-see-ew/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Phat_si-io": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Cava_(Spanish_wine)": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/articles/1362-a-guide-to-using-your-chef-s-knife": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/articles/6273-chefs-knives-vs-santoku": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/articles/6273-chefs-knife-vs-santoku": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.ift.org/news-and-publications/food-technology-magazine/issues/2019/march/columns/water-activity-and-food-quality": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://winefolly.com/deep-dive/cava-sparkling-wine/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.ift.org/food-technology-magazine/water-activity-and-food-quality": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Tongs": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.wineenthusiast.com/basics/drink/what-is-cava/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.decanter.com/learn/cava-explained-ask-decanter-428930/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.177milkstreet.com/2019/07/grilling-tongs-safety": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.eatright.org/food/home-food-safety/wash-and-separate-foods/the-rules-of-separation-at-the-grill": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://schenectady.cce.cornell.edu/health-wellness/food-safety-storage/safe-grilling": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/articles/5970-you-deserve-better-grill-tongs": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.splendidtable.org/story/2017/09/08/americas-test-kitchen-equipment-review-grill-tongs": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/equipment_reviews/1427-kitchen-tongs": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://he.wikipedia.org/wiki/%D7%A6%D7%91%D7%AA": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://he.wikisource.org/wiki/%D7%9E%D7%A9%D7%A0%D7%94_%D7%90%D7%91%D7%95%D7%AA_%D7%94_%D7%95": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://he.wikisource.org/wiki/%D7%99%D7%A9%D7%A2%D7%99%D7%94%D7%95_%D7%95": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.kingarthurbaking.com/blog/2023/07/31/what-does-folding-bread-dough-mean-exactly": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.theperfectloaf.com/guides/how-to-stretch-and-fold-sourdough-bread-dough/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.bbcgoodfood.com/glossary/cava": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://winefolly.com/wine-guide/cava/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://van.physics.illinois.edu/ask/listing/30774": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Exemplars_and_Case_Studies/Exemplars/Foods/The_Thermodynamics_of_Pizza": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Pisco": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://chem.libretexts.org/Ancillary_Materials/Exemplars_and_Case_Studies/Exemplars/Foods/The_Thermodynamics_of_Pizza": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.bbcgoodfood.com/recipes/pisco-sour": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.atlasobscura.com/foods/pisco-sour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.americastestkitchen.com/lessons/articles/439-how-to-cook-with-dried-mushrooms": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://hort.purdue.edu/newcrop/afcm/mungbean.html": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Pisco_sour": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/chemical-contaminants/natural-toxins/lectins-legumes.html": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://hort.purdue.edu/newcrop/afcm/amaranth.html": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Amaranth_grain": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://oeno-one.eu/article/view/2208": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.ucpress.edu/books/terroir-and-other-myths-of-winegrowing/hardcover": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://thewoksoflife.com/thai-soy-sauces/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://thewoksoflife.com/thai-soy-sauce/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://thewoksoflife.com/ingredients/thai-soy-sauce/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.giallozafferano.com/recipes/Risi-e-bisi.html": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.bbcgoodfood.com/recipes/risi-e-bisi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.bonappetit.com/recipe/risi-e-bisi": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Risi_e_bisi": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Mung_bean": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.theguardian.com/food/2017/may/25/how-to-cook-perfect-risi-e-bisi-recipe-felicity-cloake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.theguardian.com/lifeandstyle/2017/may/25/how-to-cook-perfect-risi-e-bisi-recipe-felicity-cloake": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://foodsafety.uconn.edu/seed-and-bean-sprouts/": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://it.wikipedia.org/wiki/Risi_e_bisi": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.veneto.eu/IT/risi-bisi-veneta/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://www.mastersofwine.org/features/minerality-myths": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Amaranth": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://he.wikipedia.org/wiki/ירבוז": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/amaranth-may-grain-month": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Pizza_palate": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Terroir": {
+    "ok": true,
+    "checkedAt": "2026-12-27"
   }
 }
