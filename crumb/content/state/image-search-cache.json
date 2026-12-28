@@ -90764,5 +90764,109 @@
       "width": 6000,
       "height": 4000
     }
-  ]
+  ],
+  "watercress bunch": [],
+  "plov uzbek rice": [],
+  "muhammara dip": [],
+  "fougasse bread": [],
+  "palak paneer": [
+    {
+      "id": "commons-102610555",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Palakpaneer_Rayagada_Odisha_0009.jpg",
+      "title": "Palakpaneer Rayagada Odisha 0009",
+      "creator": "Lopanayak",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg",
+      "width": 3500,
+      "height": 3022
+    },
+    {
+      "id": "commons-136182395",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Palak_Paneer_at_WCI_2023.jpg",
+      "title": "Palak Paneer at WCI 2023",
+      "creator": "Koshur",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_at_WCI_2023.jpg",
+      "width": 9000,
+      "height": 12000
+    },
+    {
+      "id": "commons-93299781",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Palak_Paneer_curry_on_plate.jpg",
+      "title": "Palak Paneer curry on plate",
+      "creator": "Daniel Zemans",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_curry_on_plate.jpg",
+      "width": 3648,
+      "height": 2736
+    },
+    {
+      "id": "commons-40564179",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Palak_Paneer_%28Cottage_cheese_in_spinach_gravy%29.jpg",
+      "title": "Palak Paneer (Cottage cheese in spinach gravy)",
+      "creator": "DreamyFlutura11",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg",
+      "width": 3920,
+      "height": 2940
+    },
+    {
+      "id": "commons-98491549",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Palak_paneer_on_rotini%2C_with_curry_powder_and_peanuts_-_Massachusetts.jpg",
+      "title": "Palak paneer on rotini, with curry powder and peanuts - Massachusetts",
+      "creator": "Daderot",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palak_paneer_on_rotini,_with_curry_powder_and_peanuts_-_Massachusetts.jpg",
+      "width": 2747,
+      "height": 2747
+    },
+    {
+      "id": "commons-129967242",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Spinach_and_paneer_curry_-_Planet_India.jpg",
+      "title": "Spinach and paneer curry - Planet India",
+      "creator": "Andy Li",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Spinach_and_paneer_curry_-_Planet_India.jpg",
+      "width": 4032,
+      "height": 3024
+    },
+    {
+      "id": "commons-146094945",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Palak_Paneer_%2853569672035%29.jpg",
+      "title": "Palak Paneer (53569672035)",
+      "creator": "Kanesue",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_(53569672035).jpg",
+      "width": 3024,
+      "height": 3024
+    },
+    {
+      "id": "commons-40916397",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Yummy_Palak_Paneer.jpg",
+      "title": "Yummy Palak Paneer",
+      "creator": "Akash128",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "landing": "https://commons.wikimedia.org/wiki/File:Yummy_Palak_Paneer.jpg",
+      "width": 2552,
+      "height": 2028
+    }
+  ],
+  "pastitsio": [],
+  "mulberries fruit": [],
+  "gochujang paste": [],
+  "gozleme": [],
+  "msemen": [],
+  "jicama root": [],
+  "lotus root sliced": [],
+  "water chestnuts peeled": [],
+  "sorghum grain": [],
+  "dragon fruit halved": []
 }

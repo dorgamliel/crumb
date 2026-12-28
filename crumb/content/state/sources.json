@@ -8214,7 +8214,7 @@
   },
   "https://www.nfpa.org/education-and-research/home-fire-safety/cooking": {
     "ok": true,
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-28"
   },
   "https://en.wikipedia.org/wiki/Cast_iron": {
     "ok": true,
@@ -11727,7 +11727,7 @@
   },
   "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food": {
     "ok": true,
-    "checkedAt": "2026-12-27"
+    "checkedAt": "2026-12-28"
   },
   "https://en.wikipedia.org/wiki/Spanakopita": {
     "ok": true,
@@ -15770,11 +15770,11 @@
   "https://www.london-fire.gov.uk/safety/the-home/cooking/deep-fat-frying/": {
     "ok": false,
     "status": 404,
-    "checkedAt": "2026-12-01"
+    "checkedAt": "2026-12-28"
   },
   "https://www.london-fire.gov.uk/safety/the-home/cooking/pan-fires/": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-28"
   },
   "https://www.americastestkitchen.com/recipes/8885-korean-fried-chicken-wings": {
     "ok": true,
@@ -32092,5 +32092,487 @@
   "https://en.wikipedia.org/wiki/Terroir": {
     "ok": true,
     "checkedAt": "2026-12-27"
+  },
+  "https://en.wikipedia.org/wiki/Merlot": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Jicama": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773301/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://edis.ifas.ufl.edu/publication/MV082": {
+    "ok": false,
+    "status": 410,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/CropFactSheets/jicama.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://winefolly.com/grapes/merlot/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bonappetit.com/story/what-is-jicama": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://extension.usu.edu/yardandgarden/research/jicama": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/curry-laksa/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Malbec": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://winefolly.com/grapes/malbec/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.winesofargentina.org/en/malbec-world-day": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.winesofargentina.org/en/malbec": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/morton/jicama.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.winesofargentina.org/en/blog": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.winesofargentina.org/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.specialtyproduce.com/produce/Jicama_323.php": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/proceedings1993/V2-412.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.fao.org/4/t0646e/T0646E0p.htm": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.catenainstitute.com/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.catenainstitute.com/research/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.malbecworldday.com/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.wineenthusiast.com/basics/drink-wine/malbec-wine-guide/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Nelumbo_nucifera": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Sauvignon_blanc": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Laksa": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.awri.com.au/industry_support/winemaking_resources/sensory_assessment/recognition-of-wine-faults-and-taints/wine_faults/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.awri.com.au/research_and_development/research-areas/flavour-and-aroma/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://winefolly.com/grapes/sauvignon-blanc/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.cdc.gov/dpdx/fasciolopsiasis/index.html": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.recipetineats.com/laksa/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.recipetineats.com/laksa-soup/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/prawn-laksa": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-laksa": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/laksa/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.ajevonline.org/content/51/2/178": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.sbs.com.au/food/recipes/curry-laksa": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://doi.org/10.5344/ajev.2000.51.2.178": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.justonecookbook.com/renkon-lotus-root/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/lotus-root/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Khao_soi": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/chicken-khao-soi/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hot-thai-kitchen.com/khao-soi/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/khao-soi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/chicken-khao-soi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bonappetit.com/recipe/khao-soi": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.recipetineats.com/khao-soi-thai-coconut-curry-noodle-soup/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Tamale": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/recipe/red-chile-pork-tamales/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/recipe/tamales-with-roasted-poblano-rajas-and-cheese/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/recipe/classic-mexican-tamales/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bonappetit.com/recipe/pork-tamales": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.epicurious.com/recipes/food/views/basic-tamales": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.kingarthurbaking.com/recipes/tamales-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/tamales": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/recipes/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/?s=tamal": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Moscow_mule": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://iba-world.com/iba-cocktail/moscow-mule/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://iba-world.com/iba-cocktail/pina-colada/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/1392/moscow-mule": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/moscow-mule": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/water-chestnuts/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/fresh-water-chestnuts/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/proceedings1990/v1-389.html": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.agrifutures.com.au/farm-diversity/chinese-water-chestnut/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://he.wikipedia.org/wiki/פיטאיה": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Aroma_of_wine": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/ncnu02/v5-378.html": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://hort.purdue.edu/newcrop/proceedings1999/v4-358.html": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://he.wikipedia.org/wiki/דורה": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://he.wikipedia.org/wiki/דורה_(דגן)": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/3-Mercaptohexan-1-ol": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-january-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-february-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-march-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-april-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-may-grain-month": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://wholegrainscouncil.org/whole-grains-101/easy-ways-enjoy-whole-grains/grain-month-calendar/sorghum-june-grain-month": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/chilaquiles": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bonappetit.com/recipe/chilaquiles": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bonappetit.com/recipe/chilaquiles-verdes": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.rickbayless.com/recipe/chilaquiles/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.kingarthurbaking.com/recipes/new-orleans-style-beignets-recipe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.kingarthurbaking.com/recipes/beignets": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/beignets": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/new-orleans-beignets": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.americastestkitchen.com/recipes/beignets": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/ingredient/water-chestnuts/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://thewoksoflife.com/water-chestnut-cake/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.specialtyproduce.com/produce/Water_Chestnuts_1078.php": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Eleocharis_dulcis": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/3-Mercaptohexyl_acetate": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.agric.wa.gov.au/vegetables/chinese-water-chestnuts-western-australia": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.agric.wa.gov.au/chinese-water-chestnuts/chinese-water-chestnuts-western-australia": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://journals.flvc.org/fshs/article/view/93474": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://agrifutures.com.au/product/a-growers-guide-to-cultivating-chinese-water-chestnuts-in-australia/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://agrifutures.com.au/product/a-growers-guide-to-cultivating-chinese-waterchestnut-in-australia/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Sorghum_bicolor": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Chilaquiles": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Ferulic_acid": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://64parishes.org/entry/beignets": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://64parishes.org/entry/cafe-du-monde": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC159201/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.louisiana.gov/": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
+  },
+  "https://www.london-fire.gov.uk/safety/the-home/cooking-safety/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-28"
+  },
+  "https://en.wikipedia.org/wiki/Beignet": {
+    "ok": true,
+    "checkedAt": "2026-12-28"
   }
 }

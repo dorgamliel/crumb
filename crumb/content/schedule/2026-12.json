@@ -1321,13 +1321,13 @@
       "subtitle": "משהו מעניין לקרוא עם הכוס הראשונה.",
       "topics": [
         "moroccan-cigars",
-        "martini",
-        "pizza-mouth-burn",
+        "dragon-fruit",
+        "chilaquiles",
         "pastilla",
         "frying",
-        "mafrum",
         "induction-cooking",
-        "cooling-cakes"
+        "cooling-cakes",
+        "pain-au-chocolat"
       ],
       "quiz": "moroccan-cigars"
     },
@@ -1336,8 +1336,8 @@
       "subtitle": "מה קורה בסיר, ולמה זה עובד.",
       "topics": [
         "fattoush",
-        "terroir",
-        "cava",
+        "moscow-mule",
+        "water-chestnut",
         "cream",
         "egg-cream",
         "cashews",
@@ -1350,16 +1350,16 @@
       "title": "אחרי ארוחת הערב.",
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
-        "searing",
-        "chefs-knife",
-        "tongs",
-        "pain-au-chocolat",
+        "en-papillote",
+        "khao-soi",
+        "laksa",
         "sea-bream",
         "salmon",
+        "poaching",
         "egg-wash",
         "mansaf"
       ],
-      "quiz": "searing"
+      "quiz": "en-papillote"
     }
   },
   "2026-12-30": {
@@ -1367,46 +1367,46 @@
       "title": "בוקר בלי למהר.",
       "subtitle": "קצת קפה, משהו לקרוא, ורעיון לקחת למטבח.",
       "topics": [
-        "poaching",
-        "koji",
-        "thermal-shock",
-        "en-papillote",
         "oatmeal-cookies",
+        "tamales",
+        "malbec",
         "risotto-milanese",
         "meatballs",
-        "pressure-cooking"
+        "pressure-cooking",
+        "anchovies",
+        "date-paste"
       ],
-      "quiz": "poaching"
+      "quiz": "tamales"
     },
     "afternoon": {
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
-        "frangipane",
-        "stretch-and-fold",
-        "rehydration",
         "pomegranate-molasses",
+        "beignets",
+        "merlot",
         "herbal-infusions",
         "seasoning-salads",
         "israeli-salad",
-        "knife-skills"
+        "knife-skills",
+        "lentil-salad"
       ],
-      "quiz": "frangipane"
+      "quiz": "pomegranate-molasses"
     },
     "evening": {
       "title": "ערב רגוע.",
       "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
       "topics": [
-        "anchovies",
-        "moisture-migration",
-        "blind-baking",
-        "lentil-salad",
         "tahini-cookies",
+        "sorghum",
+        "sauvignon-blanc",
+        "searing",
         "tamarind-drink",
         "blanching",
-        "water-for-coffee"
+        "water-for-coffee",
+        "pie-crust-lattice"
       ],
-      "quiz": "moisture-migration"
+      "quiz": "tahini-cookies"
     }
   },
   "2026-12-31": {
@@ -1414,24 +1414,24 @@
       "title": "מתחילים את היום בטעם.",
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
+        "frangipane",
+        "lotus-root",
+        "enzymatic-browning",
         "schug",
-        "pide",
-        "gozleme",
         "tahdig",
-        "date-paste",
+        "mafrum",
         "grape-juice",
-        "halva",
-        "pie-crust-lattice"
+        "halva"
       ],
-      "quiz": "schug"
+      "quiz": "frangipane"
     },
     "afternoon": {
       "title": "הפסקת צהריים מתוקה.",
       "subtitle": "גילוי קטן בין משימה למשימה.",
       "topics": [
         "arayes",
+        "jicama",
         "arancini",
-        "retrogradation",
         "fat-in-dough",
         "msabbaha",
         "ganache",
