@@ -1368,23 +1368,23 @@
       "subtitle": "קצת קפה, משהו לקרוא, ורעיון לקחת למטבח.",
       "topics": [
         "oatmeal-cookies",
-        "tamales",
-        "malbec",
+        "feijoa",
+        "feijoada",
         "risotto-milanese",
         "meatballs",
         "pressure-cooking",
         "anchovies",
         "date-paste"
       ],
-      "quiz": "tamales"
+      "quiz": "feijoa"
     },
     "afternoon": {
       "title": "רגע לנשום.",
       "subtitle": "קריאה קצרה, שאלה טובה, ובחזרה לעניינים.",
       "topics": [
         "pomegranate-molasses",
-        "beignets",
-        "merlot",
+        "castella",
+        "whisky-sour",
         "herbal-infusions",
         "seasoning-salads",
         "israeli-salad",
@@ -1397,16 +1397,16 @@
       "title": "ערב רגוע.",
       "subtitle": "כמה סיפורים מהמטבח לפני שנגמר היום.",
       "topics": [
-        "tahini-cookies",
-        "sorghum",
-        "sauvignon-blanc",
         "searing",
+        "jollof-rice",
+        "doenjang",
+        "tahini-cookies",
         "tamarind-drink",
         "blanching",
         "water-for-coffee",
         "pie-crust-lattice"
       ],
-      "quiz": "tahini-cookies"
+      "quiz": "searing"
     }
   },
   "2026-12-31": {
@@ -1415,8 +1415,8 @@
       "subtitle": "כמה גילויים קטנים לפני שהיום נפתח.",
       "topics": [
         "frangipane",
-        "lotus-root",
-        "enzymatic-browning",
+        "beignets",
+        "absinthe",
         "schug",
         "tahdig",
         "mafrum",
@@ -1430,8 +1430,8 @@
       "subtitle": "גילוי קטן בין משימה למשימה.",
       "topics": [
         "arayes",
-        "jicama",
-        "arancini",
+        "tamales",
+        "lemongrass",
         "fat-in-dough",
         "msabbaha",
         "ganache",
@@ -1445,13 +1445,13 @@
       "subtitle": "קצת מדע, קצת היסטוריה, הרבה תיאבון.",
       "topics": [
         "roux",
-        "blondies",
-        "creaming",
+        "katsuobushi",
+        "soju",
         "mushroom-soup",
-        "fruitcake",
         "borscht",
         "cardoon",
-        "turnips"
+        "turnips",
+        "einspanner"
       ],
       "quiz": "roux"
     }

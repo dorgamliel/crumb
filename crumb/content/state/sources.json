@@ -65,7 +65,7 @@
   },
   "https://en.wikipedia.org/wiki/Miso": {
     "ok": true,
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-12-29"
   },
   "https://en.wikipedia.org/wiki/Allicin": {
     "ok": true,
@@ -133,7 +133,7 @@
   },
   "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety": {
     "ok": true,
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-29"
   },
   "https://en.wikipedia.org/wiki/Edible_mushroom": {
     "ok": true,
@@ -4205,7 +4205,7 @@
   },
   "https://en.wikipedia.org/wiki/Cymbopogon_citratus": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-29"
   },
   "https://en.wikipedia.org/wiki/Cymbopogon": {
     "ok": true,
@@ -11727,7 +11727,7 @@
   },
   "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food": {
     "ok": true,
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2026-12-29"
   },
   "https://en.wikipedia.org/wiki/Spanakopita": {
     "ok": true,
@@ -16492,7 +16492,7 @@
   },
   "https://www.chm.bris.ac.uk/motm/anethole/anetholeh.htm": {
     "ok": true,
-    "checkedAt": "2026-12-05"
+    "checkedAt": "2026-12-29"
   },
   "https://nchfp.uga.edu/how/can/tomatoes": {
     "ok": true,
@@ -19788,7 +19788,7 @@
   },
   "https://www.americastestkitchen.com/articles/8034-how-to-make-dashi": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-29"
   },
   "https://link.springer.com/article/10.1186/2044-7248-2-24": {
     "ok": true,
@@ -19968,7 +19968,7 @@
   },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0787": {
     "ok": true,
-    "checkedAt": "2026-12-26"
+    "checkedAt": "2026-12-29"
   },
   "https://vinepair.com/articles/difference-between-light-and-dark-rum/": {
     "ok": true,
@@ -24589,7 +24589,7 @@
   },
   "https://extension.illinois.edu/herbs/lemon-grass": {
     "ok": true,
-    "checkedAt": "2026-12-16"
+    "checkedAt": "2026-12-29"
   },
   "https://www.saveur.com/fettunta-recipe/": {
     "ok": false,
@@ -32574,5 +32574,397 @@
   "https://en.wikipedia.org/wiki/Beignet": {
     "ok": true,
     "checkedAt": "2026-12-28"
+  },
+  "https://www.bbcgoodfood.com/recipes/feijoada": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Galangal": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Alpinia_galanga": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Baijiu": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/glossary/galangal-glossary": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://thewoksoflife.com/galangal/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/glossary/galangal": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://thewoksoflife.com/ingredient/galangal/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/galangal/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bonappetit.com/story/what-is-galangal": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Feijoada": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.smithsonianmag.com/arts-culture/baijiu-chinese-liquor-world-180955986/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/1065/bws/baijiu": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/?term=baijiu+review+solid-state+fermentation&filter=simsearch2.ffrft": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/35783408/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/brazilian-feijoada": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1475830/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35783408,39517153&retmode=text&rettype=abstract": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2022.919044/full": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245514/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://iba-world.com/whiskey-sour/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/18402454/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.ttb.gov/distilled-spirits/absinthe": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Whiskey_sour": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Absinthe": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Pandanus_amaryllifolius": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/2089/whisky-sour-difford-s-recipe": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=pandanus+amaryllifolius+2-acetyl-1-pyrroline&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=katsuobushi&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=doenjang+review&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=castella+cake&retmax=12&sort=relevance": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/whisky-sour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=35956856,39053743,34203477,23572703,39321926,36965870,32009019,34528823,39752869,32416377,38306767,34153828,39918114,32396370,19502740,37799064,33803607,36014024,27733844,38279334,34345117,20116654": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/whiskey-sour": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.food.gov.uk/safety-hygiene/eggs-and-raw-eggs": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=35956856,39053743,34203477,23572703,39321926,36965870,32009019,34528823,39752869,32416377,38306767,34153828,39918114,32396370,19502740,37799064,33803607,36014024,27733844,38279334,34345117,20116654": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/lemongrass/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32009019,32416377,37799064,33803607,36014024,27733844,34203477&retmode=text&rettype=abstract": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/howto/guide/how-prepare-lemongrass": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/how-to-use-lemongrass/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://thewoksoflife.com/ingredient/lemongrass/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/glossary/lemongrass-glossary": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/makrut-lime/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/kaffir-lime-leaves/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://hot-thai-kitchen.com/lemongrass-101/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.recipetineats.com/lemongrass/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8269274/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bing.com/search?q=castella+cake+recipe+kingarthurbaking+OR+bbcgoodfood+OR+justonecookbook+OR+nytimes&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Kaffir_lime": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.justonecookbook.com/castella/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Soju": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://he.wikipedia.org/wiki/פיג'ואה": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Castella": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Doenjang": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Katsuobushi": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bing.com/search?q=pan+de+espanya+sephardic+sponge+cake+passover&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2016.01493/full": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://thespinoff.co.nz/food/25-03-2024/feijoas-and-the-iodine-myth": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://crfg.org/wiki/fruit/feijoa/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://he.wikipedia.org/wiki/פיג'ויה": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://he.wikipedia.org/wiki/אקה_סלוביאנית": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bing.com/search?q=what+is+pandan+leaf+2-acetyl-1-pyrroline+basmati+aroma&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bing.com/search?q=pandan+leaves+guide+bonappetit+OR+saveur+OR+bbcgoodfood+OR+seriouseats&format=rss": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbc.co.uk/bitesize/articles/zpk3s82": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://ucanr.edu/sites/fruit/feijoa": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.koreatimes.co.kr/www/nation/2016/08/113_212344.html": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/jollof-rice": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/nigerian-jollof-rice": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://ich.unesco.org/en/RL/ceebu-jen-a-culinary-art-of-senegal-01748": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbc.co.uk/food/recipes/jollof_rice_with_fried_29010": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbc.com/travel/article/20210218-the-west-african-dish-at-the-centre-of-a-feud": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://vinepair.com/articles/what-is-soju/": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://vinepair.com/spirits-101/soju/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.pernod-ricard.com/en/about-us/our-history": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/g/1125/soju": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/1095/bws/pastis": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/cocktails/recipe/1495/pastis-and-water": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/125/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/126/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/127/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/129/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/130/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.diffordsguide.com/encyclopedia/131/bws/x": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://eur-lex.europa.eu/eli/reg/2019/787/oj": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Pastis": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://thegoodlifefrance.com/how-to-drink-pastis/": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbc.co.uk/news/world-europe-13277622": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbc.com/news/world-europe-13277622": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://en.wikipedia.org/wiki/Jollof_rice": {
+    "ok": true,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/bourbon-sour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
+  },
+  "https://www.bbcgoodfood.com/recipes/classic-whisky-sour": {
+    "ok": false,
+    "status": 404,
+    "checkedAt": "2026-12-29"
   }
 }
